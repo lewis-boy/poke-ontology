@@ -1,0 +1,4286 @@
+[
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/bulbasaur.png",
+    "number": 1,
+    "name": "Bulbasaur",
+    "types": [
+      "Grass",
+      "Poison"
+    ],
+    "species": "Seed Pokémon",
+    "height": 0.7,
+    "weight": 6.9,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Amphibians",
+      "Frogs"
+    ],
+    "inspirations": [
+      "Horned frog"
+    ],
+    "colorCategory": "teal",
+    "colorHex": "#88C9CB",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": [
+      {
+        "to": "Ivysaur",
+        "method": "Leveling",
+        "level": 16
+      }
+    ]
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/ivysaur.png",
+    "number": 2,
+    "name": "Ivysaur",
+    "types": [
+      "Grass",
+      "Poison"
+    ],
+    "species": "Seed Pokémon",
+    "height": 1.0,
+    "weight": 13.0,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Amphibians",
+      "Frogs"
+    ],
+    "inspirations": [
+      "Horned frog"
+    ],
+    "colorCategory": "teal",
+    "colorHex": "#88C9CB",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": [
+      {
+        "to": "Venusaur",
+        "method": "Leveling",
+        "level": 32
+      }
+    ]
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/venusaur.png",
+    "number": 3,
+    "name": "Venusaur",
+    "types": [
+      "Grass",
+      "Poison"
+    ],
+    "species": "Seed Pokémon",
+    "height": 2.0,
+    "weight": 100.0,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Amphibians",
+      "Frogs"
+    ],
+    "inspirations": [
+      "Horned frog",
+      "Rafflesia"
+    ],
+    "colorCategory": "teal",
+    "colorHex": "#88C9CB",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": []
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/charmander.png",
+    "number": 4,
+    "name": "Charmander",
+    "types": [
+      "Fire"
+    ],
+    "species": "Lizard Pokémon",
+    "height": 0.6,
+    "weight": 8.5,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Amphibians",
+      "Salamanders"
+    ],
+    "inspirations": [
+      "Salamander",
+      "lizard"
+    ],
+    "colorCategory": "orange",
+    "colorHex": "#ED9D78",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": [
+      {
+        "to": "Charmeleon",
+        "method": "Leveling",
+        "level": 16
+      }
+    ]
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/charmeleon.png",
+    "number": 5,
+    "name": "Charmeleon",
+    "types": [
+      "Fire"
+    ],
+    "species": "Flame Pokémon",
+    "height": 1.1,
+    "weight": 19.0,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Reptiles",
+      "Lizards"
+    ],
+    "inspirations": [
+      "Salamander",
+      "lizard"
+    ],
+    "colorCategory": "orange",
+    "colorHex": "#ED9D78",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": [
+      {
+        "to": "Charizard",
+        "method": "Leveling",
+        "level": 36
+      }
+    ]
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/charizard.png",
+    "number": 6,
+    "name": "Charizard",
+    "types": [
+      "Fire",
+      "Flying"
+    ],
+    "species": "Flame Pokémon",
+    "height": 1.7,
+    "weight": 90.5,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Reptiles",
+      "Lizards"
+    ],
+    "inspirations": [
+      "European dragon",
+      "lizard"
+    ],
+    "colorCategory": "orange",
+    "colorHex": "#ED9D78",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": []
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/squirtle.png",
+    "number": 7,
+    "name": "Squirtle",
+    "types": [
+      "Water"
+    ],
+    "species": "Tiny Turtle Pokémon",
+    "height": 0.5,
+    "weight": 9.0,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Reptiles",
+      "Turtles"
+    ],
+    "inspirations": [
+      "Pond turtle"
+    ],
+    "colorCategory": "blue",
+    "colorHex": "#B1DDF2",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": [
+      {
+        "to": "Wartortle",
+        "method": "Leveling",
+        "level": 16
+      }
+    ]
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/wartortle.png",
+    "number": 8,
+    "name": "Wartortle",
+    "types": [
+      "Water"
+    ],
+    "species": "Turtle Pokémon",
+    "height": 1.0,
+    "weight": 22.5,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Reptiles",
+      "Turtles"
+    ],
+    "inspirations": [
+      "Pond turtle"
+    ],
+    "colorCategory": "purple",
+    "colorHex": "#AAADE3",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": [
+      {
+        "to": "Blastoise",
+        "method": "Leveling",
+        "level": 36
+      }
+    ]
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/blastoise.png",
+    "number": 9,
+    "name": "Blastoise",
+    "types": [
+      "Water"
+    ],
+    "species": "Shellfish Pokémon",
+    "height": 1.6,
+    "weight": 85.5,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Reptiles",
+      "Turtles"
+    ],
+    "inspirations": [
+      "Pond turtle",
+      "tank"
+    ],
+    "colorCategory": "blue",
+    "colorHex": "#B1DDF2",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": []
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/caterpie.png",
+    "number": 10,
+    "name": "Caterpie",
+    "types": [
+      "Bug"
+    ],
+    "species": "Worm Pokémon",
+    "height": 0.3,
+    "weight": 2.9,
+    "taxonomy": [
+      "Animals",
+      "Invertebrates",
+      "Arthropods",
+      "Insects (flying)"
+    ],
+    "inspirations": [
+      "Eastern tiger swallowtail caterpillar"
+    ],
+    "colorCategory": "green",
+    "colorHex": "#B0CA95",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": [
+      {
+        "to": "Metapod",
+        "method": "Leveling",
+        "level": 7
+      }
+    ]
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/metapod.png",
+    "number": 11,
+    "name": "Metapod",
+    "types": [
+      "Bug"
+    ],
+    "species": "Cocoon Pokémon",
+    "height": 0.7,
+    "weight": 9.9,
+    "taxonomy": [
+      "Animals",
+      "Invertebrates",
+      "Arthropods",
+      "Insects (flying)"
+    ],
+    "inspirations": [
+      "Cabbage white butterfly cocoon"
+    ],
+    "colorCategory": "green",
+    "colorHex": "#B0CA95",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": [
+      {
+        "to": "Butterfree",
+        "method": "Leveling",
+        "level": 10
+      }
+    ]
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/butterfree.png",
+    "number": 12,
+    "name": "Butterfree",
+    "types": [
+      "Bug",
+      "Flying"
+    ],
+    "species": "Butterfly Pokémon",
+    "height": 1.1,
+    "weight": 32.0,
+    "taxonomy": [
+      "Animals",
+      "Invertebrates",
+      "Arthropods",
+      "Insects (flying)"
+    ],
+    "inspirations": [
+      "Black-veined white butterfly"
+    ],
+    "colorCategory": "white/black",
+    "colorHex": "#949695",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": []
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/weedle.png",
+    "number": 13,
+    "name": "Weedle",
+    "types": [
+      "Bug",
+      "Poison"
+    ],
+    "species": "Hairy Bug Pokémon",
+    "height": 0.3,
+    "weight": 3.2,
+    "taxonomy": [
+      "Animals",
+      "Invertebrates",
+      "Arthropods",
+      "Insects (flying)"
+    ],
+    "inspirations": [
+      "Wasp larva"
+    ],
+    "colorCategory": "brown",
+    "colorHex": "#B08D79",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": [
+      {
+        "to": "Kakuna",
+        "method": "Leveling",
+        "level": 7
+      }
+    ]
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/kakuna.png",
+    "number": 14,
+    "name": "Kakuna",
+    "types": [
+      "Bug",
+      "Poison"
+    ],
+    "species": "Cocoon Pokémon",
+    "height": 0.6,
+    "weight": 10.0,
+    "taxonomy": [
+      "Animals",
+      "Invertebrates",
+      "Arthropods",
+      "Insects (flying)"
+    ],
+    "inspirations": [
+      "Wasp pupa"
+    ],
+    "colorCategory": "yellow",
+    "colorHex": "#EECF73",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": [
+      {
+        "to": "Beedrill",
+        "method": "Leveling",
+        "level": 10
+      }
+    ]
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/beedrill.png",
+    "number": 15,
+    "name": "Beedrill",
+    "types": [
+      "Bug",
+      "Poison"
+    ],
+    "species": "Poison Bee Pokémon",
+    "height": 1.0,
+    "weight": 29.5,
+    "taxonomy": [
+      "Animals",
+      "Invertebrates",
+      "Arthropods",
+      "Insects (flying)"
+    ],
+    "inspirations": [
+      "Asian giant hornet"
+    ],
+    "colorCategory": "yellow",
+    "colorHex": "#EECF73",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": []
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/pidgey.png",
+    "number": 16,
+    "name": "Pidgey",
+    "types": [
+      "Flying",
+      "Normal"
+    ],
+    "species": "Tiny Bird Pokémon",
+    "height": 0.3,
+    "weight": 1.8,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Birds",
+      "Passerine"
+    ],
+    "inspirations": [
+      "House sparrow",
+      "carrier pigeon"
+    ],
+    "colorCategory": "brown",
+    "colorHex": "#B08D79",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": [
+      {
+        "to": "Pidgeotto",
+        "method": "Leveling",
+        "level": 18
+      }
+    ]
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/pidgeotto.png",
+    "number": 17,
+    "name": "Pidgeotto",
+    "types": [
+      "Flying",
+      "Normal"
+    ],
+    "species": "Bird Pokémon",
+    "height": 1.1,
+    "weight": 30.0,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Birds",
+      "Passerine"
+    ],
+    "inspirations": [
+      "House sparrow",
+      "carrier pigeon"
+    ],
+    "colorCategory": "brown",
+    "colorHex": "#B08D79",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": [
+      {
+        "to": "Pidgeot",
+        "method": "Leveling",
+        "level": 36
+      }
+    ]
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/pidgeot.png",
+    "number": 18,
+    "name": "Pidgeot",
+    "types": [
+      "Flying",
+      "Normal"
+    ],
+    "species": "Bird Pokémon",
+    "height": 1.5,
+    "weight": 39.5,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Birds",
+      "Passerine"
+    ],
+    "inspirations": [
+      "Osprey"
+    ],
+    "colorCategory": "brown",
+    "colorHex": "#B08D79",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": []
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/rattata.png",
+    "number": 19,
+    "name": "Rattata",
+    "types": [
+      "Normal"
+    ],
+    "species": "Mouse Pokémon",
+    "height": 0.3,
+    "weight": 3.5,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Rodents",
+      "Rats"
+    ],
+    "inspirations": [
+      "Rat"
+    ],
+    "colorCategory": "purple",
+    "colorHex": "#AAADE3",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": [
+      {
+        "to": "Raticate",
+        "method": "Leveling",
+        "level": 20
+      }
+    ]
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/raticate.png",
+    "number": 20,
+    "name": "Raticate",
+    "types": [
+      "Normal"
+    ],
+    "species": "Mouse Pokémon",
+    "height": 0.7,
+    "weight": 18.5,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Rodents",
+      "Rats"
+    ],
+    "inspirations": [
+      "Rat"
+    ],
+    "colorCategory": "brown",
+    "colorHex": "#B08D79",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": []
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/spearow.png",
+    "number": 21,
+    "name": "Spearow",
+    "types": [
+      "Flying",
+      "Normal"
+    ],
+    "species": "Tiny Bird Pokémon",
+    "height": 0.3,
+    "weight": 2.0,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Birds",
+      "Passerine"
+    ],
+    "inspirations": [
+      "Sparrow"
+    ],
+    "colorCategory": "brown",
+    "colorHex": "#B08D79",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": [
+      {
+        "to": "Fearow",
+        "method": "Leveling",
+        "level": 20
+      }
+    ]
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/fearow.png",
+    "number": 22,
+    "name": "Fearow",
+    "types": [
+      "Flying",
+      "Normal"
+    ],
+    "species": "Beak Pokémon",
+    "height": 1.2,
+    "weight": 38.0,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Birds",
+      "Passerine"
+    ],
+    "inspirations": [
+      "Goliath heron",
+      "Sparrow"
+    ],
+    "colorCategory": "brown",
+    "colorHex": "#B08D79",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": []
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/ekans.png",
+    "number": 23,
+    "name": "Ekans",
+    "types": [
+      "Poison"
+    ],
+    "species": "Snake Pokémon",
+    "height": 2.0,
+    "weight": 6.9,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Reptiles",
+      "Snakes"
+    ],
+    "inspirations": [
+      "Cobra",
+      "rattlesnake"
+    ],
+    "colorCategory": "purple/grey",
+    "colorHex": "#E2D4E3",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": [
+      {
+        "to": "Arbok",
+        "method": "Leveling",
+        "level": 22
+      }
+    ]
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/arbok.png",
+    "number": 24,
+    "name": "Arbok",
+    "types": [
+      "Poison"
+    ],
+    "species": "Cobra Pokémon",
+    "height": 3.5,
+    "weight": 65.0,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Reptiles",
+      "Snakes"
+    ],
+    "inspirations": [
+      "Cobra"
+    ],
+    "colorCategory": "purple/grey",
+    "colorHex": "#E2D4E3",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": []
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/pikachu.png",
+    "number": 25,
+    "name": "Pikachu",
+    "types": [
+      "Electric"
+    ],
+    "species": "Mouse Pokémon",
+    "height": 0.4,
+    "weight": 6.0,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Rodents",
+      "Mice"
+    ],
+    "inspirations": [
+      "Mouse"
+    ],
+    "colorCategory": "yellow",
+    "colorHex": "#EECF73",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": [
+      {
+        "to": "Raichu",
+        "method": "ThunderStone",
+        "level": null
+      }
+    ]
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/raichu.png",
+    "number": 26,
+    "name": "Raichu",
+    "types": [
+      "Electric"
+    ],
+    "species": "Mouse Pokémon",
+    "height": 0.8,
+    "weight": 30.0,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Rodents",
+      "Mice"
+    ],
+    "inspirations": [
+      "Mouse"
+    ],
+    "colorCategory": "yellow",
+    "colorHex": "#EECF73",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": []
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/sandshrew.png",
+    "number": 27,
+    "name": "Sandshrew",
+    "types": [
+      "Ground"
+    ],
+    "species": "Mouse Pokémon",
+    "height": 0.6,
+    "weight": 12.0,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Pangolins"
+    ],
+    "inspirations": [
+      "Pangolin"
+    ],
+    "colorCategory": "yellow",
+    "colorHex": "#EECF73",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": [
+      {
+        "to": "Sandslash",
+        "method": "Leveling",
+        "level": 22
+      }
+    ]
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/sandslash.png",
+    "number": 28,
+    "name": "Sandslash",
+    "types": [
+      "Ground"
+    ],
+    "species": "Mouse Pokémon",
+    "height": 1.0,
+    "weight": 29.5,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Pangolins"
+    ],
+    "inspirations": [
+      "Pangolin",
+      "hedgehog"
+    ],
+    "colorCategory": "yellow",
+    "colorHex": "#EECF73",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": []
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/nidoran-f.png",
+    "number": 29,
+    "name": "Nidoran♀",
+    "types": [
+      "Poison"
+    ],
+    "species": "Poison Pin Pokémon",
+    "height": 0.4,
+    "weight": 7.0,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Rodents",
+      "Porcupines"
+    ],
+    "inspirations": [
+      "Porcupine",
+      "rabbit"
+    ],
+    "colorCategory": "lavender",
+    "colorHex": "#84AAD8",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": [
+      {
+        "to": "Nidorina",
+        "method": "Leveling",
+        "level": 16
+      }
+    ]
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/nidorina.png",
+    "number": 30,
+    "name": "Nidorina",
+    "types": [
+      "Poison"
+    ],
+    "species": "Poison Pin Pokémon",
+    "height": 0.8,
+    "weight": 20.0,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Rodents",
+      "Porcupines"
+    ],
+    "inspirations": [
+      "Porcupine",
+      "rabbit"
+    ],
+    "colorCategory": "teal",
+    "colorHex": "#88C9CB",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": [
+      {
+        "to": "Nidoqueen",
+        "method": "MoonStone",
+        "level": null
+      }
+    ]
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/nidoqueen.png",
+    "number": 31,
+    "name": "Nidoqueen",
+    "types": [
+      "Ground",
+      "Poison"
+    ],
+    "species": "Drill Pokémon",
+    "height": 1.3,
+    "weight": 60.0,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Rodents",
+      "Porcupines"
+    ],
+    "inspirations": [
+      "Porcupine",
+      "kaiju",
+      "rhinoceros"
+    ],
+    "colorCategory": "teal",
+    "colorHex": "#88C9CB",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": []
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/nidoran-m.png",
+    "number": 32,
+    "name": "Nidoran♂",
+    "types": [
+      "Poison"
+    ],
+    "species": "Poison Pin Pokémon",
+    "height": 0.5,
+    "weight": 9.0,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Rodents",
+      "Porcupines"
+    ],
+    "inspirations": [
+      "Porcupine",
+      "rabbit"
+    ],
+    "colorCategory": "purple/grey",
+    "colorHex": "#E2D4E3",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": [
+      {
+        "to": "Nidorino",
+        "method": "Leveling",
+        "level": 16
+      }
+    ]
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/nidorino.png",
+    "number": 33,
+    "name": "Nidorino",
+    "types": [
+      "Poison"
+    ],
+    "species": "Poison Pin Pokémon",
+    "height": 0.9,
+    "weight": 19.5,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Rodents",
+      "Porcupines"
+    ],
+    "inspirations": [
+      "Porcupine",
+      "rabbit"
+    ],
+    "colorCategory": "purple/grey",
+    "colorHex": "#E2D4E3",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": [
+      {
+        "to": "Nidoking",
+        "method": "MoonStone",
+        "level": null
+      }
+    ]
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/nidoking.png",
+    "number": 34,
+    "name": "Nidoking",
+    "types": [
+      "Ground",
+      "Poison"
+    ],
+    "species": "Drill Pokémon",
+    "height": 1.4,
+    "weight": 62.0,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Rodents",
+      "Porcupines"
+    ],
+    "inspirations": [
+      "Porcupine",
+      "kaiju",
+      "rhinoceros"
+    ],
+    "colorCategory": "purple/grey",
+    "colorHex": "#E2D4E3",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": []
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/clefairy.png",
+    "number": 35,
+    "name": "Clefairy",
+    "types": [
+      "Fairy"
+    ],
+    "species": "Fairy Pokémon",
+    "height": 0.6,
+    "weight": 7.5,
+    "taxonomy": [
+      "Extraterrestrials",
+      "Aliens"
+    ],
+    "inspirations": [
+      "Pixie",
+      "moon rabbit"
+    ],
+    "colorCategory": "pink",
+    "colorHex": "#F3D1D9",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": [
+      {
+        "to": "Clefable",
+        "method": "MoonStone",
+        "level": null
+      }
+    ]
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/clefable.png",
+    "number": 36,
+    "name": "Clefable",
+    "types": [
+      "Fairy"
+    ],
+    "species": "Fairy Pokémon",
+    "height": 1.3,
+    "weight": 40.0,
+    "taxonomy": [
+      "Extraterrestrials",
+      "Aliens"
+    ],
+    "inspirations": [
+      "Pixie",
+      "moon rabbit"
+    ],
+    "colorCategory": "pink",
+    "colorHex": "#F3D1D9",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": []
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/vulpix.png",
+    "number": 37,
+    "name": "Vulpix",
+    "types": [
+      "Fire"
+    ],
+    "species": "Fox Pokémon",
+    "height": 0.6,
+    "weight": 9.9,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Carnivores",
+      "Canines"
+    ],
+    "inspirations": [
+      "Fox"
+    ],
+    "colorCategory": "orange",
+    "colorHex": "#ED9D78",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": [
+      {
+        "to": "Ninetales",
+        "method": "Firestone",
+        "level": null
+      }
+    ]
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/ninetales.png",
+    "number": 38,
+    "name": "Ninetales",
+    "types": [
+      "Fire"
+    ],
+    "species": "Fox Pokémon",
+    "height": 1.1,
+    "weight": 19.9,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Carnivores",
+      "Canines"
+    ],
+    "inspirations": [
+      "Fox"
+    ],
+    "colorCategory": "beige",
+    "colorHex": "#F6EFD4",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": []
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/jigglypuff.png",
+    "number": 39,
+    "name": "Jigglypuff",
+    "types": [
+      "Fairy",
+      "Normal"
+    ],
+    "species": "Balloon Pokémon",
+    "height": 0.5,
+    "weight": 5.5,
+    "taxonomy": [
+      "Sprites",
+      "Non-humanoid",
+      "Living things",
+      "Light"
+    ],
+    "inspirations": [
+      "Balloon"
+    ],
+    "colorCategory": "pink",
+    "colorHex": "#F3D1D9",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": [
+      {
+        "to": "Wigglytuff",
+        "method": "MoonStone",
+        "level": null
+      }
+    ]
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/wigglytuff.png",
+    "number": 40,
+    "name": "Wigglytuff",
+    "types": [
+      "Fairy",
+      "Normal"
+    ],
+    "species": "Balloon Pokémon",
+    "height": 1.0,
+    "weight": 12.0,
+    "taxonomy": [
+      "Sprites",
+      "Non-humanoid",
+      "Living things",
+      "Light"
+    ],
+    "inspirations": [
+      "Balloon",
+      "moon rabbit"
+    ],
+    "colorCategory": "pink",
+    "colorHex": "#F3D1D9",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": []
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/zubat.png",
+    "number": 41,
+    "name": "Zubat",
+    "types": [
+      "Flying",
+      "Poison"
+    ],
+    "species": "Bat Pokémon",
+    "height": 0.8,
+    "weight": 7.5,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Bats"
+    ],
+    "inspirations": [
+      "Bat"
+    ],
+    "colorCategory": "lavender",
+    "colorHex": "#84AAD8",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": [
+      {
+        "to": "Golbat",
+        "method": "Leveling",
+        "level": 22
+      }
+    ]
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/golbat.png",
+    "number": 42,
+    "name": "Golbat",
+    "types": [
+      "Flying",
+      "Poison"
+    ],
+    "species": "Bat Pokémon",
+    "height": 1.6,
+    "weight": 55.0,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Bats"
+    ],
+    "inspirations": [
+      "Vampire bat"
+    ],
+    "colorCategory": "purple",
+    "colorHex": "#AAADE3",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": []
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/oddish.png",
+    "number": 43,
+    "name": "Oddish",
+    "types": [
+      "Grass",
+      "Poison"
+    ],
+    "species": "Weed Pokémon",
+    "height": 0.5,
+    "weight": 5.4,
+    "taxonomy": [
+      "Plants",
+      "Flowering",
+      "Soft-stemmed"
+    ],
+    "inspirations": [
+      "Rafflesia",
+      "mandrake"
+    ],
+    "colorCategory": "black/blue",
+    "colorHex": "#678DB7",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": [
+      {
+        "to": "Gloom",
+        "method": "Leveling",
+        "level": 21
+      }
+    ]
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/gloom.png",
+    "number": 44,
+    "name": "Gloom",
+    "types": [
+      "Grass",
+      "Poison"
+    ],
+    "species": "Weed Pokémon",
+    "height": 0.8,
+    "weight": 8.6,
+    "taxonomy": [
+      "Plants",
+      "Flowering",
+      "Soft-stemmed"
+    ],
+    "inspirations": [
+      "Rafflesia"
+    ],
+    "colorCategory": "black/blue",
+    "colorHex": "#678DB7",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": [
+      {
+        "to": "Vileplume",
+        "method": "LeafStone",
+        "level": null
+      }
+    ]
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/vileplume.png",
+    "number": 45,
+    "name": "Vileplume",
+    "types": [
+      "Grass",
+      "Poison"
+    ],
+    "species": "Flower Pokémon",
+    "height": 1.2,
+    "weight": 18.6,
+    "taxonomy": [
+      "Plants",
+      "Flowering",
+      "Soft-stemmed"
+    ],
+    "inspirations": [
+      "Rafflesia"
+    ],
+    "colorCategory": "black/red",
+    "colorHex": "#A94E51",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": []
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/paras.png",
+    "number": 46,
+    "name": "Paras",
+    "types": [
+      "Bug",
+      "Grass"
+    ],
+    "species": "Mushroom Pokémon",
+    "height": 0.3,
+    "weight": 5.4,
+    "taxonomy": [
+      "Fungi"
+    ],
+    "inspirations": [
+      "Cordyceps"
+    ],
+    "colorCategory": "fire",
+    "colorHex": "#F1B770",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": [
+      {
+        "to": "Parasect",
+        "method": "Leveling",
+        "level": 24
+      }
+    ]
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/parasect.png",
+    "number": 47,
+    "name": "Parasect",
+    "types": [
+      "Bug",
+      "Grass"
+    ],
+    "species": "Mushroom Pokémon",
+    "height": 1.0,
+    "weight": 29.5,
+    "taxonomy": [
+      "Fungi"
+    ],
+    "inspirations": [
+      "Cordyceps"
+    ],
+    "colorCategory": "pink",
+    "colorHex": "#F3D1D9",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": []
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/venonat.png",
+    "number": 48,
+    "name": "Venonat",
+    "types": [
+      "Bug",
+      "Poison"
+    ],
+    "species": "Insect Pokémon",
+    "height": 1.0,
+    "weight": 30.0,
+    "taxonomy": [
+      "Animals",
+      "Invertebrates",
+      "Arthropods",
+      "Insects (flying)"
+    ],
+    "inspirations": [
+      "Flightless moth"
+    ],
+    "colorCategory": "purple",
+    "colorHex": "#AAADE3",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": [
+      {
+        "to": "Venomoth",
+        "method": "Leveling",
+        "level": 31
+      }
+    ]
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/venomoth.png",
+    "number": 49,
+    "name": "Venomoth",
+    "types": [
+      "Bug",
+      "Poison"
+    ],
+    "species": "Poison Moth Pokémon",
+    "height": 1.5,
+    "weight": 12.5,
+    "taxonomy": [
+      "Animals",
+      "Invertebrates",
+      "Arthropods",
+      "Insects (flying)"
+    ],
+    "inspirations": [
+      "Moth"
+    ],
+    "colorCategory": "purple",
+    "colorHex": "#AAADE3",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": []
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/diglett.png",
+    "number": 50,
+    "name": "Diglett",
+    "types": [
+      "Ground"
+    ],
+    "species": "Mole Pokémon",
+    "height": 0.2,
+    "weight": 0.8,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Insectivores",
+      "Moles"
+    ],
+    "inspirations": [
+      "Mole"
+    ],
+    "colorCategory": "brown",
+    "colorHex": "#B08D79",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": [
+      {
+        "to": "Dugtrio",
+        "method": "Leveling",
+        "level": 26
+      }
+    ]
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/dugtrio.png",
+    "number": 51,
+    "name": "Dugtrio",
+    "types": [
+      "Ground"
+    ],
+    "species": "Mole Pokémon",
+    "height": 0.7,
+    "weight": 33.3,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Insectivores",
+      "Moles"
+    ],
+    "inspirations": [
+      "Mole"
+    ],
+    "colorCategory": "brown",
+    "colorHex": "#B08D79",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": []
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/meowth.png",
+    "number": 52,
+    "name": "Meowth",
+    "types": [
+      "Normal"
+    ],
+    "species": "Scratch Cat Pokémon",
+    "height": 0.4,
+    "weight": 4.2,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Carnivores",
+      "Felines"
+    ],
+    "inspirations": [
+      "Cat",
+      "maneki-neko"
+    ],
+    "colorCategory": "beige",
+    "colorHex": "#F6EFD4",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": [
+      {
+        "to": "Persian",
+        "method": "Leveling",
+        "level": 28
+      }
+    ]
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/persian.png",
+    "number": 53,
+    "name": "Persian",
+    "types": [
+      "Normal"
+    ],
+    "species": "Classy Cat Pokémon",
+    "height": 1.0,
+    "weight": 32.0,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Carnivores",
+      "Felines"
+    ],
+    "inspirations": [
+      "Carbuncle",
+      "Siamese cat"
+    ],
+    "colorCategory": "beige",
+    "colorHex": "#F6EFD4",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": []
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/psyduck.png",
+    "number": 54,
+    "name": "Psyduck",
+    "types": [
+      "Water"
+    ],
+    "species": "Duck Pokémon",
+    "height": 0.8,
+    "weight": 19.6,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Marsupials",
+      "Platypuses"
+    ],
+    "inspirations": [
+      "Platypus"
+    ],
+    "colorCategory": "yellow",
+    "colorHex": "#EECF73",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": [
+      {
+        "to": "Golduck",
+        "method": "Leveling",
+        "level": 33
+      }
+    ]
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/golduck.png",
+    "number": 55,
+    "name": "Golduck",
+    "types": [
+      "Water"
+    ],
+    "species": "Duck Pokémon",
+    "height": 1.7,
+    "weight": 76.6,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Marsupials",
+      "Platypuses"
+    ],
+    "inspirations": [
+      "Platypus",
+      "kappa"
+    ],
+    "colorCategory": "blue",
+    "colorHex": "#B1DDF2",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": []
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/mankey.png",
+    "number": 56,
+    "name": "Mankey",
+    "types": [
+      "Fighting"
+    ],
+    "species": "Pig Monkey Pokémon",
+    "height": 0.5,
+    "weight": 28.0,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Primates",
+      "Monkeys"
+    ],
+    "inspirations": [
+      "Baboon"
+    ],
+    "colorCategory": "sand",
+    "colorHex": "#F2E5DB",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": [
+      {
+        "to": "Primeape",
+        "method": "Leveling",
+        "level": 28
+      }
+    ]
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/primeape.png",
+    "number": 57,
+    "name": "Primeape",
+    "types": [
+      "Fighting"
+    ],
+    "species": "Pig Monkey Pokémon",
+    "height": 1.0,
+    "weight": 32.0,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Primates",
+      "Monkeys"
+    ],
+    "inspirations": [
+      "Baboon"
+    ],
+    "colorCategory": "sand",
+    "colorHex": "#F2E5DB",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": []
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/growlithe.png",
+    "number": 58,
+    "name": "Growlithe",
+    "types": [
+      "Fire"
+    ],
+    "species": "Puppy Pokémon",
+    "height": 0.7,
+    "weight": 19.0,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Carnivores",
+      "Canines"
+    ],
+    "inspirations": [
+      "Kai Ken dog"
+    ],
+    "colorCategory": "orange",
+    "colorHex": "#ED9D78",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": [
+      {
+        "to": "Arcanine",
+        "method": "Firestone",
+        "level": null
+      }
+    ]
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/arcanine.png",
+    "number": 59,
+    "name": "Arcanine",
+    "types": [
+      "Fire"
+    ],
+    "species": "Legendary Pokémon",
+    "height": 1.9,
+    "weight": 155.0,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Carnivores",
+      "Canines"
+    ],
+    "inspirations": [
+      "Kai Ken dog"
+    ],
+    "colorCategory": "orange",
+    "colorHex": "#ED9D78",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": []
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/poliwag.png",
+    "number": 60,
+    "name": "Poliwag",
+    "types": [
+      "Water"
+    ],
+    "species": "Tadpole Pokémon",
+    "height": 0.6,
+    "weight": 12.4,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Amphibians",
+      "Frogs"
+    ],
+    "inspirations": [
+      "Tadpole"
+    ],
+    "colorCategory": "lavender",
+    "colorHex": "#84AAD8",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": [
+      {
+        "to": "Poliwhirl",
+        "method": "Leveling",
+        "level": 25
+      }
+    ]
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/poliwhirl.png",
+    "number": 61,
+    "name": "Poliwhirl",
+    "types": [
+      "Water"
+    ],
+    "species": "Tadpole Pokémon",
+    "height": 1.0,
+    "weight": 20.0,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Amphibians",
+      "Frogs"
+    ],
+    "inspirations": [
+      "Tadpole"
+    ],
+    "colorCategory": "lavender",
+    "colorHex": "#84AAD8",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": [
+      {
+        "to": "Poliwrath",
+        "method": "Waterstone",
+        "level": null
+      }
+    ]
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/poliwrath.png",
+    "number": 62,
+    "name": "Poliwrath",
+    "types": [
+      "Fighting",
+      "Water"
+    ],
+    "species": "Tadpole Pokémon",
+    "height": 1.3,
+    "weight": 54.0,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Amphibians",
+      "Frogs"
+    ],
+    "inspirations": [
+      "Tadpole"
+    ],
+    "colorCategory": "lavender",
+    "colorHex": "#84AAD8",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": []
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/abra.png",
+    "number": 63,
+    "name": "Abra",
+    "types": [
+      "Psychic"
+    ],
+    "species": "Psi Pokémon",
+    "height": 0.9,
+    "weight": 19.5,
+    "taxonomy": [
+      "Sprites",
+      "Myths/Legends",
+      "Japanese"
+    ],
+    "inspirations": [
+      "Kitsune"
+    ],
+    "colorCategory": "yellow",
+    "colorHex": "#EECF73",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": [
+      {
+        "to": "Kadabra",
+        "method": "Leveling",
+        "level": 16
+      }
+    ]
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/kadabra.png",
+    "number": 64,
+    "name": "Kadabra",
+    "types": [
+      "Psychic"
+    ],
+    "species": "Psi Pokémon",
+    "height": 1.3,
+    "weight": 56.5,
+    "taxonomy": [
+      "Sprites",
+      "Myths/Legends",
+      "Japanese"
+    ],
+    "inspirations": [
+      "Kitsune"
+    ],
+    "colorCategory": "yellow",
+    "colorHex": "#EECF73",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": [
+      {
+        "to": "Alakazam",
+        "method": "Trading",
+        "level": null
+      }
+    ]
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/alakazam.png",
+    "number": 65,
+    "name": "Alakazam",
+    "types": [
+      "Psychic"
+    ],
+    "species": "Psi Pokémon",
+    "height": 1.5,
+    "weight": 48.0,
+    "taxonomy": [
+      "Sprites",
+      "Myths/Legends",
+      "Japanese"
+    ],
+    "inspirations": [
+      "Kitsune"
+    ],
+    "colorCategory": "yellow",
+    "colorHex": "#EECF73",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": []
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/machop.png",
+    "number": 66,
+    "name": "Machop",
+    "types": [
+      "Fighting"
+    ],
+    "species": "Superpower Pokémon",
+    "height": 0.8,
+    "weight": 19.5,
+    "taxonomy": [
+      "Sprites",
+      "Humanoid",
+      "Living things",
+      "Neutral"
+    ],
+    "inspirations": [
+      "Bodybuilder"
+    ],
+    "colorCategory": "grey",
+    "colorHex": "#ABB5C6",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": [
+      {
+        "to": "Machoke",
+        "method": "Leveling",
+        "level": 28
+      }
+    ]
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/machoke.png",
+    "number": 67,
+    "name": "Machoke",
+    "types": [
+      "Fighting"
+    ],
+    "species": "Superpower Pokémon",
+    "height": 1.5,
+    "weight": 70.5,
+    "taxonomy": [
+      "Sprites",
+      "Humanoid",
+      "Living things",
+      "Neutral"
+    ],
+    "inspirations": [
+      "Bodybuilder",
+      "wrestler"
+    ],
+    "colorCategory": "grey",
+    "colorHex": "#ABB5C6",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": [
+      {
+        "to": "Machamp",
+        "method": "Trading",
+        "level": null
+      }
+    ]
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/machamp.png",
+    "number": 68,
+    "name": "Machamp",
+    "types": [
+      "Fighting"
+    ],
+    "species": "Superpower Pokémon",
+    "height": 1.6,
+    "weight": 130.0,
+    "taxonomy": [
+      "Sprites",
+      "Humanoid",
+      "Living things",
+      "Neutral"
+    ],
+    "inspirations": [
+      "Bodybuilder",
+      "wrestler"
+    ],
+    "colorCategory": "grey",
+    "colorHex": "#ABB5C6",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": []
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/bellsprout.png",
+    "number": 69,
+    "name": "Bellsprout",
+    "types": [
+      "Grass",
+      "Poison"
+    ],
+    "species": "Flower Pokémon",
+    "height": 0.7,
+    "weight": 4.0,
+    "taxonomy": [
+      "Plants",
+      "Flowering",
+      "Soft-stemmed",
+      "Carnivorous"
+    ],
+    "inspirations": [
+      "Pitcher plant"
+    ],
+    "colorCategory": "yellow",
+    "colorHex": "#EECF73",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": [
+      {
+        "to": "Weepinbell",
+        "method": "Leveling",
+        "level": 21
+      }
+    ]
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/weepinbell.png",
+    "number": 70,
+    "name": "Weepinbell",
+    "types": [
+      "Grass",
+      "Poison"
+    ],
+    "species": "Flycatcher Pokémon",
+    "height": 1.0,
+    "weight": 6.4,
+    "taxonomy": [
+      "Plants",
+      "Flowering",
+      "Soft-stemmed",
+      "Carnivorous"
+    ],
+    "inspirations": [
+      "Pitcher plant"
+    ],
+    "colorCategory": "yellow",
+    "colorHex": "#EECF73",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": [
+      {
+        "to": "Victreebel",
+        "method": "LeafStone",
+        "level": null
+      }
+    ]
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/victreebel.png",
+    "number": 71,
+    "name": "Victreebel",
+    "types": [
+      "Grass",
+      "Poison"
+    ],
+    "species": "Flycatcher Pokémon",
+    "height": 1.7,
+    "weight": 15.5,
+    "taxonomy": [
+      "Plants",
+      "Flowering",
+      "Soft-stemmed",
+      "Carnivorous"
+    ],
+    "inspirations": [
+      "Pitcher plant"
+    ],
+    "colorCategory": "yellow",
+    "colorHex": "#EECF73",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": []
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/tentacool.png",
+    "number": 72,
+    "name": "Tentacool",
+    "types": [
+      "Poison",
+      "Water"
+    ],
+    "species": "Jellyfish Pokémon",
+    "height": 0.9,
+    "weight": 45.5,
+    "taxonomy": [
+      "Animals",
+      "Invertebrates",
+      "Cnidaria",
+      "Jellyfish"
+    ],
+    "inspirations": [
+      "Australian box jellyfish"
+    ],
+    "colorCategory": "blue",
+    "colorHex": "#B1DDF2",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": [
+      {
+        "to": "Tentacruel",
+        "method": "Leveling",
+        "level": 30
+      }
+    ]
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/tentacruel.png",
+    "number": 73,
+    "name": "Tentacruel",
+    "types": [
+      "Poison",
+      "Water"
+    ],
+    "species": "Jellyfish Pokémon",
+    "height": 1.6,
+    "weight": 55.0,
+    "taxonomy": [
+      "Animals",
+      "Invertebrates",
+      "Cnidaria",
+      "Jellyfish"
+    ],
+    "inspirations": [
+      "Box jellyfish"
+    ],
+    "colorCategory": "blue",
+    "colorHex": "#B1DDF2",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": []
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/geodude.png",
+    "number": 74,
+    "name": "Geodude",
+    "types": [
+      "Ground",
+      "Rock"
+    ],
+    "species": "Rock Pokémon",
+    "height": 0.4,
+    "weight": 20.0,
+    "taxonomy": [
+      "Objects",
+      "Natural",
+      "Ore",
+      "Minerals"
+    ],
+    "inspirations": [
+      "Rock"
+    ],
+    "colorCategory": "white/black",
+    "colorHex": "#949695",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": [
+      {
+        "to": "Graveler",
+        "method": "Leveling",
+        "level": 25
+      }
+    ]
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/graveler.png",
+    "number": 75,
+    "name": "Graveler",
+    "types": [
+      "Ground",
+      "Rock"
+    ],
+    "species": "Rock Pokémon",
+    "height": 1.0,
+    "weight": 105.0,
+    "taxonomy": [
+      "Objects",
+      "Natural",
+      "Ore",
+      "Minerals"
+    ],
+    "inspirations": [
+      "Rock",
+      "tsuchikorobi"
+    ],
+    "colorCategory": "white/black",
+    "colorHex": "#949695",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": [
+      {
+        "to": "Golem",
+        "method": "Trading",
+        "level": null
+      }
+    ]
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/golem.png",
+    "number": 76,
+    "name": "Golem",
+    "types": [
+      "Ground",
+      "Rock"
+    ],
+    "species": "Megaton Pokémon",
+    "height": 1.4,
+    "weight": 300.0,
+    "taxonomy": [
+      "Objects",
+      "Natural",
+      "Ore",
+      "Minerals"
+    ],
+    "inspirations": [
+      "Rock",
+      "golem"
+    ],
+    "colorCategory": "white/black",
+    "colorHex": "#949695",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": []
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/ponyta.png",
+    "number": 77,
+    "name": "Ponyta",
+    "types": [
+      "Fire"
+    ],
+    "species": "Fire Horse Pokémon",
+    "height": 1.0,
+    "weight": 30.0,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Ungulates",
+      "Odd-toed"
+    ],
+    "inspirations": [
+      "Horse"
+    ],
+    "colorCategory": "beige",
+    "colorHex": "#F6EFD4",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": [
+      {
+        "to": "Rapidash",
+        "method": "Leveling",
+        "level": 40
+      }
+    ]
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/rapidash.png",
+    "number": 78,
+    "name": "Rapidash",
+    "types": [
+      "Fire"
+    ],
+    "species": "Fire Horse Pokémon",
+    "height": 1.7,
+    "weight": 95.0,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Ungulates",
+      "Odd-toed"
+    ],
+    "inspirations": [
+      "Horse"
+    ],
+    "colorCategory": "beige",
+    "colorHex": "#F6EFD4",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": []
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/slowpoke.png",
+    "number": 79,
+    "name": "Slowpoke",
+    "types": [
+      "Psychic",
+      "Water"
+    ],
+    "species": "Dopey Pokémon",
+    "height": 1.2,
+    "weight": 36.0,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Ungulates",
+      "Even-toed"
+    ],
+    "inspirations": [
+      "Hippo",
+      "giant salamander"
+    ],
+    "colorCategory": "pink",
+    "colorHex": "#F3D1D9",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": [
+      {
+        "to": "Slowbro",
+        "method": "Leveling",
+        "level": 37
+      }
+    ]
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/slowbro.png",
+    "number": 80,
+    "name": "Slowbro",
+    "types": [
+      "Psychic",
+      "Water"
+    ],
+    "species": "Hermit Crab Pokémon",
+    "height": 1.6,
+    "weight": 78.5,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Ungulates",
+      "Even-toed"
+    ],
+    "inspirations": [
+      "Hippo",
+      "giant salamander"
+    ],
+    "colorCategory": "pink",
+    "colorHex": "#F3D1D9",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": []
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/magnemite.png",
+    "number": 81,
+    "name": "Magnemite",
+    "types": [
+      "Electric",
+      "Steel"
+    ],
+    "species": "Magnet Pokémon",
+    "height": 0.3,
+    "weight": 6.0,
+    "taxonomy": [
+      "Objects",
+      "Natural",
+      "Ore",
+      "Metals"
+    ],
+    "inspirations": [
+      "Magnet"
+    ],
+    "colorCategory": "white/black",
+    "colorHex": "#949695",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": [
+      {
+        "to": "Magneton",
+        "method": "Leveling",
+        "level": 30
+      }
+    ]
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/magneton.png",
+    "number": 82,
+    "name": "Magneton",
+    "types": [
+      "Electric",
+      "Steel"
+    ],
+    "species": "Magnet Pokémon",
+    "height": 1.0,
+    "weight": 60.0,
+    "taxonomy": [
+      "Objects",
+      "Natural",
+      "Ore",
+      "Metals"
+    ],
+    "inspirations": [
+      "Magnet"
+    ],
+    "colorCategory": "white/black",
+    "colorHex": "#949695",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": []
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/farfetchd.png",
+    "number": 83,
+    "name": "Farfetch'd",
+    "types": [
+      "Flying",
+      "Normal"
+    ],
+    "species": "Wild Duck Pokémon",
+    "height": 0.8,
+    "weight": 15.0,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Birds",
+      "Waterfowl"
+    ],
+    "inspirations": [
+      "Duck"
+    ],
+    "colorCategory": "brown",
+    "colorHex": "#B08D79",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": []
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/doduo.png",
+    "number": 84,
+    "name": "Doduo",
+    "types": [
+      "Flying",
+      "Normal"
+    ],
+    "species": "Twin Bird Pokémon",
+    "height": 1.4,
+    "weight": 39.2,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Birds",
+      "Ostriches"
+    ],
+    "inspirations": [
+      "Ostrich"
+    ],
+    "colorCategory": "brown",
+    "colorHex": "#B08D79",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": [
+      {
+        "to": "Dodrio",
+        "method": "Leveling",
+        "level": 31
+      }
+    ]
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/dodrio.png",
+    "number": 85,
+    "name": "Dodrio",
+    "types": [
+      "Flying",
+      "Normal"
+    ],
+    "species": "Triple Bird Pokémon",
+    "height": 1.8,
+    "weight": 85.2,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Birds",
+      "Ostriches"
+    ],
+    "inspirations": [
+      "Ostrich"
+    ],
+    "colorCategory": "brown",
+    "colorHex": "#B08D79",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": []
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/seel.png",
+    "number": 86,
+    "name": "Seel",
+    "types": [
+      "Water"
+    ],
+    "species": "Sea Lion Pokémon",
+    "height": 1.1,
+    "weight": 90.0,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Carnivores",
+      "Pinnipeds"
+    ],
+    "inspirations": [
+      "Harp seal pup"
+    ],
+    "colorCategory": "white",
+    "colorHex": "#EEF5FF",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": [
+      {
+        "to": "Dewgong",
+        "method": "Leveling",
+        "level": 34
+      }
+    ]
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/dewgong.png",
+    "number": 87,
+    "name": "Dewgong",
+    "types": [
+      "Ice",
+      "Water"
+    ],
+    "species": "Sea Lion Pokémon",
+    "height": 1.7,
+    "weight": 120.0,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Sirenia",
+      "Dugongs"
+    ],
+    "inspirations": [
+      "Dugong",
+      "harp seal"
+    ],
+    "colorCategory": "white",
+    "colorHex": "#EEF5FF",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": []
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/grimer.png",
+    "number": 88,
+    "name": "Grimer",
+    "types": [
+      "Poison"
+    ],
+    "species": "Sludge Pokémon",
+    "height": 0.9,
+    "weight": 30.0,
+    "taxonomy": [
+      "Objects",
+      "Man-made",
+      "By-products"
+    ],
+    "inspirations": [
+      "Sludge"
+    ],
+    "colorCategory": "purple",
+    "colorHex": "#AAADE3",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": [
+      {
+        "to": "Muk",
+        "method": "Leveling",
+        "level": 38
+      }
+    ]
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/muk.png",
+    "number": 89,
+    "name": "Muk",
+    "types": [
+      "Poison"
+    ],
+    "species": "Sludge Pokémon",
+    "height": 1.2,
+    "weight": 30.0,
+    "taxonomy": [
+      "Objects",
+      "Man-made",
+      "By-products"
+    ],
+    "inspirations": [
+      "Sludge"
+    ],
+    "colorCategory": "purple",
+    "colorHex": "#AAADE3",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": []
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/shellder.png",
+    "number": 90,
+    "name": "Shellder",
+    "types": [
+      "Water"
+    ],
+    "species": "Bivalve Pokémon",
+    "height": 0.3,
+    "weight": 4.0,
+    "taxonomy": [
+      "Animals",
+      "Invertebrates",
+      "Molluscs",
+      "Bivalves"
+    ],
+    "inspirations": [
+      "Oyster"
+    ],
+    "colorCategory": "purple",
+    "colorHex": "#AAADE3",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": [
+      {
+        "to": "Cloyster",
+        "method": "Waterstone",
+        "level": null
+      }
+    ]
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/cloyster.png",
+    "number": 91,
+    "name": "Cloyster",
+    "types": [
+      "Ice",
+      "Water"
+    ],
+    "species": "Bivalve Pokémon",
+    "height": 1.5,
+    "weight": 132.5,
+    "taxonomy": [
+      "Animals",
+      "Invertebrates",
+      "Molluscs",
+      "Bivalves"
+    ],
+    "inspirations": [
+      "Oyster"
+    ],
+    "colorCategory": "purple",
+    "colorHex": "#AAADE3",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": []
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/gastly.png",
+    "number": 92,
+    "name": "Gastly",
+    "types": [
+      "Ghost",
+      "Poison"
+    ],
+    "species": "Gas Pokémon",
+    "height": 1.3,
+    "weight": 0.1,
+    "taxonomy": [
+      "Sprites",
+      "Non-humanoid",
+      "Undead",
+      "Incorporeal"
+    ],
+    "inspirations": [
+      "Ghost",
+      "gas",
+      "hitodama"
+    ],
+    "colorCategory": "purple",
+    "colorHex": "#AAADE3",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": [
+      {
+        "to": "Haunter",
+        "method": "Leveling",
+        "level": 25
+      }
+    ]
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/haunter.png",
+    "number": 93,
+    "name": "Haunter",
+    "types": [
+      "Ghost",
+      "Poison"
+    ],
+    "species": "Gas Pokémon",
+    "height": 1.6,
+    "weight": 0.1,
+    "taxonomy": [
+      "Sprites",
+      "Non-humanoid",
+      "Undead",
+      "Incorporeal"
+    ],
+    "inspirations": [
+      "Evil spirit",
+      "gas"
+    ],
+    "colorCategory": "purple",
+    "colorHex": "#AAADE3",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": [
+      {
+        "to": "Gengar",
+        "method": "Trading",
+        "level": null
+      }
+    ]
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/gengar.png",
+    "number": 94,
+    "name": "Gengar",
+    "types": [
+      "Ghost",
+      "Poison"
+    ],
+    "species": "Shadow Pokémon",
+    "height": 1.5,
+    "weight": 40.5,
+    "taxonomy": [
+      "Sprites",
+      "Non-humanoid",
+      "Undead",
+      "Incorporeal"
+    ],
+    "inspirations": [
+      "Evil spirit",
+      "gas"
+    ],
+    "colorCategory": "purple",
+    "colorHex": "#AAADE3",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": []
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/onix.png",
+    "number": 95,
+    "name": "Onix",
+    "types": [
+      "Ground",
+      "Rock"
+    ],
+    "species": "Rock Snake Pokémon",
+    "height": 8.8,
+    "weight": 210.0,
+    "taxonomy": [
+      "Objects",
+      "Natural",
+      "Ore",
+      "Minerals"
+    ],
+    "inspirations": [
+      "Rock"
+    ],
+    "colorCategory": "white/black",
+    "colorHex": "#949695",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": []
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/drowzee.png",
+    "number": 96,
+    "name": "Drowzee",
+    "types": [
+      "Psychic"
+    ],
+    "species": "Hypnosis Pokémon",
+    "height": 1.0,
+    "weight": 32.4,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Ungulates",
+      "Odd-toed"
+    ],
+    "inspirations": [
+      "Malayan tapir",
+      "baku"
+    ],
+    "colorCategory": "black/yellow",
+    "colorHex": "#B99A48",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": [
+      {
+        "to": "Hypno",
+        "method": "Leveling",
+        "level": 26
+      }
+    ]
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/hypno.png",
+    "number": 97,
+    "name": "Hypno",
+    "types": [
+      "Psychic"
+    ],
+    "species": "Hypnosis Pokémon",
+    "height": 1.6,
+    "weight": 75.6,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Ungulates",
+      "Odd-toed"
+    ],
+    "inspirations": [
+      "Tapir",
+      "baku",
+      "hypnotist"
+    ],
+    "colorCategory": "yellow",
+    "colorHex": "#EECF73",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": []
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/krabby.png",
+    "number": 98,
+    "name": "Krabby",
+    "types": [
+      "Water"
+    ],
+    "species": "River Crab Pokémon",
+    "height": 0.4,
+    "weight": 6.5,
+    "taxonomy": [
+      "Animals",
+      "Invertebrates",
+      "Arthropods",
+      "Crustaceans"
+    ],
+    "inspirations": [
+      "Crab"
+    ],
+    "colorCategory": "orange",
+    "colorHex": "#ED9D78",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": [
+      {
+        "to": "Kingler",
+        "method": "Leveling",
+        "level": 28
+      }
+    ]
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/kingler.png",
+    "number": 99,
+    "name": "Kingler",
+    "types": [
+      "Water"
+    ],
+    "species": "Pincer Pokémon",
+    "height": 1.3,
+    "weight": 60.0,
+    "taxonomy": [
+      "Animals",
+      "Invertebrates",
+      "Arthropods",
+      "Crustaceans"
+    ],
+    "inspirations": [
+      "Fiddler crab"
+    ],
+    "colorCategory": "orange",
+    "colorHex": "#ED9D78",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": []
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/voltorb.png",
+    "number": 100,
+    "name": "Voltorb",
+    "types": [
+      "Electric"
+    ],
+    "species": "Ball Pokémon",
+    "height": 0.5,
+    "weight": 10.4,
+    "taxonomy": [
+      "Objects",
+      "Man-made",
+      "Others"
+    ],
+    "inspirations": [
+      "Poke Ball"
+    ],
+    "colorCategory": "pink/red",
+    "colorHex": "#FA7E97",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": [
+      {
+        "to": "Electrode",
+        "method": "Leveling",
+        "level": 30
+      }
+    ]
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/electrode.png",
+    "number": 101,
+    "name": "Electrode",
+    "types": [
+      "Electric"
+    ],
+    "species": "Ball Pokémon",
+    "height": 1.2,
+    "weight": 66.6,
+    "taxonomy": [
+      "Objects",
+      "Man-made",
+      "Others"
+    ],
+    "inspirations": [
+      "Poke Ball"
+    ],
+    "colorCategory": "pink/red",
+    "colorHex": "#FA7E97",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": []
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/exeggcute.png",
+    "number": 102,
+    "name": "Exeggcute",
+    "types": [
+      "Grass",
+      "Psychic"
+    ],
+    "species": "Egg Pokémon",
+    "height": 0.4,
+    "weight": 2.5,
+    "taxonomy": [
+      "Plants",
+      "Flowering",
+      "Woody-stemmed"
+    ],
+    "inspirations": [
+      "Palm tree seed",
+      "egg"
+    ],
+    "colorCategory": "pink",
+    "colorHex": "#F3D1D9",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": [
+      {
+        "to": "Exeggutor",
+        "method": "LeafStone",
+        "level": null
+      }
+    ]
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/exeggutor.png",
+    "number": 103,
+    "name": "Exeggutor",
+    "types": [
+      "Grass",
+      "Psychic"
+    ],
+    "species": "Coconut Pokémon",
+    "height": 2.0,
+    "weight": 120.0,
+    "taxonomy": [
+      "Plants",
+      "Flowering",
+      "Woody-stemmed"
+    ],
+    "inspirations": [
+      "Coconut tree"
+    ],
+    "colorCategory": "brown",
+    "colorHex": "#B08D79",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": []
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/cubone.png",
+    "number": 104,
+    "name": "Cubone",
+    "types": [
+      "Ground"
+    ],
+    "species": "Lonely Pokémon",
+    "height": 0.4,
+    "weight": 6.5,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Dinosaurs",
+      "Theropods"
+    ],
+    "inspirations": [
+      "Theropod"
+    ],
+    "colorCategory": "mud",
+    "colorHex": "#D3CEB1",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": [
+      {
+        "to": "Marowak",
+        "method": "Leveling",
+        "level": 28
+      }
+    ]
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/marowak.png",
+    "number": 105,
+    "name": "Marowak",
+    "types": [
+      "Ground"
+    ],
+    "species": "Bone Keeper Pokémon",
+    "height": 1.0,
+    "weight": 45.0,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Dinosaurs",
+      "Theropods"
+    ],
+    "inspirations": [
+      "Theropod"
+    ],
+    "colorCategory": "mud",
+    "colorHex": "#D3CEB1",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": []
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/hitmonlee.png",
+    "number": 106,
+    "name": "Hitmonlee",
+    "types": [
+      "Fighting"
+    ],
+    "species": "Kicking Pokémon",
+    "height": 1.5,
+    "weight": 49.8,
+    "taxonomy": [
+      "Sprites",
+      "Humanoid",
+      "Living things",
+      "Neutral"
+    ],
+    "inspirations": [
+      "Martial artist"
+    ],
+    "colorCategory": "brown",
+    "colorHex": "#B08D79",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": []
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/hitmonchan.png",
+    "number": 107,
+    "name": "Hitmonchan",
+    "types": [
+      "Fighting"
+    ],
+    "species": "Punching Pokémon",
+    "height": 1.4,
+    "weight": 50.2,
+    "taxonomy": [
+      "Sprites",
+      "Humanoid",
+      "Living things",
+      "Neutral"
+    ],
+    "inspirations": [
+      "Martial artist"
+    ],
+    "colorCategory": "brown",
+    "colorHex": "#B08D79",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": []
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/lickitung.png",
+    "number": 108,
+    "name": "Lickitung",
+    "types": [
+      "Normal"
+    ],
+    "species": "Licking Pokémon",
+    "height": 1.2,
+    "weight": 65.5,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Amphibians",
+      "Salamanders"
+    ],
+    "inspirations": [
+      "Lung salamander",
+      "akaname"
+    ],
+    "colorCategory": "pink",
+    "colorHex": "#F3D1D9",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": []
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/koffing.png",
+    "number": 109,
+    "name": "Koffing",
+    "types": [
+      "Poison"
+    ],
+    "species": "Poison Gas Pokémon",
+    "height": 0.6,
+    "weight": 1.0,
+    "taxonomy": [
+      "Objects",
+      "Man-made",
+      "By-products"
+    ],
+    "inspirations": [
+      "Smog"
+    ],
+    "colorCategory": "purple",
+    "colorHex": "#AAADE3",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": [
+      {
+        "to": "Weezing",
+        "method": "Leveling",
+        "level": 35
+      }
+    ]
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/weezing.png",
+    "number": 110,
+    "name": "Weezing",
+    "types": [
+      "Poison"
+    ],
+    "species": "Poison Gas Pokémon",
+    "height": 1.2,
+    "weight": 9.5,
+    "taxonomy": [
+      "Objects",
+      "Man-made",
+      "By-products"
+    ],
+    "inspirations": [
+      "Smog"
+    ],
+    "colorCategory": "purple",
+    "colorHex": "#AAADE3",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": []
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/rhyhorn.png",
+    "number": 111,
+    "name": "Rhyhorn",
+    "types": [
+      "Ground",
+      "Rock"
+    ],
+    "species": "Spikes Pokémon",
+    "height": 1.0,
+    "weight": 115.0,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Ungulates",
+      "Odd-toed"
+    ],
+    "inspirations": [
+      "rhinoceros"
+    ],
+    "colorCategory": "grey",
+    "colorHex": "#ABB5C6",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": [
+      {
+        "to": "Rhydon",
+        "method": "Leveling",
+        "level": 42
+      }
+    ]
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/rhydon.png",
+    "number": 112,
+    "name": "Rhydon",
+    "types": [
+      "Ground",
+      "Rock"
+    ],
+    "species": "Drill Pokémon",
+    "height": 1.9,
+    "weight": 120.0,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Ungulates",
+      "Odd-toed"
+    ],
+    "inspirations": [
+      "rhinoceros"
+    ],
+    "colorCategory": "grey",
+    "colorHex": "#ABB5C6",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": []
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/chansey.png",
+    "number": 113,
+    "name": "Chansey",
+    "types": [
+      "Normal"
+    ],
+    "species": "Egg Pokémon",
+    "height": 1.1,
+    "weight": 34.6,
+    "taxonomy": [
+      "Sprites",
+      "Non-humanoid",
+      "Living things",
+      "Light"
+    ],
+    "inspirations": [
+      "Nurse"
+    ],
+    "colorCategory": "pink",
+    "colorHex": "#F3D1D9",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": []
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/tangela.png",
+    "number": 114,
+    "name": "Tangela",
+    "types": [
+      "Grass"
+    ],
+    "species": "Vine Pokémon",
+    "height": 1.0,
+    "weight": 35.0,
+    "taxonomy": [
+      "Plants",
+      "Non-flowering",
+      "Soft-stemmed",
+      "Vines"
+    ],
+    "inspirations": [
+      "Vines"
+    ],
+    "colorCategory": "black/blue",
+    "colorHex": "#678DB7",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": []
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/kangaskhan.png",
+    "number": 115,
+    "name": "Kangaskhan",
+    "types": [
+      "Normal"
+    ],
+    "species": "Parent Pokémon",
+    "height": 2.2,
+    "weight": 80.0,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Marsupials",
+      "Kangaroos"
+    ],
+    "inspirations": [
+      "Kangaroo"
+    ],
+    "colorCategory": "brown",
+    "colorHex": "#B08D79",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": []
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/horsea.png",
+    "number": 116,
+    "name": "Horsea",
+    "types": [
+      "Water"
+    ],
+    "species": "Dragon Pokémon",
+    "height": 0.4,
+    "weight": 8.0,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Fish",
+      "Syngnathids"
+    ],
+    "inspirations": [
+      "Seahorse"
+    ],
+    "colorCategory": "blue",
+    "colorHex": "#B1DDF2",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": [
+      {
+        "to": "Seadra",
+        "method": "Leveling",
+        "level": 32
+      }
+    ]
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/seadra.png",
+    "number": 117,
+    "name": "Seadra",
+    "types": [
+      "Water"
+    ],
+    "species": "Dragon Pokémon",
+    "height": 1.2,
+    "weight": 25.0,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Fish",
+      "Syngnathids"
+    ],
+    "inspirations": [
+      "Seahorse"
+    ],
+    "colorCategory": "blue",
+    "colorHex": "#B1DDF2",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": []
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/goldeen.png",
+    "number": 118,
+    "name": "Goldeen",
+    "types": [
+      "Water"
+    ],
+    "species": "Goldfish Pokémon",
+    "height": 0.6,
+    "weight": 15.0,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Fish",
+      "Freshwater fish"
+    ],
+    "inspirations": [
+      "Curly fantail goldfish"
+    ],
+    "colorCategory": "orange",
+    "colorHex": "#ED9D78",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": [
+      {
+        "to": "Seaking",
+        "method": "Leveling",
+        "level": 33
+      }
+    ]
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/seaking.png",
+    "number": 119,
+    "name": "Seaking",
+    "types": [
+      "Water"
+    ],
+    "species": "Goldfish Pokémon",
+    "height": 1.3,
+    "weight": 39.0,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Fish",
+      "Freshwater fish"
+    ],
+    "inspirations": [
+      "Goldfish"
+    ],
+    "colorCategory": "orange",
+    "colorHex": "#ED9D78",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": []
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/staryu.png",
+    "number": 120,
+    "name": "Staryu",
+    "types": [
+      "Water"
+    ],
+    "species": "Star Shape Pokémon",
+    "height": 0.8,
+    "weight": 34.5,
+    "taxonomy": [
+      "Animals",
+      "Invertebrates",
+      "Echinoderms"
+    ],
+    "inspirations": [
+      "Starfish"
+    ],
+    "colorCategory": "brown",
+    "colorHex": "#B08D79",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": [
+      {
+        "to": "Starmie",
+        "method": "Waterstone",
+        "level": null
+      }
+    ]
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/starmie.png",
+    "number": 121,
+    "name": "Starmie",
+    "types": [
+      "Psychic",
+      "Water"
+    ],
+    "species": "Mysterious Pokémon",
+    "height": 1.1,
+    "weight": 80.0,
+    "taxonomy": [
+      "Animals",
+      "Invertebrates",
+      "Echinoderms"
+    ],
+    "inspirations": [
+      "Starfish"
+    ],
+    "colorCategory": "purple",
+    "colorHex": "#AAADE3",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": []
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/mr-mime.png",
+    "number": 122,
+    "name": "Mr. Mime",
+    "types": [
+      "Fairy",
+      "Psychic"
+    ],
+    "species": "Barrier Pokémon",
+    "height": 1.3,
+    "weight": 54.5,
+    "taxonomy": [
+      "Sprites",
+      "Humanoid",
+      "Living things",
+      "Neutral"
+    ],
+    "inspirations": [
+      "Mime artist"
+    ],
+    "colorCategory": "pink/red",
+    "colorHex": "#FA7E97",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": []
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/scyther.png",
+    "number": 123,
+    "name": "Scyther",
+    "types": [
+      "Bug",
+      "Flying"
+    ],
+    "species": "Mantis Pokémon",
+    "height": 1.5,
+    "weight": 56.0,
+    "taxonomy": [
+      "Animals",
+      "Invertebrates",
+      "Arthropods",
+      "Insects (flying)"
+    ],
+    "inspirations": [
+      "Praying mantis"
+    ],
+    "colorCategory": "green",
+    "colorHex": "#B0CA95",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": []
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/jynx.png",
+    "number": 124,
+    "name": "Jynx",
+    "types": [
+      "Ice",
+      "Psychic"
+    ],
+    "species": "Human Shape Pokémon",
+    "height": 1.4,
+    "weight": 40.6,
+    "taxonomy": [
+      "Sprites",
+      "Myths/Legends",
+      "Japanese"
+    ],
+    "inspirations": [
+      "Yama-uba"
+    ],
+    "colorCategory": "red",
+    "colorHex": "#EB6A59",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": []
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/electabuzz.png",
+    "number": 125,
+    "name": "Electabuzz",
+    "types": [
+      "Electric"
+    ],
+    "species": "Electric Pokémon",
+    "height": 1.1,
+    "weight": 30.0,
+    "taxonomy": [
+      "Sprites",
+      "Myths/Legends",
+      "Japanese"
+    ],
+    "inspirations": [
+      "Raijin"
+    ],
+    "colorCategory": "yellow",
+    "colorHex": "#EECF73",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": []
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/magmar.png",
+    "number": 126,
+    "name": "Magmar",
+    "types": [
+      "Fire"
+    ],
+    "species": "Spitfire Pokémon",
+    "height": 1.3,
+    "weight": 44.5,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Birds",
+      "Waterfowl"
+    ],
+    "inspirations": [
+      "Duck",
+      "karura"
+    ],
+    "colorCategory": "orange/black",
+    "colorHex": "#D47145",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": []
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/pinsir.png",
+    "number": 127,
+    "name": "Pinsir",
+    "types": [
+      "Bug"
+    ],
+    "species": "Stag Beetle Pokémon",
+    "height": 1.5,
+    "weight": 55.0,
+    "taxonomy": [
+      "Animals",
+      "Invertebrates",
+      "Arthropods",
+      "Insects (flying)"
+    ],
+    "inspirations": [
+      "Miyama stag beetle"
+    ],
+    "colorCategory": "brown",
+    "colorHex": "#B08D79",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": []
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/tauros.png",
+    "number": 128,
+    "name": "Tauros",
+    "types": [
+      "Normal"
+    ],
+    "species": "Wild Bull Pokémon",
+    "height": 1.4,
+    "weight": 88.4,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Ungulates",
+      "Even-toed"
+    ],
+    "inspirations": [
+      "Bison",
+      "bull"
+    ],
+    "colorCategory": "brown",
+    "colorHex": "#B08D79",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": []
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/magikarp.png",
+    "number": 129,
+    "name": "Magikarp",
+    "types": [
+      "Water"
+    ],
+    "species": "Fish Pokémon",
+    "height": 0.9,
+    "weight": 10.0,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Fish",
+      "Freshwater fish"
+    ],
+    "inspirations": [
+      "Carp"
+    ],
+    "colorCategory": "orange",
+    "colorHex": "#ED9D78",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": [
+      {
+        "to": "Gyarados",
+        "method": "Leveling",
+        "level": 20
+      }
+    ]
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/gyarados.png",
+    "number": 130,
+    "name": "Gyarados",
+    "types": [
+      "Flying",
+      "Water"
+    ],
+    "species": "Atrocious Pokémon",
+    "height": 6.5,
+    "weight": 235.0,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Reptiles",
+      "Dragons"
+    ],
+    "inspirations": [
+      "Chinese dragon"
+    ],
+    "colorCategory": "blue",
+    "colorHex": "#B1DDF2",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": []
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/lapras.png",
+    "number": 131,
+    "name": "Lapras",
+    "types": [
+      "Ice",
+      "Water"
+    ],
+    "species": "Transport Pokémon",
+    "height": 2.5,
+    "weight": 220.0,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Plesiosaurs"
+    ],
+    "inspirations": [
+      "Loch Ness monster",
+      "Plesiosaur"
+    ],
+    "colorCategory": "blue",
+    "colorHex": "#B1DDF2",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": []
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/ditto.png",
+    "number": 132,
+    "name": "Ditto",
+    "types": [
+      "Normal"
+    ],
+    "species": "Transform Pokémon",
+    "height": 0.3,
+    "weight": 4.0,
+    "taxonomy": [
+      "Unexplained"
+    ],
+    "inspirations": [
+      "Smiley face",
+      "amoeba"
+    ],
+    "colorCategory": "purple",
+    "colorHex": "#AAADE3",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": []
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/eevee.png",
+    "number": 133,
+    "name": "Eevee",
+    "types": [
+      "Normal"
+    ],
+    "species": "Evolution Pokémon",
+    "height": 0.3,
+    "weight": 6.5,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Carnivores",
+      "Eevee"
+    ],
+    "inspirations": [
+      "Cat",
+      "Fox",
+      "dog"
+    ],
+    "colorCategory": "brown",
+    "colorHex": "#B08D79",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": [
+      {
+        "to": "Flareon",
+        "method": "Firestone",
+        "level": null
+      },
+      {
+        "to": "Jolteon",
+        "method": "ThunderStone",
+        "level": null
+      },
+      {
+        "to": "Vaporeon",
+        "method": "Waterstone",
+        "level": null
+      }
+    ]
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/vaporeon.png",
+    "number": 134,
+    "name": "Vaporeon",
+    "types": [
+      "Water"
+    ],
+    "species": "Bubble Jet Pokémon",
+    "height": 1.0,
+    "weight": 29.0,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Carnivores",
+      "Eevee"
+    ],
+    "inspirations": [
+      "Cat",
+      "Fox",
+      "dog",
+      "mermaid"
+    ],
+    "colorCategory": "teal",
+    "colorHex": "#88C9CB",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": []
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/jolteon.png",
+    "number": 135,
+    "name": "Jolteon",
+    "types": [
+      "Electric"
+    ],
+    "species": "Lightning Pokémon",
+    "height": 0.8,
+    "weight": 24.5,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Carnivores",
+      "Eevee"
+    ],
+    "inspirations": [
+      "Cat",
+      "Fox",
+      "dog",
+      "raiju"
+    ],
+    "colorCategory": "yellow",
+    "colorHex": "#EECF73",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": []
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/flareon.png",
+    "number": 136,
+    "name": "Flareon",
+    "types": [
+      "Fire"
+    ],
+    "species": "Flame Pokémon",
+    "height": 0.9,
+    "weight": 25.0,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Vertebrates",
+      "Eevee"
+    ],
+    "inspirations": [
+      "Cat",
+      "Fox",
+      "dog"
+    ],
+    "colorCategory": "orange",
+    "colorHex": "#ED9D78",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": []
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/porygon.png",
+    "number": 137,
+    "name": "Porygon",
+    "types": [
+      "Normal"
+    ],
+    "species": "Virtual Pokémon",
+    "height": 0.8,
+    "weight": 36.5,
+    "taxonomy": [
+      "Artificial",
+      "Man-made"
+    ],
+    "inspirations": [
+      "Polygons"
+    ],
+    "colorCategory": "pink/red",
+    "colorHex": "#FA7E97",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": []
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/omanyte.png",
+    "number": 138,
+    "name": "Omanyte",
+    "types": [
+      "Rock",
+      "Water"
+    ],
+    "species": "Spiral Pokémon",
+    "height": 0.4,
+    "weight": 7.5,
+    "taxonomy": [
+      "Animals",
+      "Invertebrates",
+      "Molluscs",
+      "Cephalopods"
+    ],
+    "inspirations": [
+      "Nautilus"
+    ],
+    "colorCategory": "blue",
+    "colorHex": "#B1DDF2",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": [
+      {
+        "to": "Omastar",
+        "method": "Leveling",
+        "level": 40
+      }
+    ]
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/omastar.png",
+    "number": 139,
+    "name": "Omastar",
+    "types": [
+      "Rock",
+      "Water"
+    ],
+    "species": "Spiral Pokémon",
+    "height": 1.0,
+    "weight": 35.0,
+    "taxonomy": [
+      "Animals",
+      "Invertebrates",
+      "Molluscs",
+      "Cephalopods"
+    ],
+    "inspirations": [
+      "Nautilus"
+    ],
+    "colorCategory": "blue",
+    "colorHex": "#B1DDF2",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": []
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/kabuto.png",
+    "number": 140,
+    "name": "Kabuto",
+    "types": [
+      "Rock",
+      "Water"
+    ],
+    "species": "Shellfish Pokémon",
+    "height": 0.5,
+    "weight": 11.5,
+    "taxonomy": [
+      "Animals",
+      "Invertebrates",
+      "Arthropods",
+      "Crustaceans"
+    ],
+    "inspirations": [
+      "Horseshoe crab"
+    ],
+    "colorCategory": "brown",
+    "colorHex": "#B08D79",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": [
+      {
+        "to": "Kabutops",
+        "method": "Leveling",
+        "level": 40
+      }
+    ]
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/kabutops.png",
+    "number": 141,
+    "name": "Kabutops",
+    "types": [
+      "Rock",
+      "Water"
+    ],
+    "species": "Shellfish Pokémon",
+    "height": 1.3,
+    "weight": 40.5,
+    "taxonomy": [
+      "Animals",
+      "Invertebrates",
+      "Arthropods",
+      "Crustaceans"
+    ],
+    "inspirations": [
+      "Horseshoe crab"
+    ],
+    "colorCategory": "brown",
+    "colorHex": "#B08D79",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": []
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/aerodactyl.png",
+    "number": 142,
+    "name": "Aerodactyl",
+    "types": [
+      "Flying",
+      "Rock"
+    ],
+    "species": "Fossil Pokémon",
+    "height": 1.8,
+    "weight": 59.0,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Pterosaurs"
+    ],
+    "inspirations": [
+      "Pterosaur"
+    ],
+    "colorCategory": "purple/grey",
+    "colorHex": "#E2D4E3",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": []
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/snorlax.png",
+    "number": 143,
+    "name": "Snorlax",
+    "types": [
+      "Normal"
+    ],
+    "species": "Sleeping Pokémon",
+    "height": 2.1,
+    "weight": 460.0,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Carnivores",
+      "Bears"
+    ],
+    "inspirations": [
+      "Bear"
+    ],
+    "colorCategory": "beige",
+    "colorHex": "#F6EFD4",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": []
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/articuno.png",
+    "number": 144,
+    "name": "Articuno",
+    "types": [
+      "Flying",
+      "Ice"
+    ],
+    "species": "Freeze Pokémon",
+    "height": 1.7,
+    "weight": 55.4,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Birds",
+      "Legendary birds"
+    ],
+    "inspirations": [
+      "Legendary bird"
+    ],
+    "colorCategory": "blue",
+    "colorHex": "#B1DDF2",
+    "legendary": true,
+    "mythical": false,
+    "evolutions": []
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/zapdos.png",
+    "number": 145,
+    "name": "Zapdos",
+    "types": [
+      "Electric",
+      "Flying"
+    ],
+    "species": "Electric Pokémon",
+    "height": 1.6,
+    "weight": 52.6,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Birds",
+      "Legendary birds"
+    ],
+    "inspirations": [
+      "Legendary bird"
+    ],
+    "colorCategory": "yellow",
+    "colorHex": "#EECF73",
+    "legendary": true,
+    "mythical": false,
+    "evolutions": []
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/moltres.png",
+    "number": 146,
+    "name": "Moltres",
+    "types": [
+      "Fire",
+      "Flying"
+    ],
+    "species": "Flame Pokémon",
+    "height": 2.0,
+    "weight": 60.0,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Birds",
+      "Legendary birds"
+    ],
+    "inspirations": [
+      "Legendary bird"
+    ],
+    "colorCategory": "fire",
+    "colorHex": "#F1B770",
+    "legendary": true,
+    "mythical": false,
+    "evolutions": []
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/dratini.png",
+    "number": 147,
+    "name": "Dratini",
+    "types": [
+      "Dragon"
+    ],
+    "species": "Dragon Pokémon",
+    "height": 1.8,
+    "weight": 3.3,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Reptiles",
+      "Dragons"
+    ],
+    "inspirations": [
+      "Chinese dragon"
+    ],
+    "colorCategory": "blue",
+    "colorHex": "#B1DDF2",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": [
+      {
+        "to": "Dragonair",
+        "method": "Leveling",
+        "level": 30
+      }
+    ]
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/dragonair.png",
+    "number": 148,
+    "name": "Dragonair",
+    "types": [
+      "Dragon"
+    ],
+    "species": "Dragon Pokémon",
+    "height": 4.0,
+    "weight": 16.5,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Reptiles",
+      "Dragons"
+    ],
+    "inspirations": [
+      "Chinese dragon"
+    ],
+    "colorCategory": "blue",
+    "colorHex": "#B1DDF2",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": [
+      {
+        "to": "Dragonite",
+        "method": "Leveling",
+        "level": 55
+      }
+    ]
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/dragonite.png",
+    "number": 149,
+    "name": "Dragonite",
+    "types": [
+      "Dragon",
+      "Flying"
+    ],
+    "species": "Dragon Pokémon",
+    "height": 2.2,
+    "weight": 210.0,
+    "taxonomy": [
+      "Animals",
+      "Vertebrates",
+      "Reptiles",
+      "Dragons"
+    ],
+    "inspirations": [
+      "European dragon",
+      "kaiju"
+    ],
+    "colorCategory": "yellow",
+    "colorHex": "#EECF73",
+    "legendary": false,
+    "mythical": false,
+    "evolutions": []
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/mewtwo.png",
+    "number": 150,
+    "name": "Mewtwo",
+    "types": [
+      "Psychic"
+    ],
+    "species": "Genetic Pokémon",
+    "height": 2.0,
+    "weight": 122.0,
+    "taxonomy": [
+      "Artificial",
+      "Genetically modified"
+    ],
+    "inspirations": [
+      "Mew"
+    ],
+    "colorCategory": "purple/grey",
+    "colorHex": "#E2D4E3",
+    "legendary": true,
+    "mythical": false,
+    "evolutions": []
+  },
+  {
+    "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/mew.png",
+    "number": 151,
+    "name": "Mew",
+    "types": [
+      "Psychic"
+    ],
+    "species": "New Species Pokémon",
+    "height": 0.4,
+    "weight": 4.0,
+    "taxonomy": [
+      "Unexplained"
+    ],
+    "inspirations": [
+      "Embryo"
+    ],
+    "colorCategory": null,
+    "colorHex": null,
+    "legendary": false,
+    "mythical": true,
+    "evolutions": []
+  }
+]

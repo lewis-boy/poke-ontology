@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+.env.local
+.vite/
+.DS_Store
+*.tsbuildinfo
+
+# Pokémon sprite files downloaded from PokéSprite.
+public/sprites/pokemon/*.png

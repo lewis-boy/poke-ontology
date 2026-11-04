@@ -1,0 +1,913 @@
+{
+  "source": "https://github.com/msikma/pokesprite",
+  "collection": "pokemon-gen8/regular",
+  "baseUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/",
+  "pokemon": [
+    {
+      "number": 1,
+      "name": "Bulbasaur",
+      "slug": "bulbasaur",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/bulbasaur.png"
+    },
+    {
+      "number": 2,
+      "name": "Ivysaur",
+      "slug": "ivysaur",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/ivysaur.png"
+    },
+    {
+      "number": 3,
+      "name": "Venusaur",
+      "slug": "venusaur",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/venusaur.png"
+    },
+    {
+      "number": 4,
+      "name": "Charmander",
+      "slug": "charmander",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/charmander.png"
+    },
+    {
+      "number": 5,
+      "name": "Charmeleon",
+      "slug": "charmeleon",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/charmeleon.png"
+    },
+    {
+      "number": 6,
+      "name": "Charizard",
+      "slug": "charizard",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/charizard.png"
+    },
+    {
+      "number": 7,
+      "name": "Squirtle",
+      "slug": "squirtle",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/squirtle.png"
+    },
+    {
+      "number": 8,
+      "name": "Wartortle",
+      "slug": "wartortle",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/wartortle.png"
+    },
+    {
+      "number": 9,
+      "name": "Blastoise",
+      "slug": "blastoise",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/blastoise.png"
+    },
+    {
+      "number": 10,
+      "name": "Caterpie",
+      "slug": "caterpie",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/caterpie.png"
+    },
+    {
+      "number": 11,
+      "name": "Metapod",
+      "slug": "metapod",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/metapod.png"
+    },
+    {
+      "number": 12,
+      "name": "Butterfree",
+      "slug": "butterfree",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/butterfree.png"
+    },
+    {
+      "number": 13,
+      "name": "Weedle",
+      "slug": "weedle",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/weedle.png"
+    },
+    {
+      "number": 14,
+      "name": "Kakuna",
+      "slug": "kakuna",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/kakuna.png"
+    },
+    {
+      "number": 15,
+      "name": "Beedrill",
+      "slug": "beedrill",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/beedrill.png"
+    },
+    {
+      "number": 16,
+      "name": "Pidgey",
+      "slug": "pidgey",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/pidgey.png"
+    },
+    {
+      "number": 17,
+      "name": "Pidgeotto",
+      "slug": "pidgeotto",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/pidgeotto.png"
+    },
+    {
+      "number": 18,
+      "name": "Pidgeot",
+      "slug": "pidgeot",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/pidgeot.png"
+    },
+    {
+      "number": 19,
+      "name": "Rattata",
+      "slug": "rattata",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/rattata.png"
+    },
+    {
+      "number": 20,
+      "name": "Raticate",
+      "slug": "raticate",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/raticate.png"
+    },
+    {
+      "number": 21,
+      "name": "Spearow",
+      "slug": "spearow",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/spearow.png"
+    },
+    {
+      "number": 22,
+      "name": "Fearow",
+      "slug": "fearow",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/fearow.png"
+    },
+    {
+      "number": 23,
+      "name": "Ekans",
+      "slug": "ekans",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/ekans.png"
+    },
+    {
+      "number": 24,
+      "name": "Arbok",
+      "slug": "arbok",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/arbok.png"
+    },
+    {
+      "number": 25,
+      "name": "Pikachu",
+      "slug": "pikachu",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/pikachu.png"
+    },
+    {
+      "number": 26,
+      "name": "Raichu",
+      "slug": "raichu",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/raichu.png"
+    },
+    {
+      "number": 27,
+      "name": "Sandshrew",
+      "slug": "sandshrew",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/sandshrew.png"
+    },
+    {
+      "number": 28,
+      "name": "Sandslash",
+      "slug": "sandslash",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/sandslash.png"
+    },
+    {
+      "number": 29,
+      "name": "Nidoran♀",
+      "slug": "nidoran-f",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/nidoran-f.png"
+    },
+    {
+      "number": 30,
+      "name": "Nidorina",
+      "slug": "nidorina",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/nidorina.png"
+    },
+    {
+      "number": 31,
+      "name": "Nidoqueen",
+      "slug": "nidoqueen",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/nidoqueen.png"
+    },
+    {
+      "number": 32,
+      "name": "Nidoran♂",
+      "slug": "nidoran-m",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/nidoran-m.png"
+    },
+    {
+      "number": 33,
+      "name": "Nidorino",
+      "slug": "nidorino",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/nidorino.png"
+    },
+    {
+      "number": 34,
+      "name": "Nidoking",
+      "slug": "nidoking",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/nidoking.png"
+    },
+    {
+      "number": 35,
+      "name": "Clefairy",
+      "slug": "clefairy",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/clefairy.png"
+    },
+    {
+      "number": 36,
+      "name": "Clefable",
+      "slug": "clefable",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/clefable.png"
+    },
+    {
+      "number": 37,
+      "name": "Vulpix",
+      "slug": "vulpix",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/vulpix.png"
+    },
+    {
+      "number": 38,
+      "name": "Ninetales",
+      "slug": "ninetales",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/ninetales.png"
+    },
+    {
+      "number": 39,
+      "name": "Jigglypuff",
+      "slug": "jigglypuff",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/jigglypuff.png"
+    },
+    {
+      "number": 40,
+      "name": "Wigglytuff",
+      "slug": "wigglytuff",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/wigglytuff.png"
+    },
+    {
+      "number": 41,
+      "name": "Zubat",
+      "slug": "zubat",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/zubat.png"
+    },
+    {
+      "number": 42,
+      "name": "Golbat",
+      "slug": "golbat",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/golbat.png"
+    },
+    {
+      "number": 43,
+      "name": "Oddish",
+      "slug": "oddish",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/oddish.png"
+    },
+    {
+      "number": 44,
+      "name": "Gloom",
+      "slug": "gloom",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/gloom.png"
+    },
+    {
+      "number": 45,
+      "name": "Vileplume",
+      "slug": "vileplume",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/vileplume.png"
+    },
+    {
+      "number": 46,
+      "name": "Paras",
+      "slug": "paras",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/paras.png"
+    },
+    {
+      "number": 47,
+      "name": "Parasect",
+      "slug": "parasect",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/parasect.png"
+    },
+    {
+      "number": 48,
+      "name": "Venonat",
+      "slug": "venonat",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/venonat.png"
+    },
+    {
+      "number": 49,
+      "name": "Venomoth",
+      "slug": "venomoth",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/venomoth.png"
+    },
+    {
+      "number": 50,
+      "name": "Diglett",
+      "slug": "diglett",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/diglett.png"
+    },
+    {
+      "number": 51,
+      "name": "Dugtrio",
+      "slug": "dugtrio",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/dugtrio.png"
+    },
+    {
+      "number": 52,
+      "name": "Meowth",
+      "slug": "meowth",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/meowth.png"
+    },
+    {
+      "number": 53,
+      "name": "Persian",
+      "slug": "persian",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/persian.png"
+    },
+    {
+      "number": 54,
+      "name": "Psyduck",
+      "slug": "psyduck",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/psyduck.png"
+    },
+    {
+      "number": 55,
+      "name": "Golduck",
+      "slug": "golduck",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/golduck.png"
+    },
+    {
+      "number": 56,
+      "name": "Mankey",
+      "slug": "mankey",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/mankey.png"
+    },
+    {
+      "number": 57,
+      "name": "Primeape",
+      "slug": "primeape",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/primeape.png"
+    },
+    {
+      "number": 58,
+      "name": "Growlithe",
+      "slug": "growlithe",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/growlithe.png"
+    },
+    {
+      "number": 59,
+      "name": "Arcanine",
+      "slug": "arcanine",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/arcanine.png"
+    },
+    {
+      "number": 60,
+      "name": "Poliwag",
+      "slug": "poliwag",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/poliwag.png"
+    },
+    {
+      "number": 61,
+      "name": "Poliwhirl",
+      "slug": "poliwhirl",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/poliwhirl.png"
+    },
+    {
+      "number": 62,
+      "name": "Poliwrath",
+      "slug": "poliwrath",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/poliwrath.png"
+    },
+    {
+      "number": 63,
+      "name": "Abra",
+      "slug": "abra",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/abra.png"
+    },
+    {
+      "number": 64,
+      "name": "Kadabra",
+      "slug": "kadabra",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/kadabra.png"
+    },
+    {
+      "number": 65,
+      "name": "Alakazam",
+      "slug": "alakazam",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/alakazam.png"
+    },
+    {
+      "number": 66,
+      "name": "Machop",
+      "slug": "machop",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/machop.png"
+    },
+    {
+      "number": 67,
+      "name": "Machoke",
+      "slug": "machoke",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/machoke.png"
+    },
+    {
+      "number": 68,
+      "name": "Machamp",
+      "slug": "machamp",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/machamp.png"
+    },
+    {
+      "number": 69,
+      "name": "Bellsprout",
+      "slug": "bellsprout",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/bellsprout.png"
+    },
+    {
+      "number": 70,
+      "name": "Weepinbell",
+      "slug": "weepinbell",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/weepinbell.png"
+    },
+    {
+      "number": 71,
+      "name": "Victreebel",
+      "slug": "victreebel",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/victreebel.png"
+    },
+    {
+      "number": 72,
+      "name": "Tentacool",
+      "slug": "tentacool",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/tentacool.png"
+    },
+    {
+      "number": 73,
+      "name": "Tentacruel",
+      "slug": "tentacruel",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/tentacruel.png"
+    },
+    {
+      "number": 74,
+      "name": "Geodude",
+      "slug": "geodude",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/geodude.png"
+    },
+    {
+      "number": 75,
+      "name": "Graveler",
+      "slug": "graveler",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/graveler.png"
+    },
+    {
+      "number": 76,
+      "name": "Golem",
+      "slug": "golem",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/golem.png"
+    },
+    {
+      "number": 77,
+      "name": "Ponyta",
+      "slug": "ponyta",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/ponyta.png"
+    },
+    {
+      "number": 78,
+      "name": "Rapidash",
+      "slug": "rapidash",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/rapidash.png"
+    },
+    {
+      "number": 79,
+      "name": "Slowpoke",
+      "slug": "slowpoke",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/slowpoke.png"
+    },
+    {
+      "number": 80,
+      "name": "Slowbro",
+      "slug": "slowbro",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/slowbro.png"
+    },
+    {
+      "number": 81,
+      "name": "Magnemite",
+      "slug": "magnemite",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/magnemite.png"
+    },
+    {
+      "number": 82,
+      "name": "Magneton",
+      "slug": "magneton",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/magneton.png"
+    },
+    {
+      "number": 83,
+      "name": "Farfetch'd",
+      "slug": "farfetchd",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/farfetchd.png"
+    },
+    {
+      "number": 84,
+      "name": "Doduo",
+      "slug": "doduo",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/doduo.png"
+    },
+    {
+      "number": 85,
+      "name": "Dodrio",
+      "slug": "dodrio",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/dodrio.png"
+    },
+    {
+      "number": 86,
+      "name": "Seel",
+      "slug": "seel",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/seel.png"
+    },
+    {
+      "number": 87,
+      "name": "Dewgong",
+      "slug": "dewgong",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/dewgong.png"
+    },
+    {
+      "number": 88,
+      "name": "Grimer",
+      "slug": "grimer",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/grimer.png"
+    },
+    {
+      "number": 89,
+      "name": "Muk",
+      "slug": "muk",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/muk.png"
+    },
+    {
+      "number": 90,
+      "name": "Shellder",
+      "slug": "shellder",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/shellder.png"
+    },
+    {
+      "number": 91,
+      "name": "Cloyster",
+      "slug": "cloyster",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/cloyster.png"
+    },
+    {
+      "number": 92,
+      "name": "Gastly",
+      "slug": "gastly",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/gastly.png"
+    },
+    {
+      "number": 93,
+      "name": "Haunter",
+      "slug": "haunter",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/haunter.png"
+    },
+    {
+      "number": 94,
+      "name": "Gengar",
+      "slug": "gengar",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/gengar.png"
+    },
+    {
+      "number": 95,
+      "name": "Onix",
+      "slug": "onix",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/onix.png"
+    },
+    {
+      "number": 96,
+      "name": "Drowzee",
+      "slug": "drowzee",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/drowzee.png"
+    },
+    {
+      "number": 97,
+      "name": "Hypno",
+      "slug": "hypno",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/hypno.png"
+    },
+    {
+      "number": 98,
+      "name": "Krabby",
+      "slug": "krabby",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/krabby.png"
+    },
+    {
+      "number": 99,
+      "name": "Kingler",
+      "slug": "kingler",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/kingler.png"
+    },
+    {
+      "number": 100,
+      "name": "Voltorb",
+      "slug": "voltorb",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/voltorb.png"
+    },
+    {
+      "number": 101,
+      "name": "Electrode",
+      "slug": "electrode",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/electrode.png"
+    },
+    {
+      "number": 102,
+      "name": "Exeggcute",
+      "slug": "exeggcute",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/exeggcute.png"
+    },
+    {
+      "number": 103,
+      "name": "Exeggutor",
+      "slug": "exeggutor",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/exeggutor.png"
+    },
+    {
+      "number": 104,
+      "name": "Cubone",
+      "slug": "cubone",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/cubone.png"
+    },
+    {
+      "number": 105,
+      "name": "Marowak",
+      "slug": "marowak",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/marowak.png"
+    },
+    {
+      "number": 106,
+      "name": "Hitmonlee",
+      "slug": "hitmonlee",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/hitmonlee.png"
+    },
+    {
+      "number": 107,
+      "name": "Hitmonchan",
+      "slug": "hitmonchan",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/hitmonchan.png"
+    },
+    {
+      "number": 108,
+      "name": "Lickitung",
+      "slug": "lickitung",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/lickitung.png"
+    },
+    {
+      "number": 109,
+      "name": "Koffing",
+      "slug": "koffing",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/koffing.png"
+    },
+    {
+      "number": 110,
+      "name": "Weezing",
+      "slug": "weezing",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/weezing.png"
+    },
+    {
+      "number": 111,
+      "name": "Rhyhorn",
+      "slug": "rhyhorn",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/rhyhorn.png"
+    },
+    {
+      "number": 112,
+      "name": "Rhydon",
+      "slug": "rhydon",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/rhydon.png"
+    },
+    {
+      "number": 113,
+      "name": "Chansey",
+      "slug": "chansey",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/chansey.png"
+    },
+    {
+      "number": 114,
+      "name": "Tangela",
+      "slug": "tangela",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/tangela.png"
+    },
+    {
+      "number": 115,
+      "name": "Kangaskhan",
+      "slug": "kangaskhan",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/kangaskhan.png"
+    },
+    {
+      "number": 116,
+      "name": "Horsea",
+      "slug": "horsea",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/horsea.png"
+    },
+    {
+      "number": 117,
+      "name": "Seadra",
+      "slug": "seadra",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/seadra.png"
+    },
+    {
+      "number": 118,
+      "name": "Goldeen",
+      "slug": "goldeen",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/goldeen.png"
+    },
+    {
+      "number": 119,
+      "name": "Seaking",
+      "slug": "seaking",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/seaking.png"
+    },
+    {
+      "number": 120,
+      "name": "Staryu",
+      "slug": "staryu",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/staryu.png"
+    },
+    {
+      "number": 121,
+      "name": "Starmie",
+      "slug": "starmie",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/starmie.png"
+    },
+    {
+      "number": 122,
+      "name": "Mr. Mime",
+      "slug": "mr-mime",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/mr-mime.png"
+    },
+    {
+      "number": 123,
+      "name": "Scyther",
+      "slug": "scyther",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/scyther.png"
+    },
+    {
+      "number": 124,
+      "name": "Jynx",
+      "slug": "jynx",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/jynx.png"
+    },
+    {
+      "number": 125,
+      "name": "Electabuzz",
+      "slug": "electabuzz",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/electabuzz.png"
+    },
+    {
+      "number": 126,
+      "name": "Magmar",
+      "slug": "magmar",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/magmar.png"
+    },
+    {
+      "number": 127,
+      "name": "Pinsir",
+      "slug": "pinsir",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/pinsir.png"
+    },
+    {
+      "number": 128,
+      "name": "Tauros",
+      "slug": "tauros",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/tauros.png"
+    },
+    {
+      "number": 129,
+      "name": "Magikarp",
+      "slug": "magikarp",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/magikarp.png"
+    },
+    {
+      "number": 130,
+      "name": "Gyarados",
+      "slug": "gyarados",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/gyarados.png"
+    },
+    {
+      "number": 131,
+      "name": "Lapras",
+      "slug": "lapras",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/lapras.png"
+    },
+    {
+      "number": 132,
+      "name": "Ditto",
+      "slug": "ditto",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/ditto.png"
+    },
+    {
+      "number": 133,
+      "name": "Eevee",
+      "slug": "eevee",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/eevee.png"
+    },
+    {
+      "number": 134,
+      "name": "Vaporeon",
+      "slug": "vaporeon",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/vaporeon.png"
+    },
+    {
+      "number": 135,
+      "name": "Jolteon",
+      "slug": "jolteon",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/jolteon.png"
+    },
+    {
+      "number": 136,
+      "name": "Flareon",
+      "slug": "flareon",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/flareon.png"
+    },
+    {
+      "number": 137,
+      "name": "Porygon",
+      "slug": "porygon",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/porygon.png"
+    },
+    {
+      "number": 138,
+      "name": "Omanyte",
+      "slug": "omanyte",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/omanyte.png"
+    },
+    {
+      "number": 139,
+      "name": "Omastar",
+      "slug": "omastar",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/omastar.png"
+    },
+    {
+      "number": 140,
+      "name": "Kabuto",
+      "slug": "kabuto",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/kabuto.png"
+    },
+    {
+      "number": 141,
+      "name": "Kabutops",
+      "slug": "kabutops",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/kabutops.png"
+    },
+    {
+      "number": 142,
+      "name": "Aerodactyl",
+      "slug": "aerodactyl",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/aerodactyl.png"
+    },
+    {
+      "number": 143,
+      "name": "Snorlax",
+      "slug": "snorlax",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/snorlax.png"
+    },
+    {
+      "number": 144,
+      "name": "Articuno",
+      "slug": "articuno",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/articuno.png"
+    },
+    {
+      "number": 145,
+      "name": "Zapdos",
+      "slug": "zapdos",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/zapdos.png"
+    },
+    {
+      "number": 146,
+      "name": "Moltres",
+      "slug": "moltres",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/moltres.png"
+    },
+    {
+      "number": 147,
+      "name": "Dratini",
+      "slug": "dratini",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/dratini.png"
+    },
+    {
+      "number": 148,
+      "name": "Dragonair",
+      "slug": "dragonair",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/dragonair.png"
+    },
+    {
+      "number": 149,
+      "name": "Dragonite",
+      "slug": "dragonite",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/dragonite.png"
+    },
+    {
+      "number": 150,
+      "name": "Mewtwo",
+      "slug": "mewtwo",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/mewtwo.png"
+    },
+    {
+      "number": 151,
+      "name": "Mew",
+      "slug": "mew",
+      "spriteUrl": "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/mew.png"
+    }
+  ]
+}

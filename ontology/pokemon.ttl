@@ -1,0 +1,4629 @@
+# DexDeck V2 — Generation I Pokémon semantic knowledge graph
+# Built from the cleaned source ontology. Color labels and hex swatches were
+# imported verbatim from Straits Times Tree of Life JSON (150 standard forms).
+# Mew (#151) was absent from that tree and has no asserted color.
+# All scientific notes and the scienceNote property have been removed.
+# Source: https://www.straitstimes.com/multimedia/graphics/2026/02/pokemon-tree-of-life/index.html
+# OWL property-chain evolution inference remains defined, not materialized.
+
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix poke: <https://example.org/pokemon/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tax: <https://example.org/pokemon/taxonomy/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+poke:Aerodactyl a poke:Pokemon ;
+    rdfs:label "Aerodactyl" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Pterosaurs ;
+    poke:colorCategory "purple/grey"^^xsd:string ;
+    poke:colorHex "#E2D4E3"^^xsd:string ;
+    poke:editorialDescription "It was revived from genetic material preserved in amber. Its body is built for flying, making it slow and clumsy on the ground." ;
+    poke:hasType poke:Flying,
+        poke:Rock ;
+    poke:heightMeters 1.8 ;
+    poke:inspiredBy tax:Motif_Pterosaur ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 142 ;
+    poke:partOfSpecies poke:Fossil ;
+    poke:weightKilograms 59.0 .
+
+poke:Articuno a poke:LegendaryPokemon ;
+    rdfs:label "Articuno" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Birds_LegendaryBirds ;
+    poke:colorCategory "blue"^^xsd:string ;
+    poke:colorHex "#B1DDF2"^^xsd:string ;
+    poke:editorialDescription "It manipulates sub- zero temperatures with its wings. It is said the flapping of its wings chills the surrounding air molecules, triggering flurries of snow." ;
+    poke:hasType poke:Flying,
+        poke:Ice ;
+    poke:heightMeters 1.7 ;
+    poke:inspiredBy tax:Motif_LegendaryBird ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 144 ;
+    poke:partOfSpecies poke:Freeze ;
+    poke:weightKilograms 55.4 .
+
+poke:Chansey a poke:Pokemon ;
+    rdfs:label "Chansey" ;
+    poke:classifiedUnder tax:Taxon_Sprites_NonHumanoid_LivingThings_Light ;
+    poke:colorCategory "pink"^^xsd:string ;
+    poke:colorHex "#F3D1D9"^^xsd:string ;
+    poke:editorialDescription "Often seen walking carefully to keep its egg safe, this kind Pokemon lays eggs and shares nutritious food with those who are injured." ;
+    poke:hasType poke:Normal ;
+    poke:heightMeters 1.1 ;
+    poke:inspiredBy tax:Motif_Nurse ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 113 ;
+    poke:partOfSpecies poke:Egg ;
+    poke:weightKilograms 34.6 .
+
+poke:Dark a poke:Type .
+
+poke:Ditto a poke:Pokemon ;
+    rdfs:label "Ditto" ;
+    poke:classifiedUnder tax:Taxon_Unexplained ;
+    poke:colorCategory "purple"^^xsd:string ;
+    poke:colorHex "#AAADE3"^^xsd:string ;
+    poke:editorialDescription "Based on the smiley face emoticon, the Pokemon can take on different looks. But it is unable to keep up with its disguises when it is made to laugh." ;
+    poke:hasType poke:Normal ;
+    poke:heightMeters 0.3 ;
+    poke:inspiredBy tax:Motif_Amoeba,
+        tax:Motif_SmileyFace ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 132 ;
+    poke:partOfSpecies poke:Transform ;
+    poke:weightKilograms 4.0 .
+
+poke:Electabuzz a poke:Pokemon ;
+    rdfs:label "Electabuzz" ;
+    poke:classifiedUnder tax:Taxon_Sprites_MythsLegends_Japanese ;
+    poke:colorCategory "yellow"^^xsd:string ;
+    poke:colorHex "#EECF73"^^xsd:string ;
+    poke:editorialDescription "Likely to be inspired by Raijin, the Japanese god of lightning, thunder and storms, the Pokemon climbs tall trees during bad weather to wait for lightning strikes. Its body is able to emit electricity constantly." ;
+    poke:hasType poke:Electric ;
+    poke:heightMeters 1.1 ;
+    poke:inspiredBy tax:Motif_Raijin ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 125 ;
+    poke:partOfSpecies poke:ElectricCategory ;
+    poke:weightKilograms 30.0 .
+
+poke:Farfetchd a poke:Pokemon ;
+    rdfs:label "Farfetch'd" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Birds_Waterfowl ;
+    poke:colorCategory "brown"^^xsd:string ;
+    poke:colorHex "#B08D79"^^xsd:string ;
+    poke:editorialDescription "It uses its cherished leek as a sword when attacked. It appears to be inspired by the Japanese saying \"a duck comes bearing green onions\", which refers to a person that is an easy target." ;
+    poke:hasType poke:Flying,
+        poke:Normal ;
+    poke:heightMeters 0.8 ;
+    poke:inspiredBy tax:Motif_Duck ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 83 ;
+    poke:partOfSpecies poke:WildDuck ;
+    poke:weightKilograms 15.0 .
+
+poke:Hitmonchan a poke:Pokemon ;
+    rdfs:label "Hitmonchan" ;
+    poke:classifiedUnder tax:Taxon_Sprites_Humanoid_LivingThings_Neutral ;
+    poke:colorCategory "brown"^^xsd:string ;
+    poke:colorHex "#B08D79"^^xsd:string ;
+    poke:editorialDescription "The Pokemon appears to have been inspired by fighting styles that utilise the arms, taking on enemies by punching them. Its name is believed to be a nod to martial arts actor Jackie Chan." ;
+    poke:hasType poke:Fighting ;
+    poke:heightMeters 1.4 ;
+    poke:inspiredBy tax:Motif_MartialArtist ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 107 ;
+    poke:partOfSpecies poke:Punching ;
+    poke:weightKilograms 50.2 .
+
+poke:Hitmonlee a poke:Pokemon ;
+    rdfs:label "Hitmonlee" ;
+    poke:classifiedUnder tax:Taxon_Sprites_Humanoid_LivingThings_Neutral ;
+    poke:colorCategory "brown"^^xsd:string ;
+    poke:colorHex "#B08D79"^^xsd:string ;
+    poke:editorialDescription "It can stretch the ligaments in its legs, which allows it to increase how far it kicks. It appears to personify martial arts based on kicking. Its name is thought to be a homage to the late martial artist Bruce Lee." ;
+    poke:hasType poke:Fighting ;
+    poke:heightMeters 1.5 ;
+    poke:inspiredBy tax:Motif_MartialArtist ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 106 ;
+    poke:partOfSpecies poke:Kicking ;
+    poke:weightKilograms 49.8 .
+
+poke:Jynx a poke:Pokemon ;
+    rdfs:label "Jynx" ;
+    poke:classifiedUnder tax:Taxon_Sprites_MythsLegends_Japanese ;
+    poke:colorCategory "red"^^xsd:string ;
+    poke:colorHex "#EB6A59"^^xsd:string ;
+    poke:editorialDescription "Its cries are similar to the human language. It appears to be inspired by the yama-uba, an evil spirit in Japanese mythology that resembles an old woman." ;
+    poke:hasType poke:Ice,
+        poke:Psychic ;
+    poke:heightMeters 1.4 ;
+    poke:inspiredBy tax:Motif_YamaUba ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 124 ;
+    poke:partOfSpecies poke:HumanShape ;
+    poke:weightKilograms 40.6 .
+
+poke:Kangaskhan a poke:Pokemon ;
+    rdfs:label "Kangaskhan" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Marsupials_Kangaroos ;
+    poke:colorCategory "brown"^^xsd:string ;
+    poke:colorHex "#B08D79"^^xsd:string ;
+    poke:editorialDescription "Kangaskhan keeps its young in its pouch. It will not forgive anyone who harms its child." ;
+    poke:hasType poke:Normal ;
+    poke:heightMeters 2.2 ;
+    poke:inspiredBy tax:Motif_Kangaroo ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 115 ;
+    poke:partOfSpecies poke:Parent ;
+    poke:weightKilograms 80.0 .
+
+poke:Lapras a poke:Pokemon ;
+    rdfs:label "Lapras" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Plesiosaurs ;
+    poke:colorCategory "blue"^^xsd:string ;
+    poke:colorHex "#B1DDF2"^^xsd:string ;
+    poke:editorialDescription "Able to understand human speech, the Pokemon is said to bear a resemblance to the Loch Ness monster, a mythical creature in Scottish folklore. The Pokemon carries people across water on its back." ;
+    poke:hasType poke:Ice,
+        poke:Water ;
+    poke:heightMeters 2.5 ;
+    poke:inspiredBy tax:Motif_LochNessMonster,
+        tax:Motif_Plesiosaur ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 131 ;
+    poke:partOfSpecies poke:Transport ;
+    poke:weightKilograms 220.0 .
+
+poke:Lickitung a poke:Pokemon ;
+    rdfs:label "Lickitung" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Amphibians_Salamanders ;
+    poke:colorCategory "pink"^^xsd:string ;
+    poke:colorHex "#F3D1D9"^^xsd:string ;
+    poke:editorialDescription "It checks out its surroundings by licking them. Once the Pokemon's saliva is boiled down, it becomes an adhesive. Its behaviour resembles that of the akaname, a Japanese supernatural being that licks filth." ;
+    poke:hasType poke:Normal ;
+    poke:heightMeters 1.2 ;
+    poke:inspiredBy tax:Motif_Akaname,
+        tax:Motif_LungSalamander ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 108 ;
+    poke:partOfSpecies poke:Licking ;
+    poke:weightKilograms 65.5 .
+
+poke:Magmar a poke:Pokemon ;
+    rdfs:label "Magmar" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Birds_Waterfowl ;
+    poke:colorCategory "orange/black"^^xsd:string ;
+    poke:colorHex "#D47145"^^xsd:string ;
+    poke:editorialDescription "Possibly inspired by karura, a fire- breathing being with a bird-like head from Japanese mythology, the Pokemon's body temperature is more than 1,000 deg C. Usually found near a volcano, it heals itself by bathing in lava." ;
+    poke:hasType poke:Fire ;
+    poke:heightMeters 1.3 ;
+    poke:inspiredBy tax:Motif_Duck,
+        tax:Motif_Karura ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 126 ;
+    poke:partOfSpecies poke:Spitfire ;
+    poke:weightKilograms 44.5 .
+
+poke:Mew a poke:MythicalPokemon ;
+    rdfs:label "Mew" ;
+    poke:classifiedUnder tax:Taxon_Unexplained ;
+    poke:editorialDescription "Mew is believed to harbour the genetic codes of all Pokemon. It can turn invisible whenever it wants." ;
+    poke:hasType poke:Psychic ;
+    poke:heightMeters 0.4 ;
+    poke:inspiredBy tax:Motif_Embryo ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 151 ;
+    poke:partOfSpecies poke:NewSpecies ;
+    poke:weightKilograms 4.0 .
+
+poke:Mewtwo a poke:LegendaryPokemon ;
+    rdfs:label "Mewtwo" ;
+    poke:classifiedUnder tax:Taxon_Artificial_GeneticallyModified ;
+    poke:colorCategory "purple/grey"^^xsd:string ;
+    poke:colorHex "#E2D4E3"^^xsd:string ;
+    poke:editorialDescription "Born from genetic manipulation, Mewtwo is a product of human engineering. Despite its power, it could not be instilled with a sense of compassion." ;
+    poke:hasType poke:Psychic ;
+    poke:heightMeters 2.0 ;
+    poke:inspiredBy tax:Motif_Mew ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 150 ;
+    poke:partOfSpecies poke:Genetic ;
+    poke:weightKilograms 122.0 .
+
+poke:Moltres a poke:LegendaryPokemon ;
+    rdfs:label "Moltres" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Birds_LegendaryBirds ;
+    poke:colorCategory "fire"^^xsd:string ;
+    poke:colorHex "#F1B770"^^xsd:string ;
+    poke:editorialDescription "A master of fire, this legendary bird is known to submerge itself in volcanic magma to heal its injuries. It is likely based on the phoenix." ;
+    poke:hasType poke:Fire,
+        poke:Flying ;
+    poke:heightMeters 2.0 ;
+    poke:inspiredBy tax:Motif_LegendaryBird ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 146 ;
+    poke:partOfSpecies poke:Flame ;
+    poke:weightKilograms 60.0 .
+
+poke:MrMime a poke:Pokemon ;
+    rdfs:label "Mr. Mime" ;
+    poke:classifiedUnder tax:Taxon_Sprites_Humanoid_LivingThings_Neutral ;
+    poke:colorCategory "pink/red"^^xsd:string ;
+    poke:colorHex "#FA7E97"^^xsd:string ;
+    poke:editorialDescription "Its palms are thought to have grown larger for pantomiming. While the walls created by mime artists are not real, this Pokemon uses its fingers to turn air into solid, invisible walls." ;
+    poke:hasType poke:Fairy,
+        poke:Psychic ;
+    poke:heightMeters 1.3 ;
+    poke:inspiredBy tax:Motif_MimeArtist ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 122 ;
+    poke:partOfSpecies poke:Barrier ;
+    poke:weightKilograms 54.5 .
+
+poke:Onix a poke:Pokemon ;
+    rdfs:label "Onix" ;
+    poke:classifiedUnder tax:Taxon_Objects_Natural_Ore_Minerals ;
+    poke:colorCategory "white/black"^^xsd:string ;
+    poke:colorHex "#949695"^^xsd:string ;
+    poke:editorialDescription "It absorbs hard objects as it digs through the ground, strengthening its body. The magnet in its brain helps it stay on course during its digs." ;
+    poke:hasType poke:Ground,
+        poke:Rock ;
+    poke:heightMeters 8.8 ;
+    poke:inspiredBy tax:Motif_Rock ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 95 ;
+    poke:partOfSpecies poke:RockSnake ;
+    poke:weightKilograms 210.0 .
+
+poke:Pinsir a poke:Pokemon ;
+    rdfs:label "Pinsir" ;
+    poke:classifiedUnder tax:Taxon_Animals_Invertebrates_Arthropods_InsectsFlying ;
+    poke:colorCategory "brown"^^xsd:string ;
+    poke:colorHex "#B08D79"^^xsd:string ;
+    poke:editorialDescription "It clashes with Vikavolt, another bug Pokemon, over territory. However, it gets along with Heracross in the region of Alola. It dislikes the cold." ;
+    poke:hasType poke:Bug ;
+    poke:heightMeters 1.5 ;
+    poke:inspiredBy tax:Motif_MiyamaStagBeetle ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 127 ;
+    poke:partOfSpecies poke:StagBeetle ;
+    poke:weightKilograms 55.0 .
+
+poke:Porygon a poke:Pokemon ;
+    rdfs:label "Porygon" ;
+    poke:classifiedUnder tax:Taxon_Artificial_ManMade ;
+    poke:colorCategory "pink/red"^^xsd:string ;
+    poke:colorHex "#FA7E97"^^xsd:string ;
+    poke:editorialDescription "It does not breathe as it was created using advanced scientific means. It can move around in cyberspace." ;
+    poke:hasType poke:Normal ;
+    poke:heightMeters 0.8 ;
+    poke:inspiredBy tax:Motif_Polygons ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 137 ;
+    poke:partOfSpecies poke:Virtual ;
+    poke:weightKilograms 36.5 .
+
+poke:Scyther a poke:Pokemon ;
+    rdfs:label "Scyther" ;
+    poke:classifiedUnder tax:Taxon_Animals_Invertebrates_Arthropods_InsectsFlying ;
+    poke:colorCategory "green"^^xsd:string ;
+    poke:colorHex "#B0CA95"^^xsd:string ;
+    poke:editorialDescription "The speed at which it uses scythes to cut through grass is beyond what the human eye can keep up with." ;
+    poke:hasType poke:Bug,
+        poke:Flying ;
+    poke:heightMeters 1.5 ;
+    poke:inspiredBy tax:Motif_PrayingMantis ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 123 ;
+    poke:partOfSpecies poke:Mantis ;
+    poke:weightKilograms 56.0 .
+
+poke:Snorlax a poke:Pokemon ;
+    rdfs:label "Snorlax" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Carnivores_Bears ;
+    poke:colorCategory "beige"^^xsd:string ;
+    poke:colorHex "#F6EFD4"^^xsd:string ;
+    poke:editorialDescription "The Pokemon's appearance and habits are inspired by Game Freak developer Koji Nishino. It is known to be always hungry." ;
+    poke:hasType poke:Normal ;
+    poke:heightMeters 2.1 ;
+    poke:inspiredBy tax:Motif_Bear ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 143 ;
+    poke:partOfSpecies poke:Sleeping ;
+    poke:weightKilograms 460.0 .
+
+poke:Tangela a poke:Pokemon ;
+    rdfs:label "Tangela" ;
+    poke:classifiedUnder tax:Taxon_Plants_NonFlowering_SoftStemmed_Vines ;
+    poke:colorCategory "black/blue"^^xsd:string ;
+    poke:colorHex "#678DB7"^^xsd:string ;
+    poke:editorialDescription "Its vines snap easily, allowing it to escape quickly when grabbed. The lost vines are replaced the next day. Its true identity is concealed beneath." ;
+    poke:hasType poke:Grass ;
+    poke:heightMeters 1.0 ;
+    poke:inspiredBy tax:Motif_Vines ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 114 ;
+    poke:partOfSpecies poke:Vine ;
+    poke:weightKilograms 35.0 .
+
+poke:Tauros a poke:Pokemon ;
+    rdfs:label "Tauros" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Ungulates_EvenToed ;
+    poke:colorCategory "brown"^^xsd:string ;
+    poke:colorHex "#B08D79"^^xsd:string ;
+    poke:editorialDescription "Likely inspired by the Taurus zodiac sign – represented by a bull – the Pokemon charges at enemies." ;
+    poke:hasType poke:Normal ;
+    poke:heightMeters 1.4 ;
+    poke:inspiredBy tax:Motif_Bison,
+        tax:Motif_Bull ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 128 ;
+    poke:partOfSpecies poke:WildBull ;
+    poke:weightKilograms 88.4 .
+
+poke:Zapdos a poke:LegendaryPokemon ;
+    rdfs:label "Zapdos" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Birds_LegendaryBirds ;
+    poke:colorCategory "yellow"^^xsd:string ;
+    poke:colorHex "#EECF73"^^xsd:string ;
+    poke:editorialDescription "Likely inspired by the thunderbird, a powerful spirit of native American lore, the Pokemon taps electricity as its power and is said to dwell within storm clouds." ;
+    poke:hasType poke:Electric,
+        poke:Flying ;
+    poke:heightMeters 1.6 ;
+    poke:inspiredBy tax:Motif_LegendaryBird ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 145 ;
+    poke:partOfSpecies poke:ElectricCategory ;
+    poke:weightKilograms 52.6 .
+
+poke:classifiedUnder a owl:ObjectProperty ;
+    rdfs:label "classified under" ;
+    rdfs:domain poke:Pokemon ;
+    rdfs:range poke:TaxonomicCategory .
+
+poke:colorCategory a owl:DatatypeProperty ;
+    rdfs:label "source colour category" ;
+    rdfs:comment "Display-color grouping from the Straits Times Tree of Life dataset; not an official canonical Pokémon colour." ;
+    rdfs:domain poke:Pokemon ;
+    rdfs:range xsd:string .
+
+poke:colorHex a owl:DatatypeProperty ;
+    rdfs:label "source colour swatch" ;
+    rdfs:comment "Illustrative colour hex from the Straits Times Tree of Life visualisation, not measured dominant-colour data." ;
+    rdfs:domain poke:Pokemon ;
+    rdfs:range xsd:string .
+
+poke:editorialDescription a owl:AnnotationProperty ;
+    rdfs:label "Straits Times description" ;
+    rdfs:comment "Article-authored description, not automatically treated as official canon." .
+
+poke:evolvesTo a owl:ObjectProperty ;
+    rdfs:domain poke:Pokemon ;
+    rdfs:range poke:Pokemon ;
+    owl:propertyChainAxiom ( poke:hasEvolution poke:toPokemon ) .
+
+poke:evolvesVia a owl:ObjectProperty ;
+    rdfs:domain poke:Evolution ;
+    rdfs:range poke:EvolutionaryMethod .
+
+poke:fromPokemon a owl:ObjectProperty ;
+    rdfs:domain poke:Evolution ;
+    rdfs:range poke:Pokemon .
+
+poke:hasType a owl:ObjectProperty ;
+    rdfs:domain poke:Pokemon ;
+    rdfs:range poke:Type .
+
+poke:heightMeters a owl:DatatypeProperty ;
+    rdfs:domain poke:Pokemon ;
+    rdfs:range xsd:decimal .
+
+poke:inspiredBy a owl:ObjectProperty ;
+    rdfs:label "inspired by" ;
+    rdfs:domain poke:Pokemon ;
+    rdfs:range poke:InspirationMotif .
+
+poke:introducedIn a owl:ObjectProperty ;
+    rdfs:domain poke:Pokemon ;
+    rdfs:range poke:Generation .
+
+poke:minimumLevel a owl:DatatypeProperty ;
+    rdfs:domain poke:Evolution ;
+    rdfs:range xsd:integer .
+
+poke:nationalPokedexNumber a owl:DatatypeProperty ;
+    rdfs:label "National Pokédex number" ;
+    rdfs:comment "Original integer identifier for Gen I standard forms." ;
+    rdfs:range xsd:integer .
+
+poke:partOfSpecies a owl:ObjectProperty ;
+    rdfs:domain poke:Pokemon ;
+    rdfs:range poke:Species .
+
+poke:weightKilograms a owl:DatatypeProperty ;
+    rdfs:domain poke:Pokemon ;
+    rdfs:range xsd:decimal .
+
+poke:Abra a poke:Pokemon ;
+    rdfs:label "Abra" ;
+    poke:classifiedUnder tax:Taxon_Sprites_MythsLegends_Japanese ;
+    poke:colorCategory "yellow"^^xsd:string ;
+    poke:colorHex "#EECF73"^^xsd:string ;
+    poke:editorialDescription "It can read minds and will teleport when threatened. It resembles a kitsune, an intelligent fox spirit that can shapeshift. Its name references \"abracadabra\", an incantation used in magic." ;
+    poke:hasEvolution poke:AbraToKadabra ;
+    poke:hasType poke:Psychic ;
+    poke:heightMeters 0.9 ;
+    poke:inspiredBy tax:Motif_Kitsune ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 63 ;
+    poke:partOfSpecies poke:Psi ;
+    poke:weightKilograms 19.5 .
+
+poke:AbraToKadabra a poke:Evolution ;
+    poke:evolvesVia poke:Leveling ;
+    poke:fromPokemon poke:Abra ;
+    poke:minimumLevel 16 ;
+    poke:toPokemon poke:Kadabra .
+
+poke:Alakazam a poke:Pokemon ;
+    rdfs:label "Alakazam" ;
+    poke:classifiedUnder tax:Taxon_Sprites_MythsLegends_Japanese ;
+    poke:colorCategory "yellow"^^xsd:string ;
+    poke:colorHex "#EECF73"^^xsd:string ;
+    poke:editorialDescription "Its head becomes bigger and heavier as it gets older. Its psychic strength is linked to the weight of its head. It resembles a kitsune, an intelligent fox spirit that can shapeshift. Its name references alakazam, an incantation used in magic." ;
+    poke:hasType poke:Psychic ;
+    poke:heightMeters 1.5 ;
+    poke:inspiredBy tax:Motif_Kitsune ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 65 ;
+    poke:partOfSpecies poke:Psi ;
+    poke:weightKilograms 48.0 .
+
+poke:Arbok a poke:Pokemon ;
+    rdfs:label "Arbok" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Reptiles_Snakes ;
+    poke:colorCategory "purple/grey"^^xsd:string ;
+    poke:colorHex "#E2D4E3"^^xsd:string ;
+    poke:editorialDescription "The design of a frightening face on its belly is said to be able to cause weak foes to flee. Its name is a variation of \"cobra\" spelt backwards." ;
+    poke:hasType poke:Poison ;
+    poke:heightMeters 3.5 ;
+    poke:inspiredBy tax:Motif_Cobra ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 24 ;
+    poke:partOfSpecies poke:Cobra ;
+    poke:weightKilograms 65.0 .
+
+poke:Arcanine a poke:Pokemon ;
+    rdfs:label "Arcanine" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Carnivores_Canines ;
+    poke:colorCategory "orange"^^xsd:string ;
+    poke:colorHex "#ED9D78"^^xsd:string ;
+    poke:editorialDescription "Based on an ancient picture scroll, it is believed that many people were attracted to its elegant running style. Its bark is said to make people grovel." ;
+    poke:hasType poke:Fire ;
+    poke:heightMeters 1.9 ;
+    poke:inspiredBy tax:Motif_KaiKenDog ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 59 ;
+    poke:partOfSpecies poke:Legendary ;
+    poke:weightKilograms 155.0 .
+
+poke:Atrocious a poke:Species ;
+    rdfs:label "Atrocious Pokémon" .
+
+poke:Barrier a poke:Species ;
+    rdfs:label "Barrier Pokémon" .
+
+poke:Beak a poke:Species ;
+    rdfs:label "Beak Pokémon" .
+
+poke:Beedrill a poke:Pokemon ;
+    rdfs:label "Beedrill" ;
+    poke:classifiedUnder tax:Taxon_Animals_Invertebrates_Arthropods_InsectsFlying ;
+    poke:colorCategory "yellow"^^xsd:string ;
+    poke:colorHex "#EECF73"^^xsd:string ;
+    poke:editorialDescription "Beedrill will defend its territory fiercely if angered." ;
+    poke:hasType poke:Bug,
+        poke:Poison ;
+    poke:heightMeters 1.0 ;
+    poke:inspiredBy tax:Motif_AsianGiantHornet ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 15 ;
+    poke:partOfSpecies poke:PoisonBee ;
+    poke:weightKilograms 29.5 .
+
+poke:Bellsprout a poke:Pokemon ;
+    rdfs:label "Bellsprout" ;
+    poke:classifiedUnder tax:Taxon_Plants_Flowering_SoftStemmed_Carnivorous ;
+    poke:colorCategory "yellow"^^xsd:string ;
+    poke:colorHex "#EECF73"^^xsd:string ;
+    poke:editorialDescription "This Pokemon hydrates itself by planting its feet deep underground. It uses its thin vines to reach out when it senses movement nearby." ;
+    poke:hasEvolution poke:BellsproutToWeepinbell ;
+    poke:hasType poke:Grass,
+        poke:Poison ;
+    poke:heightMeters 0.7 ;
+    poke:inspiredBy tax:Motif_PitcherPlant ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 69 ;
+    poke:partOfSpecies poke:Flower ;
+    poke:weightKilograms 4.0 .
+
+poke:BellsproutToWeepinbell a poke:Evolution ;
+    poke:evolvesVia poke:Leveling ;
+    poke:fromPokemon poke:Bellsprout ;
+    poke:minimumLevel 21 ;
+    poke:toPokemon poke:Weepinbell .
+
+poke:Blastoise a poke:Pokemon ;
+    rdfs:label "Blastoise" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Reptiles_Turtles ;
+    poke:colorCategory "blue"^^xsd:string ;
+    poke:colorHex "#B1DDF2"^^xsd:string ;
+    poke:editorialDescription "It uses the jet nozzles on the shell to propel itself towards enemies with the force of a rocket. To brace itself for the recoil that comes with firing the water jets, this Pokemon can increase its body weight." ;
+    poke:hasType poke:Water ;
+    poke:heightMeters 1.6 ;
+    poke:inspiredBy tax:Motif_PondTurtle,
+        tax:Motif_Tank ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 9 ;
+    poke:partOfSpecies poke:Shellfish ;
+    poke:weightKilograms 85.5 .
+
+poke:BoneKeeper a poke:Species ;
+    rdfs:label "Bone Keeper Pokémon" .
+
+poke:BubbleJet a poke:Species ;
+    rdfs:label "Bubble Jet Pokémon" .
+
+poke:Bulbasaur a poke:Pokemon ;
+    rdfs:label "Bulbasaur" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Amphibians_Frogs ;
+    poke:colorCategory "teal"^^xsd:string ;
+    poke:colorHex "#88C9CB"^^xsd:string ;
+    poke:editorialDescription "It carries a seed on its back from birth and grows by absorbing nutrients from the seed." ;
+    poke:hasEvolution poke:BulbasaurToIvysaur ;
+    poke:hasType poke:Grass,
+        poke:Poison ;
+    poke:heightMeters 0.7 ;
+    poke:inspiredBy tax:Motif_HornedFrog ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 1 ;
+    poke:partOfSpecies poke:Seed ;
+    poke:weightKilograms 6.9 .
+
+poke:BulbasaurToIvysaur a poke:Evolution ;
+    poke:evolvesVia poke:Leveling ;
+    poke:fromPokemon poke:Bulbasaur ;
+    poke:minimumLevel 16 ;
+    poke:toPokemon poke:Ivysaur .
+
+poke:Butterfly a poke:Species ;
+    rdfs:label "Butterfly Pokémon" .
+
+poke:Butterfree a poke:Pokemon ;
+    rdfs:label "Butterfree" ;
+    poke:classifiedUnder tax:Taxon_Animals_Invertebrates_Arthropods_InsectsFlying ;
+    poke:colorCategory "white/black"^^xsd:string ;
+    poke:colorHex "#949695"^^xsd:string ;
+    poke:editorialDescription "Its wings can expel toxic dust into the air. It collects honey with the hairs on its legs." ;
+    poke:hasType poke:Bug,
+        poke:Flying ;
+    poke:heightMeters 1.1 ;
+    poke:inspiredBy tax:Motif_BlackVeinedWhiteButterfly ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 12 ;
+    poke:partOfSpecies poke:Butterfly ;
+    poke:weightKilograms 32.0 .
+
+poke:Caterpie a poke:Pokemon ;
+    rdfs:label "Caterpie" ;
+    poke:classifiedUnder tax:Taxon_Animals_Invertebrates_Arthropods_InsectsFlying ;
+    poke:colorCategory "green"^^xsd:string ;
+    poke:colorHex "#B0CA95"^^xsd:string ;
+    poke:editorialDescription "Its short feet have suction pads, so it can climb slopes and walls easily. It wards off enemies by releasing a stench from the antenna on its head." ;
+    poke:hasEvolution poke:CaterpieToMetapod ;
+    poke:hasType poke:Bug ;
+    poke:heightMeters 0.3 ;
+    poke:inspiredBy tax:Motif_EasternTigerSwallowtailCaterpillar ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 10 ;
+    poke:partOfSpecies poke:Worm ;
+    poke:weightKilograms 2.9 .
+
+poke:CaterpieToMetapod a poke:Evolution ;
+    poke:evolvesVia poke:Leveling ;
+    poke:fromPokemon poke:Caterpie ;
+    poke:minimumLevel 7 ;
+    poke:toPokemon poke:Metapod .
+
+poke:Charizard a poke:Pokemon ;
+    rdfs:label "Charizard" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Reptiles_Lizards ;
+    poke:colorCategory "orange"^^xsd:string ;
+    poke:colorHex "#ED9D78"^^xsd:string ;
+    poke:editorialDescription "A sign that the Pokemon is furious is when the flame at its tail turns light blue. In European folklore, dragons breathe fire." ;
+    poke:hasType poke:Fire,
+        poke:Flying ;
+    poke:heightMeters 1.7 ;
+    poke:inspiredBy tax:Motif_EuropeanDragon,
+        tax:Motif_Lizard ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 6 ;
+    poke:partOfSpecies poke:Flame ;
+    poke:weightKilograms 90.5 .
+
+poke:Charmander a poke:Pokemon ;
+    rdfs:label "Charmander" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Amphibians_Salamanders ;
+    poke:colorCategory "orange"^^xsd:string ;
+    poke:colorHex "#ED9D78"^^xsd:string ;
+    poke:editorialDescription "The intensity of the flame on the Pokemon's tail is a tell-tale sign of its health. In folklore, salamanders are thought to be fire spirits capable of withstanding extreme heat." ;
+    poke:hasEvolution poke:CharmanderToCharmeleon ;
+    poke:hasType poke:Fire ;
+    poke:heightMeters 0.6 ;
+    poke:inspiredBy tax:Motif_Lizard,
+        tax:Motif_Salamander ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 4 ;
+    poke:partOfSpecies poke:Lizard ;
+    poke:weightKilograms 8.5 .
+
+poke:CharmanderToCharmeleon a poke:Evolution ;
+    poke:evolvesVia poke:Leveling ;
+    poke:fromPokemon poke:Charmander ;
+    poke:minimumLevel 16 ;
+    poke:toPokemon poke:Charmeleon .
+
+poke:CharmeleonToCharizard a poke:Evolution ;
+    poke:evolvesVia poke:Leveling ;
+    poke:fromPokemon poke:Charmeleon ;
+    poke:minimumLevel 36 ;
+    poke:toPokemon poke:Charizard .
+
+poke:ClassyCat a poke:Species ;
+    rdfs:label "Classy Cat Pokémon" .
+
+poke:Clefable a poke:Pokemon ;
+    rdfs:label "Clefable" ;
+    poke:classifiedUnder tax:Taxon_Extraterrestrials_Aliens ;
+    poke:colorCategory "pink"^^xsd:string ;
+    poke:colorHex "#F3D1D9"^^xsd:string ;
+    poke:editorialDescription "This timid Pokemon dislikes appearing before people. Legend has it that it can hear the voices of its relatives on the moon." ;
+    poke:hasType poke:Fairy ;
+    poke:heightMeters 1.3 ;
+    poke:inspiredBy tax:Motif_MoonRabbit,
+        tax:Motif_Pixie ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 36 ;
+    poke:partOfSpecies poke:FairyCategory ;
+    poke:weightKilograms 40.0 .
+
+poke:Clefairy a poke:Pokemon ;
+    rdfs:label "Clefairy" ;
+    poke:classifiedUnder tax:Taxon_Extraterrestrials_Aliens ;
+    poke:colorCategory "pink"^^xsd:string ;
+    poke:colorHex "#F3D1D9"^^xsd:string ;
+    poke:editorialDescription "Groups of Clefairy gather on nights with a full moon to dance. They are able to float after bathing in moonlight." ;
+    poke:hasEvolution poke:ClefairyToClefable ;
+    poke:hasType poke:Fairy ;
+    poke:heightMeters 0.6 ;
+    poke:inspiredBy tax:Motif_MoonRabbit,
+        tax:Motif_Pixie ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 35 ;
+    poke:partOfSpecies poke:FairyCategory ;
+    poke:weightKilograms 7.5 .
+
+poke:ClefairyToClefable a poke:Evolution ;
+    poke:evolvesVia poke:MoonStone ;
+    poke:fromPokemon poke:Clefairy ;
+    poke:toPokemon poke:Clefable .
+
+poke:Cloyster a poke:Pokemon ;
+    rdfs:label "Cloyster" ;
+    poke:classifiedUnder tax:Taxon_Animals_Invertebrates_Molluscs_Bivalves ;
+    poke:colorCategory "purple"^^xsd:string ;
+    poke:colorHex "#AAADE3"^^xsd:string ;
+    poke:editorialDescription "The large, sharp spikes on this Pokemon's shell have developed in response to its living environment, which experiences harsh tidal currents." ;
+    poke:hasType poke:Ice,
+        poke:Water ;
+    poke:heightMeters 1.5 ;
+    poke:inspiredBy tax:Motif_Oyster ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 91 ;
+    poke:partOfSpecies poke:Bivalve ;
+    poke:weightKilograms 132.5 .
+
+poke:Cobra a poke:Species ;
+    rdfs:label "Cobra Pokémon" .
+
+poke:Coconut a poke:Species ;
+    rdfs:label "Coconut Pokémon" .
+
+poke:Cubone a poke:Pokemon ;
+    rdfs:label "Cubone" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Dinosaurs_Theropods ;
+    poke:colorCategory "mud"^^xsd:string ;
+    poke:colorHex "#D3CEB1"^^xsd:string ;
+    poke:editorialDescription "Cubone was conceptualised as a reflection of how sad it is for a Pokemon to die. At night, it cries loudly for its dead mother, and ends up attracting enemies. It wears its mother's skull on its head and holds her bone. It is perpetually sad." ;
+    poke:hasEvolution poke:CuboneToMarowak ;
+    poke:hasType poke:Ground ;
+    poke:heightMeters 0.4 ;
+    poke:inspiredBy tax:Motif_Theropod ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 104 ;
+    poke:partOfSpecies poke:Lonely ;
+    poke:weightKilograms 6.5 .
+
+poke:CuboneToMarowak a poke:Evolution ;
+    poke:evolvesVia poke:Leveling ;
+    poke:fromPokemon poke:Cubone ;
+    poke:minimumLevel 28 ;
+    poke:toPokemon poke:Marowak .
+
+poke:Dewgong a poke:Pokemon ;
+    rdfs:label "Dewgong" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Sirenia_Dugongs ;
+    poke:colorCategory "white"^^xsd:string ;
+    poke:colorHex "#EEF5FF"^^xsd:string ;
+    poke:editorialDescription "It was once mistaken as a mermaid, a nod to how dugongs are thought to inspire tales on mermaids and sirens. It sleeps in the day and hunts at night." ;
+    poke:hasType poke:Ice,
+        poke:Water ;
+    poke:heightMeters 1.7 ;
+    poke:inspiredBy tax:Motif_Dugong,
+        tax:Motif_HarpSeal ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 87 ;
+    poke:partOfSpecies poke:SeaLion ;
+    poke:weightKilograms 120.0 .
+
+poke:Diglett a poke:Pokemon ;
+    rdfs:label "Diglett" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Insectivores_Moles ;
+    poke:colorCategory "brown"^^xsd:string ;
+    poke:colorHex "#B08D79"^^xsd:string ;
+    poke:editorialDescription "Its appearance resembles the moles of Whac-A-Mole arcade games. It lives underground and consumes plant roots." ;
+    poke:hasEvolution poke:DiglettToDugtrio ;
+    poke:hasType poke:Ground ;
+    poke:heightMeters 0.2 ;
+    poke:inspiredBy tax:Motif_Mole ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 50 ;
+    poke:partOfSpecies poke:Mole ;
+    poke:weightKilograms 0.8 .
+
+poke:DiglettToDugtrio a poke:Evolution ;
+    poke:evolvesVia poke:Leveling ;
+    poke:fromPokemon poke:Diglett ;
+    poke:minimumLevel 26 ;
+    poke:toPokemon poke:Dugtrio .
+
+poke:Dodrio a poke:Pokemon ;
+    rdfs:label "Dodrio" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Birds_Ostriches ;
+    poke:colorCategory "brown"^^xsd:string ;
+    poke:colorHex "#B08D79"^^xsd:string ;
+    poke:editorialDescription "Led by the strongest head with the thickest neck, the three-headed Pokemon has three hearts and three sets of lungs, as well as immense stamina." ;
+    poke:hasType poke:Flying,
+        poke:Normal ;
+    poke:heightMeters 1.8 ;
+    poke:inspiredBy tax:Motif_Ostrich ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 85 ;
+    poke:partOfSpecies poke:TripleBird ;
+    poke:weightKilograms 85.2 .
+
+poke:Doduo a poke:Pokemon ;
+    rdfs:label "Doduo" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Birds_Ostriches ;
+    poke:colorCategory "brown"^^xsd:string ;
+    poke:colorHex "#B08D79"^^xsd:string ;
+    poke:editorialDescription "Two heads are better than one, and that is certainly the case for this Pokemon. Its two heads take turns to sleep and keep watch, and are a force to reckon with during battle." ;
+    poke:hasEvolution poke:DoduoToDodrio ;
+    poke:hasType poke:Flying,
+        poke:Normal ;
+    poke:heightMeters 1.4 ;
+    poke:inspiredBy tax:Motif_Ostrich ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 84 ;
+    poke:partOfSpecies poke:TwinBird ;
+    poke:weightKilograms 39.2 .
+
+poke:DoduoToDodrio a poke:Evolution ;
+    poke:evolvesVia poke:Leveling ;
+    poke:fromPokemon poke:Doduo ;
+    poke:minimumLevel 31 ;
+    poke:toPokemon poke:Dodrio .
+
+poke:Dopey a poke:Species ;
+    rdfs:label "Dopey Pokémon" .
+
+poke:DragonairToDragonite a poke:Evolution ;
+    poke:evolvesVia poke:Leveling ;
+    poke:fromPokemon poke:Dragonair ;
+    poke:minimumLevel 55 ;
+    poke:toPokemon poke:Dragonite .
+
+poke:Dragonite a poke:Pokemon ;
+    rdfs:label "Dragonite" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Reptiles_Dragons ;
+    poke:colorCategory "yellow"^^xsd:string ;
+    poke:colorHex "#EECF73"^^xsd:string ;
+    poke:editorialDescription "This Pokemon reportedly congregates on a secluded island. It is capable of circling the globe in just 16 hours. Its development likely mirrors Chinese draconic lore, where dragons are said to have begun life as aquatic snakes." ;
+    poke:hasType poke:Dragon,
+        poke:Flying ;
+    poke:heightMeters 2.2 ;
+    poke:inspiredBy tax:Motif_EuropeanDragon,
+        tax:Motif_Kaiju ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 149 ;
+    poke:partOfSpecies poke:DragonCategory ;
+    poke:weightKilograms 210.0 .
+
+poke:Dratini a poke:Pokemon ;
+    rdfs:label "Dratini" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Reptiles_Dragons ;
+    poke:colorCategory "blue"^^xsd:string ;
+    poke:colorHex "#B1DDF2"^^xsd:string ;
+    poke:editorialDescription "Each time it moults, its body increases in length and girth. A rushing waterfall provides cover while it sheds its skin." ;
+    poke:hasEvolution poke:DratiniToDragonair ;
+    poke:hasType poke:Dragon ;
+    poke:heightMeters 1.8 ;
+    poke:inspiredBy tax:Motif_ChineseDragon ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 147 ;
+    poke:partOfSpecies poke:DragonCategory ;
+    poke:weightKilograms 3.3 .
+
+poke:DratiniToDragonair a poke:Evolution ;
+    poke:evolvesVia poke:Leveling ;
+    poke:fromPokemon poke:Dratini ;
+    poke:minimumLevel 30 ;
+    poke:toPokemon poke:Dragonair .
+
+poke:Drowzee a poke:Pokemon ;
+    rdfs:label "Drowzee" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Ungulates_OddToed ;
+    poke:colorCategory "black/yellow"^^xsd:string ;
+    poke:colorHex "#B99A48"^^xsd:string ;
+    poke:editorialDescription "Likely to be the descendent of the baku, a Japanese spirit that devours nightmares, this Pokemon prefers feasting on the dreams of children, as they are tastier." ;
+    poke:hasEvolution poke:DrowzeeToHypno ;
+    poke:hasType poke:Psychic ;
+    poke:heightMeters 1.0 ;
+    poke:inspiredBy tax:Motif_Baku,
+        tax:Motif_MalayanTapir ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 96 ;
+    poke:partOfSpecies poke:Hypnosis ;
+    poke:weightKilograms 32.4 .
+
+poke:DrowzeeToHypno a poke:Evolution ;
+    poke:evolvesVia poke:Leveling ;
+    poke:fromPokemon poke:Drowzee ;
+    poke:minimumLevel 26 ;
+    poke:toPokemon poke:Hypno .
+
+poke:Dugtrio a poke:Pokemon ;
+    rdfs:label "Dugtrio" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Insectivores_Moles ;
+    poke:colorCategory "brown"^^xsd:string ;
+    poke:colorHex "#B08D79"^^xsd:string ;
+    poke:editorialDescription "To loosen the surrounding soil for easier burrowing, its three heads move in a bobbing motion. In battle, it hides in the ground and attacks foes from an unexpected spot." ;
+    poke:hasType poke:Ground ;
+    poke:heightMeters 0.7 ;
+    poke:inspiredBy tax:Motif_Mole ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 51 ;
+    poke:partOfSpecies poke:Mole ;
+    poke:weightKilograms 33.3 .
+
+poke:EeveeToFlareon a poke:Evolution ;
+    poke:evolvesVia poke:Firestone ;
+    poke:fromPokemon poke:Eevee ;
+    poke:toPokemon poke:Flareon .
+
+poke:EeveeToJolteon a poke:Evolution ;
+    poke:evolvesVia poke:ThunderStone ;
+    poke:fromPokemon poke:Eevee ;
+    poke:toPokemon poke:Jolteon .
+
+poke:EeveeToVaporeon a poke:Evolution ;
+    poke:evolvesVia poke:Waterstone ;
+    poke:fromPokemon poke:Eevee ;
+    poke:toPokemon poke:Vaporeon .
+
+poke:Ekans a poke:Pokemon ;
+    rdfs:label "Ekans" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Reptiles_Snakes ;
+    poke:colorCategory "purple/grey"^^xsd:string ;
+    poke:colorHex "#E2D4E3"^^xsd:string ;
+    poke:editorialDescription "It is usually found in grassland. It uses its tongue to detect danger. Ekans is \"snake\" spelt backwards." ;
+    poke:hasEvolution poke:EkansToArbok ;
+    poke:hasType poke:Poison ;
+    poke:heightMeters 2.0 ;
+    poke:inspiredBy tax:Motif_Cobra,
+        tax:Motif_Rattlesnake ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 23 ;
+    poke:partOfSpecies poke:Snake ;
+    poke:weightKilograms 6.9 .
+
+poke:EkansToArbok a poke:Evolution ;
+    poke:evolvesVia poke:Leveling ;
+    poke:fromPokemon poke:Ekans ;
+    poke:minimumLevel 22 ;
+    poke:toPokemon poke:Arbok .
+
+poke:Electrode a poke:Pokemon ;
+    rdfs:label "Electrode" ;
+    poke:classifiedUnder tax:Taxon_Objects_ManMade_Others ;
+    poke:colorCategory "pink/red"^^xsd:string ;
+    poke:colorHex "#FA7E97"^^xsd:string ;
+    poke:editorialDescription "While its speed increases in tandem with the amount of energy it charges up, this also makes the Pokemon susceptible to exploding." ;
+    poke:hasType poke:Electric ;
+    poke:heightMeters 1.2 ;
+    poke:inspiredBy tax:Motif_PokeBall ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 101 ;
+    poke:partOfSpecies poke:Ball ;
+    poke:weightKilograms 66.6 .
+
+poke:EvolutionCategory a poke:Species ;
+    rdfs:label "Evolution Pokémon" .
+
+poke:Exeggcute a poke:Pokemon ;
+    rdfs:label "Exeggcute" ;
+    poke:classifiedUnder tax:Taxon_Plants_Flowering_WoodyStemmed ;
+    poke:colorCategory "pink"^^xsd:string ;
+    poke:colorHex "#F3D1D9"^^xsd:string ;
+    poke:editorialDescription "Mistaking one of Exeggcute's heads for an egg will trigger an attack from the other five members." ;
+    poke:hasEvolution poke:ExeggcuteToExeggutor ;
+    poke:hasType poke:Grass,
+        poke:Psychic ;
+    poke:heightMeters 0.4 ;
+    poke:inspiredBy tax:Motif_Egg,
+        tax:Motif_PalmTreeSeed ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 102 ;
+    poke:partOfSpecies poke:Egg ;
+    poke:weightKilograms 2.5 .
+
+poke:ExeggcuteToExeggutor a poke:Evolution ;
+    poke:evolvesVia poke:LeafStone ;
+    poke:fromPokemon poke:Exeggcute ;
+    poke:toPokemon poke:Exeggutor .
+
+poke:Exeggutor a poke:Pokemon ;
+    rdfs:label "Exeggutor" ;
+    poke:classifiedUnder tax:Taxon_Plants_Flowering_WoodyStemmed ;
+    poke:colorCategory "brown"^^xsd:string ;
+    poke:colorHex "#B08D79"^^xsd:string ;
+    poke:editorialDescription "The Pokemon has a cluster of nuts, each with its own face and will,. It is also called the Walking Jungle. It is believed on rare occasions, one of its heads will drop and become an Exeggcute." ;
+    poke:hasType poke:Grass,
+        poke:Psychic ;
+    poke:heightMeters 2.0 ;
+    poke:inspiredBy tax:Motif_CoconutTree ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 103 ;
+    poke:partOfSpecies poke:Coconut ;
+    poke:weightKilograms 120.0 .
+
+poke:Fearow a poke:Pokemon ;
+    rdfs:label "Fearow" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Birds_Passerine ;
+    poke:colorCategory "brown"^^xsd:string ;
+    poke:colorHex "#B08D79"^^xsd:string ;
+    poke:editorialDescription "It plucks prey from soil or water. It defends itself with its beak." ;
+    poke:hasType poke:Flying,
+        poke:Normal ;
+    poke:heightMeters 1.2 ;
+    poke:inspiredBy tax:Motif_GoliathHeron,
+        tax:Motif_Sparrow ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 22 ;
+    poke:partOfSpecies poke:Beak ;
+    poke:weightKilograms 38.0 .
+
+poke:Fish a poke:Species ;
+    rdfs:label "Fish Pokémon" .
+
+poke:Flareon a poke:Pokemon ;
+    rdfs:label "Flareon" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Vertebrates_Eevee ;
+    poke:colorCategory "orange"^^xsd:string ;
+    poke:colorHex "#ED9D78"^^xsd:string ;
+    poke:editorialDescription "It inhales air and exhales the gas as fire. It fluffs its fur collar to lower its body temperature." ;
+    poke:hasType poke:Fire ;
+    poke:heightMeters 0.9 ;
+    poke:inspiredBy tax:Motif_Cat,
+        tax:Motif_Dog,
+        tax:Motif_Fox ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 136 ;
+    poke:partOfSpecies poke:Flame ;
+    poke:weightKilograms 25.0 .
+
+poke:Fossil a poke:Species ;
+    rdfs:label "Fossil Pokémon" .
+
+poke:Freeze a poke:Species ;
+    rdfs:label "Freeze Pokémon" .
+
+poke:Gastly a poke:Pokemon ;
+    rdfs:label "Gastly" ;
+    poke:classifiedUnder tax:Taxon_Sprites_NonHumanoid_Undead_Incorporeal ;
+    poke:colorCategory "purple"^^xsd:string ;
+    poke:colorHex "#AAADE3"^^xsd:string ;
+    poke:editorialDescription "It smothers opponents with its gaseous body.The Pokemon may have been based on hitodama, glowing balls of fire in Japanese folklore that are thought to be souls of the dead. Its poisonous nature may be a reference to the belief in many cultures that evil spirits cause illnesses." ;
+    poke:hasEvolution poke:GastlyToHaunter ;
+    poke:hasType poke:Ghost,
+        poke:Poison ;
+    poke:heightMeters 1.3 ;
+    poke:inspiredBy tax:Motif_Gas,
+        tax:Motif_Ghost,
+        tax:Motif_Hitodama ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 92 ;
+    poke:partOfSpecies poke:Gas ;
+    poke:weightKilograms 0.1 .
+
+poke:GastlyToHaunter a poke:Evolution ;
+    poke:evolvesVia poke:Leveling ;
+    poke:fromPokemon poke:Gastly ;
+    poke:minimumLevel 25 ;
+    poke:toPokemon poke:Haunter .
+
+poke:Genetic a poke:Species ;
+    rdfs:label "Genetic Pokémon" .
+
+poke:Gengar a poke:Pokemon ;
+    rdfs:label "Gengar" ;
+    poke:classifiedUnder tax:Taxon_Sprites_NonHumanoid_Undead_Incorporeal ;
+    poke:colorCategory "purple"^^xsd:string ;
+    poke:colorHex "#AAADE3"^^xsd:string ;
+    poke:editorialDescription "It enters its prey's shadow and waits for an opportunity to steal its life. Its evolutionary line shows a spirit moving from the afterlife to the real world." ;
+    poke:hasType poke:Ghost,
+        poke:Poison ;
+    poke:heightMeters 1.5 ;
+    poke:inspiredBy tax:Motif_EvilSpirit,
+        tax:Motif_Gas ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 94 ;
+    poke:partOfSpecies poke:Shadow ;
+    poke:weightKilograms 40.5 .
+
+poke:Geodude a poke:Pokemon ;
+    rdfs:label "Geodude" ;
+    poke:classifiedUnder tax:Taxon_Objects_Natural_Ore_Minerals ;
+    poke:colorCategory "white/black"^^xsd:string ;
+    poke:colorHex "#949695"^^xsd:string ;
+    poke:editorialDescription "The rock-like Pokemon is found in mountainous regions and uses its arms to move about and defend itself." ;
+    poke:hasEvolution poke:GeodudeToGraveler ;
+    poke:hasType poke:Ground,
+        poke:Rock ;
+    poke:heightMeters 0.4 ;
+    poke:inspiredBy tax:Motif_Rock ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 74 ;
+    poke:partOfSpecies poke:RockCategory ;
+    poke:weightKilograms 20.0 .
+
+poke:GeodudeToGraveler a poke:Evolution ;
+    poke:evolvesVia poke:Leveling ;
+    poke:fromPokemon poke:Geodude ;
+    poke:minimumLevel 25 ;
+    poke:toPokemon poke:Graveler .
+
+poke:GloomToVileplume a poke:Evolution ;
+    poke:evolvesVia poke:LeafStone ;
+    poke:fromPokemon poke:Gloom ;
+    poke:toPokemon poke:Vileplume .
+
+poke:Golbat a poke:Pokemon ;
+    rdfs:label "Golbat" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Bats ;
+    poke:colorCategory "purple"^^xsd:string ;
+    poke:colorHex "#AAADE3"^^xsd:string ;
+    poke:editorialDescription "It is said to be able to suck more than 300ml of blood at a time. It has been known to drink so much blood that it is unable to take off." ;
+    poke:hasType poke:Flying,
+        poke:Poison ;
+    poke:heightMeters 1.6 ;
+    poke:inspiredBy tax:Motif_VampireBat ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 42 ;
+    poke:partOfSpecies poke:Bat ;
+    poke:weightKilograms 55.0 .
+
+poke:Goldeen a poke:Pokemon ;
+    rdfs:label "Goldeen" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Fish_FreshwaterFish ;
+    poke:colorCategory "orange"^^xsd:string ;
+    poke:colorHex "#ED9D78"^^xsd:string ;
+    poke:editorialDescription "It is known as the water dancer for the way its fins wave elegantly. It can swim at a speed of five knots." ;
+    poke:hasEvolution poke:GoldeenToSeaking ;
+    poke:hasType poke:Water ;
+    poke:heightMeters 0.6 ;
+    poke:inspiredBy tax:Motif_CurlyFantailGoldfish ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 118 ;
+    poke:partOfSpecies poke:Goldfish ;
+    poke:weightKilograms 15.0 .
+
+poke:GoldeenToSeaking a poke:Evolution ;
+    poke:evolvesVia poke:Leveling ;
+    poke:fromPokemon poke:Goldeen ;
+    poke:minimumLevel 33 ;
+    poke:toPokemon poke:Seaking .
+
+poke:Golduck a poke:Pokemon ;
+    rdfs:label "Golduck" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Marsupials_Platypuses ;
+    poke:colorCategory "blue"^^xsd:string ;
+    poke:colorHex "#B1DDF2"^^xsd:string ;
+    poke:editorialDescription "It is an excellent swimmer. It is said to be modelled after the kappa, a beaked river monster in Japanese folklore." ;
+    poke:hasType poke:Water ;
+    poke:heightMeters 1.7 ;
+    poke:inspiredBy tax:Motif_Kappa,
+        tax:Motif_Platypus ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 55 ;
+    poke:partOfSpecies poke:Duck ;
+    poke:weightKilograms 76.6 .
+
+poke:Golem a poke:Pokemon ;
+    rdfs:label "Golem" ;
+    poke:classifiedUnder tax:Taxon_Objects_Natural_Ore_Minerals ;
+    poke:colorCategory "white/black"^^xsd:string ;
+    poke:colorHex "#949695"^^xsd:string ;
+    poke:editorialDescription "It is inspired by an earth-based creature called the golem. While it sheds its skin annually for growth, this Pokemon's shell is rock- hard." ;
+    poke:hasType poke:Ground,
+        poke:Rock ;
+    poke:heightMeters 1.4 ;
+    poke:inspiredBy tax:Motif_Golem,
+        tax:Motif_Rock ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 76 ;
+    poke:partOfSpecies poke:Megaton ;
+    poke:weightKilograms 300.0 .
+
+poke:GravelerToGolem a poke:Evolution ;
+    poke:evolvesVia poke:Trading ;
+    poke:fromPokemon poke:Graveler ;
+    poke:toPokemon poke:Golem .
+
+poke:Grimer a poke:Pokemon ;
+    rdfs:label "Grimer" ;
+    poke:classifiedUnder tax:Taxon_Objects_ManMade_ByProducts ;
+    poke:colorCategory "purple"^^xsd:string ;
+    poke:colorHex "#AAADE3"^^xsd:string ;
+    poke:editorialDescription "This Pokemon, which is born from sludge, is known to congregate in polluted spots. When different Grimer combine, new toxins are generated." ;
+    poke:hasEvolution poke:GrimerToMuk ;
+    poke:hasType poke:Poison ;
+    poke:heightMeters 0.9 ;
+    poke:inspiredBy tax:Motif_Sludge ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 88 ;
+    poke:partOfSpecies poke:Sludge ;
+    poke:weightKilograms 30.0 .
+
+poke:GrimerToMuk a poke:Evolution ;
+    poke:evolvesVia poke:Leveling ;
+    poke:fromPokemon poke:Grimer ;
+    poke:minimumLevel 38 ;
+    poke:toPokemon poke:Muk .
+
+poke:Growlithe a poke:Pokemon ;
+    rdfs:label "Growlithe" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Carnivores_Canines ;
+    poke:colorCategory "orange"^^xsd:string ;
+    poke:colorHex "#ED9D78"^^xsd:string ;
+    poke:editorialDescription "This Pokemon is brave, trustworthy and faithful. It tries to fight off enemies by barking and biting." ;
+    poke:hasEvolution poke:GrowlitheToArcanine ;
+    poke:hasType poke:Fire ;
+    poke:heightMeters 0.7 ;
+    poke:inspiredBy tax:Motif_KaiKenDog ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 58 ;
+    poke:partOfSpecies poke:Puppy ;
+    poke:weightKilograms 19.0 .
+
+poke:GrowlitheToArcanine a poke:Evolution ;
+    poke:evolvesVia poke:Firestone ;
+    poke:fromPokemon poke:Growlithe ;
+    poke:toPokemon poke:Arcanine .
+
+poke:Gyarados a poke:Pokemon ;
+    rdfs:label "Gyarados" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Reptiles_Dragons ;
+    poke:colorCategory "blue"^^xsd:string ;
+    poke:colorHex "#B1DDF2"^^xsd:string ;
+    poke:editorialDescription "The Magikarp's evolution into the dragon-like Gyarados is likely based on the myth of carp evolving into dragons after they leap over the dragon gate. It resembles a Chinese dragon. It goes on a rampage when it appears." ;
+    poke:hasType poke:Flying,
+        poke:Water ;
+    poke:heightMeters 6.5 ;
+    poke:inspiredBy tax:Motif_ChineseDragon ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 130 ;
+    poke:partOfSpecies poke:Atrocious ;
+    poke:weightKilograms 235.0 .
+
+poke:HairyBug a poke:Species ;
+    rdfs:label "Hairy Bug Pokémon" .
+
+poke:HaunterToGengar a poke:Evolution ;
+    poke:evolvesVia poke:Trading ;
+    poke:fromPokemon poke:Haunter ;
+    poke:toPokemon poke:Gengar .
+
+poke:HermitCrab a poke:Species ;
+    rdfs:label "Hermit Crab Pokémon" .
+
+poke:Horsea a poke:Pokemon ;
+    rdfs:label "Horsea" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Fish_Syngnathids ;
+    poke:colorCategory "blue"^^xsd:string ;
+    poke:colorHex "#B1DDF2"^^xsd:string ;
+    poke:editorialDescription "The tail helps the Pokemon keep its balance, while the dorsal fin ensures it can swim quickly to safety in the face of an attack." ;
+    poke:hasEvolution poke:HorseaToSeadra ;
+    poke:hasType poke:Water ;
+    poke:heightMeters 0.4 ;
+    poke:inspiredBy tax:Motif_Seahorse ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 116 ;
+    poke:partOfSpecies poke:DragonCategory ;
+    poke:weightKilograms 8.0 .
+
+poke:HorseaToSeadra a poke:Evolution ;
+    poke:evolvesVia poke:Leveling ;
+    poke:fromPokemon poke:Horsea ;
+    poke:minimumLevel 32 ;
+    poke:toPokemon poke:Seadra .
+
+poke:HumanShape a poke:Species ;
+    rdfs:label "Human Shape Pokémon" .
+
+poke:Hypno a poke:Pokemon ;
+    rdfs:label "Hypno" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Ungulates_OddToed ;
+    poke:colorCategory "yellow"^^xsd:string ;
+    poke:colorHex "#EECF73"^^xsd:string ;
+    poke:editorialDescription "It always carries a pendulum that it swings at a steady rhythm, which causes anyone nearby to feel drowsy." ;
+    poke:hasType poke:Psychic ;
+    poke:heightMeters 1.6 ;
+    poke:inspiredBy tax:Motif_Baku,
+        tax:Motif_Hypnotist,
+        tax:Motif_Tapir ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 97 ;
+    poke:partOfSpecies poke:Hypnosis ;
+    poke:weightKilograms 75.6 .
+
+poke:Insect a poke:Species ;
+    rdfs:label "Insect Pokémon" .
+
+poke:IvysaurToVenusaur a poke:Evolution ;
+    poke:evolvesVia poke:Leveling ;
+    poke:fromPokemon poke:Ivysaur ;
+    poke:minimumLevel 32 ;
+    poke:toPokemon poke:Venusaur .
+
+poke:Jigglypuff a poke:Pokemon ;
+    rdfs:label "Jigglypuff" ;
+    poke:classifiedUnder tax:Taxon_Sprites_NonHumanoid_LivingThings_Light ;
+    poke:colorCategory "pink"^^xsd:string ;
+    poke:colorHex "#F3D1D9"^^xsd:string ;
+    poke:editorialDescription "The wavering of this Pokemon's huge eyes is a sign that it is planning to put its foes to sleep with its melody." ;
+    poke:hasEvolution poke:JigglypuffToWigglytuff ;
+    poke:hasType poke:Fairy,
+        poke:Normal ;
+    poke:heightMeters 0.5 ;
+    poke:inspiredBy tax:Motif_Balloon ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 39 ;
+    poke:partOfSpecies poke:Balloon ;
+    poke:weightKilograms 5.5 .
+
+poke:JigglypuffToWigglytuff a poke:Evolution ;
+    poke:evolvesVia poke:MoonStone ;
+    poke:fromPokemon poke:Jigglypuff ;
+    poke:toPokemon poke:Wigglytuff .
+
+poke:Jolteon a poke:Pokemon ;
+    rdfs:label "Jolteon" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Carnivores_Eevee ;
+    poke:colorCategory "yellow"^^xsd:string ;
+    poke:colorHex "#EECF73"^^xsd:string ;
+    poke:editorialDescription "Possibly inspired by the raiju, a legendary beast that embodies lightning and thunder in Japanese folklore, this Pokemon emits lightning bolts. When it exhales, it produces the sound of crackling electricity." ;
+    poke:hasType poke:Electric ;
+    poke:heightMeters 0.8 ;
+    poke:inspiredBy tax:Motif_Cat,
+        tax:Motif_Dog,
+        tax:Motif_Fox,
+        tax:Motif_Raiju ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 135 ;
+    poke:partOfSpecies poke:Lightning ;
+    poke:weightKilograms 24.5 .
+
+poke:Kabuto a poke:Pokemon ;
+    rdfs:label "Kabuto" ;
+    poke:classifiedUnder tax:Taxon_Animals_Invertebrates_Arthropods_Crustaceans ;
+    poke:colorCategory "brown"^^xsd:string ;
+    poke:colorHex "#B08D79"^^xsd:string ;
+    poke:editorialDescription "An ancient Pokemon similar to horseshoe crabs that lived 300 million years ago before mostly dying out." ;
+    poke:hasEvolution poke:KabutoToKabutops ;
+    poke:hasType poke:Rock,
+        poke:Water ;
+    poke:heightMeters 0.5 ;
+    poke:inspiredBy tax:Motif_HorseshoeCrab ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 140 ;
+    poke:partOfSpecies poke:Shellfish ;
+    poke:weightKilograms 11.5 .
+
+poke:KabutoToKabutops a poke:Evolution ;
+    poke:evolvesVia poke:Leveling ;
+    poke:fromPokemon poke:Kabuto ;
+    poke:minimumLevel 40 ;
+    poke:toPokemon poke:Kabutops .
+
+poke:Kabutops a poke:Pokemon ;
+    rdfs:label "Kabutops" ;
+    poke:classifiedUnder tax:Taxon_Animals_Invertebrates_Arthropods_Crustaceans ;
+    poke:colorCategory "brown"^^xsd:string ;
+    poke:colorHex "#B08D79"^^xsd:string ;
+    poke:editorialDescription "It tried to evolve to live on land, but failed to adapt quickly enough, leading to its extinction. It slashes its prey." ;
+    poke:hasType poke:Rock,
+        poke:Water ;
+    poke:heightMeters 1.3 ;
+    poke:inspiredBy tax:Motif_HorseshoeCrab ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 141 ;
+    poke:partOfSpecies poke:Shellfish ;
+    poke:weightKilograms 40.5 .
+
+poke:KadabraToAlakazam a poke:Evolution ;
+    poke:evolvesVia poke:Trading ;
+    poke:fromPokemon poke:Kadabra ;
+    poke:toPokemon poke:Alakazam .
+
+poke:KakunaToBeedrill a poke:Evolution ;
+    poke:evolvesVia poke:Leveling ;
+    poke:fromPokemon poke:Kakuna ;
+    poke:minimumLevel 10 ;
+    poke:toPokemon poke:Beedrill .
+
+poke:Kicking a poke:Species ;
+    rdfs:label "Kicking Pokémon" .
+
+poke:Kingler a poke:Pokemon ;
+    rdfs:label "Kingler" ;
+    poke:classifiedUnder tax:Taxon_Animals_Invertebrates_Arthropods_Crustaceans ;
+    poke:colorCategory "orange"^^xsd:string ;
+    poke:colorHex "#ED9D78"^^xsd:string ;
+    poke:editorialDescription "Its oversized claw has a powerful grip, but when it is not in battle, the claw obstructs its movements." ;
+    poke:hasType poke:Water ;
+    poke:heightMeters 1.3 ;
+    poke:inspiredBy tax:Motif_FiddlerCrab ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 99 ;
+    poke:partOfSpecies poke:Pincer ;
+    poke:weightKilograms 60.0 .
+
+poke:Koffing a poke:Pokemon ;
+    rdfs:label "Koffing" ;
+    poke:classifiedUnder tax:Taxon_Objects_ManMade_ByProducts ;
+    poke:colorCategory "purple"^^xsd:string ;
+    poke:colorHex "#AAADE3"^^xsd:string ;
+    poke:editorialDescription "The toxic gases carried by the Pokemon are slightly lighter than air, allowing it to float. Its round body can explode." ;
+    poke:hasEvolution poke:KoffingToWeezing ;
+    poke:hasType poke:Poison ;
+    poke:heightMeters 0.6 ;
+    poke:inspiredBy tax:Motif_Smog ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 109 ;
+    poke:partOfSpecies poke:PoisonGas ;
+    poke:weightKilograms 1.0 .
+
+poke:KoffingToWeezing a poke:Evolution ;
+    poke:evolvesVia poke:Leveling ;
+    poke:fromPokemon poke:Koffing ;
+    poke:minimumLevel 35 ;
+    poke:toPokemon poke:Weezing .
+
+poke:Krabby a poke:Pokemon ;
+    rdfs:label "Krabby" ;
+    poke:classifiedUnder tax:Taxon_Animals_Invertebrates_Arthropods_Crustaceans ;
+    poke:colorCategory "orange"^^xsd:string ;
+    poke:colorHex "#ED9D78"^^xsd:string ;
+    poke:editorialDescription "This Pokemon covers itself with bubbles from its mouth to appear bigger when threatened. It can regenerate its large pincers if it loses them." ;
+    poke:hasEvolution poke:KrabbyToKingler ;
+    poke:hasType poke:Water ;
+    poke:heightMeters 0.4 ;
+    poke:inspiredBy tax:Motif_Crab ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 98 ;
+    poke:partOfSpecies poke:RiverCrab ;
+    poke:weightKilograms 6.5 .
+
+poke:KrabbyToKingler a poke:Evolution ;
+    poke:evolvesVia poke:Leveling ;
+    poke:fromPokemon poke:Krabby ;
+    poke:minimumLevel 28 ;
+    poke:toPokemon poke:Kingler .
+
+poke:Legendary a poke:Species ;
+    rdfs:label "Legendary Pokémon" .
+
+poke:Licking a poke:Species ;
+    rdfs:label "Licking Pokémon" .
+
+poke:Lightning a poke:Species ;
+    rdfs:label "Lightning Pokémon" .
+
+poke:Lizard a poke:Species ;
+    rdfs:label "Lizard Pokémon" .
+
+poke:Lonely a poke:Species ;
+    rdfs:label "Lonely Pokémon" .
+
+poke:Machamp a poke:Pokemon ;
+    rdfs:label "Machamp" ;
+    poke:classifiedUnder tax:Taxon_Sprites_Humanoid_LivingThings_Neutral ;
+    poke:colorCategory "grey"^^xsd:string ;
+    poke:colorHex "#ABB5C6"^^xsd:string ;
+    poke:editorialDescription "Capable of delivering 1,000 blows in two seconds, this four-armed Pokemon moves with great agility and speed, and can attack from different angles." ;
+    poke:hasType poke:Fighting ;
+    poke:heightMeters 1.6 ;
+    poke:inspiredBy tax:Motif_Bodybuilder,
+        tax:Motif_Wrestler ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 68 ;
+    poke:partOfSpecies poke:Superpower ;
+    poke:weightKilograms 130.0 .
+
+poke:MachokeToMachamp a poke:Evolution ;
+    poke:evolvesVia poke:Trading ;
+    poke:fromPokemon poke:Machoke ;
+    poke:toPokemon poke:Machamp .
+
+poke:Machop a poke:Pokemon ;
+    rdfs:label "Machop" ;
+    poke:classifiedUnder tax:Taxon_Sprites_Humanoid_LivingThings_Neutral ;
+    poke:colorCategory "grey"^^xsd:string ;
+    poke:colorHex "#ABB5C6"^^xsd:string ;
+    poke:editorialDescription "Do not be fooled by its small stature. This muscular Pokemon is capable of throwing a large number of the rock-like Pokemon Geodude." ;
+    poke:hasEvolution poke:MachopToMachoke ;
+    poke:hasType poke:Fighting ;
+    poke:heightMeters 0.8 ;
+    poke:inspiredBy tax:Motif_Bodybuilder ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 66 ;
+    poke:partOfSpecies poke:Superpower ;
+    poke:weightKilograms 19.5 .
+
+poke:MachopToMachoke a poke:Evolution ;
+    poke:evolvesVia poke:Leveling ;
+    poke:fromPokemon poke:Machop ;
+    poke:minimumLevel 28 ;
+    poke:toPokemon poke:Machoke .
+
+poke:Magikarp a poke:Pokemon ;
+    rdfs:label "Magikarp" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Fish_FreshwaterFish ;
+    poke:colorCategory "orange"^^xsd:string ;
+    poke:colorHex "#ED9D78"^^xsd:string ;
+    poke:editorialDescription "Its signature move Splash, which deals no damage to opponents, has made it infamous as one of the weakest Pokemon. It can leap over a mountain." ;
+    poke:hasEvolution poke:MagikarpToGyarados ;
+    poke:hasType poke:Water ;
+    poke:heightMeters 0.9 ;
+    poke:inspiredBy tax:Motif_Carp ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 129 ;
+    poke:partOfSpecies poke:Fish ;
+    poke:weightKilograms 10.0 .
+
+poke:MagikarpToGyarados a poke:Evolution ;
+    poke:evolvesVia poke:Leveling ;
+    poke:fromPokemon poke:Magikarp ;
+    poke:minimumLevel 20 ;
+    poke:toPokemon poke:Gyarados .
+
+poke:Magnemite a poke:Pokemon ;
+    rdfs:label "Magnemite" ;
+    poke:classifiedUnder tax:Taxon_Objects_Natural_Ore_Metals ;
+    poke:colorCategory "white/black"^^xsd:string ;
+    poke:colorHex "#949695"^^xsd:string ;
+    poke:editorialDescription "Its ability to levitate is the result of the electromagnetic waves released by the attachments on its head." ;
+    poke:hasEvolution poke:MagnemiteToMagneton ;
+    poke:hasType poke:Electric,
+        poke:Steel ;
+    poke:heightMeters 0.3 ;
+    poke:inspiredBy tax:Motif_Magnet ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 81 ;
+    poke:partOfSpecies poke:Magnet ;
+    poke:weightKilograms 6.0 .
+
+poke:MagnemiteToMagneton a poke:Evolution ;
+    poke:evolvesVia poke:Leveling ;
+    poke:fromPokemon poke:Magnemite ;
+    poke:minimumLevel 30 ;
+    poke:toPokemon poke:Magneton .
+
+poke:Magneton a poke:Pokemon ;
+    rdfs:label "Magneton" ;
+    poke:classifiedUnder tax:Taxon_Objects_Natural_Ore_Metals ;
+    poke:colorCategory "white/black"^^xsd:string ;
+    poke:colorHex "#949695"^^xsd:string ;
+    poke:editorialDescription "This Pokemon is a a trio of Magnemites. The magnetism generated by them is said to be able to wreck research equipment. Approach with caution, as the magnetic force may cause earaches." ;
+    poke:hasType poke:Electric,
+        poke:Steel ;
+    poke:heightMeters 1.0 ;
+    poke:inspiredBy tax:Motif_Magnet ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 82 ;
+    poke:partOfSpecies poke:Magnet ;
+    poke:weightKilograms 60.0 .
+
+poke:Mankey a poke:Pokemon ;
+    rdfs:label "Mankey" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Primates_Monkeys ;
+    poke:colorCategory "sand"^^xsd:string ;
+    poke:colorHex "#F2E5DB"^^xsd:string ;
+    poke:editorialDescription "A tree dweller, it lives in groups and becomes angered when it loses sight of its kin." ;
+    poke:hasEvolution poke:MankeyToPrimeape ;
+    poke:hasType poke:Fighting ;
+    poke:heightMeters 0.5 ;
+    poke:inspiredBy tax:Motif_Baboon ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 56 ;
+    poke:partOfSpecies poke:PigMonkey ;
+    poke:weightKilograms 28.0 .
+
+poke:MankeyToPrimeape a poke:Evolution ;
+    poke:evolvesVia poke:Leveling ;
+    poke:fromPokemon poke:Mankey ;
+    poke:minimumLevel 28 ;
+    poke:toPokemon poke:Primeape .
+
+poke:Mantis a poke:Species ;
+    rdfs:label "Mantis Pokémon" .
+
+poke:Marowak a poke:Pokemon ;
+    rdfs:label "Marowak" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Dinosaurs_Theropods ;
+    poke:colorCategory "mud"^^xsd:string ;
+    poke:colorHex "#D3CEB1"^^xsd:string ;
+    poke:editorialDescription "Marowak is believed to be trying to avenge its parent. It hits its bones rhythmically to communicate with others of its kind" ;
+    poke:hasType poke:Ground ;
+    poke:heightMeters 1.0 ;
+    poke:inspiredBy tax:Motif_Theropod ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 105 ;
+    poke:partOfSpecies poke:BoneKeeper ;
+    poke:weightKilograms 45.0 .
+
+poke:Megaton a poke:Species ;
+    rdfs:label "Megaton Pokémon" .
+
+poke:Meowth a poke:Pokemon ;
+    rdfs:label "Meowth" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Carnivores_Felines ;
+    poke:colorCategory "beige"^^xsd:string ;
+    poke:colorHex "#F6EFD4"^^xsd:string ;
+    poke:editorialDescription "It adores everything that sparkles. In the animated series, this Pokemon is the iconic companion of Team Rocket. It appears to be based on the Japanese legend of the lucky cat." ;
+    poke:hasEvolution poke:MeowthToPersian ;
+    poke:hasType poke:Normal ;
+    poke:heightMeters 0.4 ;
+    poke:inspiredBy tax:Motif_Cat,
+        tax:Motif_ManekiNeko ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 52 ;
+    poke:partOfSpecies poke:ScratchCat ;
+    poke:weightKilograms 4.2 .
+
+poke:MeowthToPersian a poke:Evolution ;
+    poke:evolvesVia poke:Leveling ;
+    poke:fromPokemon poke:Meowth ;
+    poke:minimumLevel 28 ;
+    poke:toPokemon poke:Persian .
+
+poke:MetapodToButterfree a poke:Evolution ;
+    poke:evolvesVia poke:Leveling ;
+    poke:fromPokemon poke:Metapod ;
+    poke:minimumLevel 10 ;
+    poke:toPokemon poke:Butterfree .
+
+poke:Muk a poke:Pokemon ;
+    rdfs:label "Muk" ;
+    poke:classifiedUnder tax:Taxon_Objects_ManMade_ByProducts ;
+    poke:colorCategory "purple"^^xsd:string ;
+    poke:colorHex "#AAADE3"^^xsd:string ;
+    poke:editorialDescription "This Pokemon is so toxic, it causes plants in its vicinity to wilt. It is coated with a filthy sludge and leaves behind toxic trails." ;
+    poke:hasType poke:Poison ;
+    poke:heightMeters 1.2 ;
+    poke:inspiredBy tax:Motif_Sludge ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 89 ;
+    poke:partOfSpecies poke:Sludge ;
+    poke:weightKilograms 30.0 .
+
+poke:Mysterious a poke:Species ;
+    rdfs:label "Mysterious Pokémon" .
+
+poke:NewSpecies a poke:Species ;
+    rdfs:label "New Species Pokémon" .
+
+poke:Nidoking a poke:Pokemon ;
+    rdfs:label "Nidoking" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Rodents_Porcupines ;
+    poke:colorCategory "purple/grey"^^xsd:string ;
+    poke:colorHex "#E2D4E3"^^xsd:string ;
+    poke:editorialDescription "Nidoking's thick tail is very destructive. It can take down a metal transmission tower with a single swing." ;
+    poke:hasType poke:Ground,
+        poke:Poison ;
+    poke:heightMeters 1.4 ;
+    poke:inspiredBy tax:Motif_Kaiju,
+        tax:Motif_Porcupine,
+        tax:Motif_Rhinoceros ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 34 ;
+    poke:partOfSpecies poke:Drill ;
+    poke:weightKilograms 62.0 .
+
+poke:Nidoqueen a poke:Pokemon ;
+    rdfs:label "Nidoqueen" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Rodents_Porcupines ;
+    poke:colorCategory "teal"^^xsd:string ;
+    poke:colorHex "#88C9CB"^^xsd:string ;
+    poke:editorialDescription "Nidoqueen's body is protected by stiff scales. It tackles foes and sends them flying. This Pokemon is at its peak strength when its young is threatened." ;
+    poke:hasType poke:Ground,
+        poke:Poison ;
+    poke:heightMeters 1.3 ;
+    poke:inspiredBy tax:Motif_Kaiju,
+        tax:Motif_Porcupine,
+        tax:Motif_Rhinoceros ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 31 ;
+    poke:partOfSpecies poke:Drill ;
+    poke:weightKilograms 60.0 .
+
+poke:NidoranFemale a poke:Pokemon ;
+    rdfs:label "Nidoran♀" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Rodents_Porcupines ;
+    poke:colorCategory "lavender"^^xsd:string ;
+    poke:colorHex "#84AAD8"^^xsd:string ;
+    poke:editorialDescription "Nidoran is the first Pokemon to have a gender. The concept of gender was introduced for more Pokemon only in Generation 2. Nidoran's barbs produce a potent toxin." ;
+    poke:hasEvolution poke:NidoranFemaleToNidorina ;
+    poke:hasType poke:Poison ;
+    poke:heightMeters 0.4 ;
+    poke:inspiredBy tax:Motif_Porcupine,
+        tax:Motif_Rabbit ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 29 ;
+    poke:partOfSpecies poke:PoisonPin ;
+    poke:weightKilograms 7.0 .
+
+poke:NidoranFemaleToNidorina a poke:Evolution ;
+    poke:evolvesVia poke:Leveling ;
+    poke:fromPokemon poke:NidoranFemale ;
+    poke:minimumLevel 16 ;
+    poke:toPokemon poke:Nidorina .
+
+poke:NidoranMale a poke:Pokemon ;
+    rdfs:label "Nidoran♂" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Rodents_Porcupines ;
+    poke:colorCategory "purple/grey"^^xsd:string ;
+    poke:colorHex "#E2D4E3"^^xsd:string ;
+    poke:editorialDescription "Nidoran is the first Pokemon to have a gender. The concept of gender was introduced for more Pokemon only in Generation 2. Nidoran's barbs produce a potent toxin." ;
+    poke:hasEvolution poke:NidoranMaleToNidorino ;
+    poke:hasType poke:Poison ;
+    poke:heightMeters 0.5 ;
+    poke:inspiredBy tax:Motif_Porcupine,
+        tax:Motif_Rabbit ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 32 ;
+    poke:partOfSpecies poke:PoisonPin ;
+    poke:weightKilograms 9.0 .
+
+poke:NidoranMaleToNidorino a poke:Evolution ;
+    poke:evolvesVia poke:Leveling ;
+    poke:fromPokemon poke:NidoranMale ;
+    poke:minimumLevel 16 ;
+    poke:toPokemon poke:Nidorino .
+
+poke:NidorinaToNidoqueen a poke:Evolution ;
+    poke:evolvesVia poke:MoonStone ;
+    poke:fromPokemon poke:Nidorina ;
+    poke:toPokemon poke:Nidoqueen .
+
+poke:NidorinoToNidoking a poke:Evolution ;
+    poke:evolvesVia poke:MoonStone ;
+    poke:fromPokemon poke:Nidorino ;
+    poke:toPokemon poke:Nidoking .
+
+poke:Ninetales a poke:Pokemon ;
+    rdfs:label "Ninetales" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Carnivores_Canines ;
+    poke:colorCategory "beige"^^xsd:string ;
+    poke:colorHex "#F6EFD4"^^xsd:string ;
+    poke:editorialDescription "Its lifespan is rumoured to last for 1,000 years, much like the nine-tailed fox in Japanese folklore." ;
+    poke:hasType poke:Fire ;
+    poke:heightMeters 1.1 ;
+    poke:inspiredBy tax:Motif_Fox ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 38 ;
+    poke:partOfSpecies poke:Fox ;
+    poke:weightKilograms 19.9 .
+
+poke:Oddish a poke:Pokemon ;
+    rdfs:label "Oddish" ;
+    poke:classifiedUnder tax:Taxon_Plants_Flowering_SoftStemmed ;
+    poke:colorCategory "black/blue"^^xsd:string ;
+    poke:colorHex "#678DB7"^^xsd:string ;
+    poke:editorialDescription "It is said to walk on its two roots at night. It appears to be inspired by the mandrake, whose roots resemble humans." ;
+    poke:hasEvolution poke:OddishToGloom ;
+    poke:hasType poke:Grass,
+        poke:Poison ;
+    poke:heightMeters 0.5 ;
+    poke:inspiredBy tax:Motif_Mandrake,
+        tax:Motif_Rafflesia ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 43 ;
+    poke:partOfSpecies poke:Weed ;
+    poke:weightKilograms 5.4 .
+
+poke:OddishToGloom a poke:Evolution ;
+    poke:evolvesVia poke:Leveling ;
+    poke:fromPokemon poke:Oddish ;
+    poke:minimumLevel 21 ;
+    poke:toPokemon poke:Gloom .
+
+poke:Omanyte a poke:Pokemon ;
+    rdfs:label "Omanyte" ;
+    poke:classifiedUnder tax:Taxon_Animals_Invertebrates_Molluscs_Cephalopods ;
+    poke:colorCategory "blue"^^xsd:string ;
+    poke:colorHex "#B1DDF2"^^xsd:string ;
+    poke:editorialDescription "It was brought back to life from fossils found in areas that were once oceans. It is thought to have been the prey of the ancient bird Pokemon Archeops." ;
+    poke:hasEvolution poke:OmanyteToOmastar ;
+    poke:hasType poke:Rock,
+        poke:Water ;
+    poke:heightMeters 0.4 ;
+    poke:inspiredBy tax:Motif_Nautilus ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 138 ;
+    poke:partOfSpecies poke:Spiral ;
+    poke:weightKilograms 7.5 .
+
+poke:OmanyteToOmastar a poke:Evolution ;
+    poke:evolvesVia poke:Leveling ;
+    poke:fromPokemon poke:Omanyte ;
+    poke:minimumLevel 40 ;
+    poke:toPokemon poke:Omastar .
+
+poke:Omastar a poke:Pokemon ;
+    rdfs:label "Omastar" ;
+    poke:classifiedUnder tax:Taxon_Animals_Invertebrates_Molluscs_Cephalopods ;
+    poke:colorCategory "blue"^^xsd:string ;
+    poke:colorHex "#B1DDF2"^^xsd:string ;
+    poke:editorialDescription "It is thought to have gone extinct because of the sheer weight of its shell. This Pokemon uses its tentacles to catch prey Octillery, which is believed to be its descendant." ;
+    poke:hasType poke:Rock,
+        poke:Water ;
+    poke:heightMeters 1.0 ;
+    poke:inspiredBy tax:Motif_Nautilus ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 139 ;
+    poke:partOfSpecies poke:Spiral ;
+    poke:weightKilograms 35.0 .
+
+poke:Paras a poke:Pokemon ;
+    rdfs:label "Paras" ;
+    poke:classifiedUnder tax:Taxon_Fungi ;
+    poke:colorCategory "fire"^^xsd:string ;
+    poke:colorHex "#F1B770"^^xsd:string ;
+    poke:editorialDescription "The mushrooms have invaded the bug. Even if the bug bugs the mushrooms, they tell it to bug off." ;
+    poke:hasEvolution poke:ParasToParasect ;
+    poke:hasType poke:Bug,
+        poke:Grass ;
+    poke:heightMeters 0.3 ;
+    poke:inspiredBy tax:Motif_Cordyceps ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 46 ;
+    poke:partOfSpecies poke:Mushroom ;
+    poke:weightKilograms 5.4 .
+
+poke:ParasToParasect a poke:Evolution ;
+    poke:evolvesVia poke:Leveling ;
+    poke:fromPokemon poke:Paras ;
+    poke:minimumLevel 24 ;
+    poke:toPokemon poke:Parasect .
+
+poke:Parasect a poke:Pokemon ;
+    rdfs:label "Parasect" ;
+    poke:classifiedUnder tax:Taxon_Fungi ;
+    poke:colorCategory "pink"^^xsd:string ;
+    poke:colorHex "#F3D1D9"^^xsd:string ;
+    poke:editorialDescription "Most of the insect is dead, as the mushroom has overcome its body. If the mushroom is detached, the bug stops moving." ;
+    poke:hasType poke:Bug,
+        poke:Grass ;
+    poke:heightMeters 1.0 ;
+    poke:inspiredBy tax:Motif_Cordyceps ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 47 ;
+    poke:partOfSpecies poke:Mushroom ;
+    poke:weightKilograms 29.5 .
+
+poke:Parent a poke:Species ;
+    rdfs:label "Parent Pokémon" .
+
+poke:Persian a poke:Pokemon ;
+    rdfs:label "Persian" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Carnivores_Felines ;
+    poke:colorCategory "beige"^^xsd:string ;
+    poke:colorHex "#F6EFD4"^^xsd:string ;
+    poke:editorialDescription "The gemstone on its head could be a reference to the Carbuncle, a beast from South American folklore. The Pokemon's fickle nature makes it difficult to keep as a pet." ;
+    poke:hasType poke:Normal ;
+    poke:heightMeters 1.0 ;
+    poke:inspiredBy tax:Motif_Carbuncle,
+        tax:Motif_SiameseCat ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 53 ;
+    poke:partOfSpecies poke:ClassyCat ;
+    poke:weightKilograms 32.0 .
+
+poke:Pidgeot a poke:Pokemon ;
+    rdfs:label "Pidgeot" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Birds_Passerine ;
+    poke:colorCategory "brown"^^xsd:string ;
+    poke:colorHex "#B08D79"^^xsd:string ;
+    poke:editorialDescription "This Pokemon's attractive feathers captivate many, who often choose it as their Pokemon." ;
+    poke:hasType poke:Flying,
+        poke:Normal ;
+    poke:heightMeters 1.5 ;
+    poke:inspiredBy tax:Motif_Osprey ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 18 ;
+    poke:partOfSpecies poke:Bird ;
+    poke:weightKilograms 39.5 .
+
+poke:PidgeottoToPidgeot a poke:Evolution ;
+    poke:evolvesVia poke:Leveling ;
+    poke:fromPokemon poke:Pidgeotto ;
+    poke:minimumLevel 36 ;
+    poke:toPokemon poke:Pidgeot .
+
+poke:Pidgey a poke:Pokemon ;
+    rdfs:label "Pidgey" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Birds_Passerine ;
+    poke:colorCategory "brown"^^xsd:string ;
+    poke:colorHex "#B08D79"^^xsd:string ;
+    poke:editorialDescription "Pidgey has a keen sense of direction. It can return to its nest, however far it has been relocated." ;
+    poke:hasEvolution poke:PidgeyToPidgeotto ;
+    poke:hasType poke:Flying,
+        poke:Normal ;
+    poke:heightMeters 0.3 ;
+    poke:inspiredBy tax:Motif_CarrierPigeon,
+        tax:Motif_HouseSparrow ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 16 ;
+    poke:partOfSpecies poke:TinyBird ;
+    poke:weightKilograms 1.8 .
+
+poke:PidgeyToPidgeotto a poke:Evolution ;
+    poke:evolvesVia poke:Leveling ;
+    poke:fromPokemon poke:Pidgey ;
+    poke:minimumLevel 18 ;
+    poke:toPokemon poke:Pidgeotto .
+
+poke:Pikachu a poke:Pokemon ;
+    rdfs:label "Pikachu" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Rodents_Mice ;
+    poke:colorCategory "yellow"^^xsd:string ;
+    poke:colorHex "#EECF73"^^xsd:string ;
+    poke:editorialDescription "The energy stored in the pouches of its cheeks is released when the Pokemon is angry. When several Pikachu congregate, they can trigger lightning storms." ;
+    poke:hasEvolution poke:PikachuToRaichu ;
+    poke:hasType poke:Electric ;
+    poke:heightMeters 0.4 ;
+    poke:inspiredBy tax:Motif_Mouse ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 25 ;
+    poke:partOfSpecies poke:Mouse ;
+    poke:weightKilograms 6.0 .
+
+poke:PikachuToRaichu a poke:Evolution ;
+    poke:evolvesVia poke:ThunderStone ;
+    poke:fromPokemon poke:Pikachu ;
+    poke:toPokemon poke:Raichu .
+
+poke:Pincer a poke:Species ;
+    rdfs:label "Pincer Pokémon" .
+
+poke:PoisonBee a poke:Species ;
+    rdfs:label "Poison Bee Pokémon" .
+
+poke:PoisonMoth a poke:Species ;
+    rdfs:label "Poison Moth Pokémon" .
+
+poke:Poliwag a poke:Pokemon ;
+    rdfs:label "Poliwag" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Amphibians_Frogs ;
+    poke:colorCategory "lavender"^^xsd:string ;
+    poke:colorHex "#84AAD8"^^xsd:string ;
+    poke:editorialDescription "After the Pokemon eats, the swirl on its belly becomes more visible." ;
+    poke:hasEvolution poke:PoliwagToPoliwhirl ;
+    poke:hasType poke:Water ;
+    poke:heightMeters 0.6 ;
+    poke:inspiredBy tax:Motif_Tadpole ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 60 ;
+    poke:partOfSpecies poke:Tadpole ;
+    poke:weightKilograms 12.4 .
+
+poke:PoliwagToPoliwhirl a poke:Evolution ;
+    poke:evolvesVia poke:Leveling ;
+    poke:fromPokemon poke:Poliwag ;
+    poke:minimumLevel 25 ;
+    poke:toPokemon poke:Poliwhirl .
+
+poke:PoliwhirlToPoliwrath a poke:Evolution ;
+    poke:evolvesVia poke:Waterstone ;
+    poke:fromPokemon poke:Poliwhirl ;
+    poke:toPokemon poke:Poliwrath .
+
+poke:Poliwrath a poke:Pokemon ;
+    rdfs:label "Poliwrath" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Amphibians_Frogs ;
+    poke:colorCategory "lavender"^^xsd:string ;
+    poke:colorHex "#84AAD8"^^xsd:string ;
+    poke:editorialDescription "While preferring to live on land, this Pokemon has a strong swimmer that can cross the Pacific Ocean without taking a break." ;
+    poke:hasType poke:Fighting,
+        poke:Water ;
+    poke:heightMeters 1.3 ;
+    poke:inspiredBy tax:Motif_Tadpole ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 62 ;
+    poke:partOfSpecies poke:Tadpole ;
+    poke:weightKilograms 54.0 .
+
+poke:Ponyta a poke:Pokemon ;
+    rdfs:label "Ponyta" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Ungulates_OddToed ;
+    poke:colorCategory "beige"^^xsd:string ;
+    poke:colorHex "#F6EFD4"^^xsd:string ;
+    poke:editorialDescription "Its legs grow stronger as it races others of its kind. If a Ponyta accepts you, its burning mane will no longer feel hot. It could be based on fiery horses that feature in Greek, Norse and Hindu mythology." ;
+    poke:hasEvolution poke:PonytaToRapidash ;
+    poke:hasType poke:Fire ;
+    poke:heightMeters 1.0 ;
+    poke:inspiredBy tax:Motif_Horse ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 77 ;
+    poke:partOfSpecies poke:FireHorse ;
+    poke:weightKilograms 30.0 .
+
+poke:PonytaToRapidash a poke:Evolution ;
+    poke:evolvesVia poke:Leveling ;
+    poke:fromPokemon poke:Ponyta ;
+    poke:minimumLevel 40 ;
+    poke:toPokemon poke:Rapidash .
+
+poke:Primeape a poke:Pokemon ;
+    rdfs:label "Primeape" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Primates_Monkeys ;
+    poke:colorCategory "sand"^^xsd:string ;
+    poke:colorHex "#F2E5DB"^^xsd:string ;
+    poke:editorialDescription "When it senses that it is being watched, it becomes furious and will hunt the person down. It is theorised that Primeape is still furious even when inside a Poke Ball." ;
+    poke:hasType poke:Fighting ;
+    poke:heightMeters 1.0 ;
+    poke:inspiredBy tax:Motif_Baboon ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 57 ;
+    poke:partOfSpecies poke:PigMonkey ;
+    poke:weightKilograms 32.0 .
+
+poke:Psyduck a poke:Pokemon ;
+    rdfs:label "Psyduck" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Marsupials_Platypuses ;
+    poke:colorCategory "yellow"^^xsd:string ;
+    poke:colorHex "#EECF73"^^xsd:string ;
+    poke:editorialDescription "Constantly tormented by a headache, it displays mysterious powers when the pain becomes more acute. However, it cannot recall these episodes afterwards." ;
+    poke:hasEvolution poke:PsyduckToGolduck ;
+    poke:hasType poke:Water ;
+    poke:heightMeters 0.8 ;
+    poke:inspiredBy tax:Motif_Platypus ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 54 ;
+    poke:partOfSpecies poke:Duck ;
+    poke:weightKilograms 19.6 .
+
+poke:PsyduckToGolduck a poke:Evolution ;
+    poke:evolvesVia poke:Leveling ;
+    poke:fromPokemon poke:Psyduck ;
+    poke:minimumLevel 33 ;
+    poke:toPokemon poke:Golduck .
+
+poke:Punching a poke:Species ;
+    rdfs:label "Punching Pokémon" .
+
+poke:Puppy a poke:Species ;
+    rdfs:label "Puppy Pokémon" .
+
+poke:Raichu a poke:Pokemon ;
+    rdfs:label "Raichu" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Rodents_Mice ;
+    poke:colorCategory "yellow"^^xsd:string ;
+    poke:colorHex "#EECF73"^^xsd:string ;
+    poke:editorialDescription "When its cheeks' electric pouches are full of electricity, its ears stand up." ;
+    poke:hasType poke:Electric ;
+    poke:heightMeters 0.8 ;
+    poke:inspiredBy tax:Motif_Mouse ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 26 ;
+    poke:partOfSpecies poke:Mouse ;
+    poke:weightKilograms 30.0 .
+
+poke:Rapidash a poke:Pokemon ;
+    rdfs:label "Rapidash" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Ungulates_OddToed ;
+    poke:colorCategory "beige"^^xsd:string ;
+    poke:colorHex "#F6EFD4"^^xsd:string ;
+    poke:editorialDescription "The fastest runner in a herd of Rapidash becomes the leader, and it determines the herd’s pace and direction of travel. It gallops like an arrow flying across the land." ;
+    poke:hasType poke:Fire ;
+    poke:heightMeters 1.7 ;
+    poke:inspiredBy tax:Motif_Horse ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 78 ;
+    poke:partOfSpecies poke:FireHorse ;
+    poke:weightKilograms 95.0 .
+
+poke:Raticate a poke:Pokemon ;
+    rdfs:label "Raticate" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Rodents_Rats ;
+    poke:colorCategory "brown"^^xsd:string ;
+    poke:colorHex "#B08D79"^^xsd:string ;
+    poke:editorialDescription "Its balance is maintained by its whiskers. Touching its whiskers will anger the Pokemon." ;
+    poke:hasType poke:Normal ;
+    poke:heightMeters 0.7 ;
+    poke:inspiredBy tax:Motif_Rat ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 20 ;
+    poke:partOfSpecies poke:Mouse ;
+    poke:weightKilograms 18.5 .
+
+poke:Rattata a poke:Pokemon ;
+    rdfs:label "Rattata" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Rodents_Rats ;
+    poke:colorCategory "purple"^^xsd:string ;
+    poke:colorHex "#AAADE3"^^xsd:string ;
+    poke:editorialDescription "Its front teeth grow continuously throughout its lifespan and can easily pierce wood. This Pokemon cannot eat if its teeth grow too long." ;
+    poke:hasEvolution poke:RattataToRaticate ;
+    poke:hasType poke:Normal ;
+    poke:heightMeters 0.3 ;
+    poke:inspiredBy tax:Motif_Rat ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 19 ;
+    poke:partOfSpecies poke:Mouse ;
+    poke:weightKilograms 3.5 .
+
+poke:RattataToRaticate a poke:Evolution ;
+    poke:evolvesVia poke:Leveling ;
+    poke:fromPokemon poke:Rattata ;
+    poke:minimumLevel 20 ;
+    poke:toPokemon poke:Raticate .
+
+poke:Rhydon a poke:Pokemon ;
+    rdfs:label "Rhydon" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Ungulates_OddToed ;
+    poke:colorCategory "grey"^^xsd:string ;
+    poke:colorHex "#ABB5C6"^^xsd:string ;
+    poke:editorialDescription "Rhydons polish their horns – which can crush diamonds – by bashing them together. The Pokemon can walk with its hind legs, which has allowed it to expand its habitat even to steep mountains. It is protected by its tough hide in volcanic regions." ;
+    poke:hasType poke:Ground,
+        poke:Rock ;
+    poke:heightMeters 1.9 ;
+    poke:inspiredBy tax:Motif_Rhinoceros ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 112 ;
+    poke:partOfSpecies poke:Drill ;
+    poke:weightKilograms 120.0 .
+
+poke:Rhyhorn a poke:Pokemon ;
+    rdfs:label "Rhyhorn" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Ungulates_OddToed ;
+    poke:colorCategory "grey"^^xsd:string ;
+    poke:colorHex "#ABB5C6"^^xsd:string ;
+    poke:editorialDescription "The short-legged Pokemon does not stop running once it starts, even when it encounters obstacles. It commands a space spanning a radius of over 9.6km, claiming it as its territory." ;
+    poke:hasEvolution poke:RhyhornToRhydon ;
+    poke:hasType poke:Ground,
+        poke:Rock ;
+    poke:heightMeters 1.0 ;
+    poke:inspiredBy tax:Motif_Rhinoceros ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 111 ;
+    poke:partOfSpecies poke:Spikes ;
+    poke:weightKilograms 115.0 .
+
+poke:RhyhornToRhydon a poke:Evolution ;
+    poke:evolvesVia poke:Leveling ;
+    poke:fromPokemon poke:Rhyhorn ;
+    poke:minimumLevel 42 ;
+    poke:toPokemon poke:Rhydon .
+
+poke:RiverCrab a poke:Species ;
+    rdfs:label "River Crab Pokémon" .
+
+poke:RockSnake a poke:Species ;
+    rdfs:label "Rock Snake Pokémon" .
+
+poke:Sandshrew a poke:Pokemon ;
+    rdfs:label "Sandshrew" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Pangolins ;
+    poke:colorCategory "yellow"^^xsd:string ;
+    poke:colorHex "#EECF73"^^xsd:string ;
+    poke:editorialDescription "It lives in deep burrows that it has dug and rolls up its body when it encounters danger." ;
+    poke:hasEvolution poke:SandshrewToSandslash ;
+    poke:hasType poke:Ground ;
+    poke:heightMeters 0.6 ;
+    poke:inspiredBy tax:Motif_Pangolin ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 27 ;
+    poke:partOfSpecies poke:Mouse ;
+    poke:weightKilograms 12.0 .
+
+poke:SandshrewToSandslash a poke:Evolution ;
+    poke:evolvesVia poke:Leveling ;
+    poke:fromPokemon poke:Sandshrew ;
+    poke:minimumLevel 22 ;
+    poke:toPokemon poke:Sandslash .
+
+poke:Sandslash a poke:Pokemon ;
+    rdfs:label "Sandslash" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Pangolins ;
+    poke:colorCategory "yellow"^^xsd:string ;
+    poke:colorHex "#EECF73"^^xsd:string ;
+    poke:editorialDescription "It uses its back spines and sharp claws to take on enemies." ;
+    poke:hasType poke:Ground ;
+    poke:heightMeters 1.0 ;
+    poke:inspiredBy tax:Motif_Hedgehog,
+        tax:Motif_Pangolin ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 28 ;
+    poke:partOfSpecies poke:Mouse ;
+    poke:weightKilograms 29.5 .
+
+poke:ScratchCat a poke:Species ;
+    rdfs:label "Scratch Cat Pokémon" .
+
+poke:Seadra a poke:Pokemon ;
+    rdfs:label "Seadra" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Fish_Syngnathids ;
+    poke:colorCategory "blue"^^xsd:string ;
+    poke:colorHex "#B1DDF2"^^xsd:string ;
+    poke:editorialDescription "The young of the Pokemon is cared for by the male. It becomes defensive during the child-rearing process and will tap its toxic spines to ward off enemies." ;
+    poke:hasType poke:Water ;
+    poke:heightMeters 1.2 ;
+    poke:inspiredBy tax:Motif_Seahorse ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 117 ;
+    poke:partOfSpecies poke:DragonCategory ;
+    poke:weightKilograms 25.0 .
+
+poke:Seaking a poke:Pokemon ;
+    rdfs:label "Seaking" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Fish_FreshwaterFish ;
+    poke:colorCategory "orange"^^xsd:string ;
+    poke:colorHex "#ED9D78"^^xsd:string ;
+    poke:editorialDescription "Courtship reaches a high point in autumn as the Pokemon's colours become more beautiful. It makes nests in riverbed boulders to prevent its eggs from being washed away." ;
+    poke:hasType poke:Water ;
+    poke:heightMeters 1.3 ;
+    poke:inspiredBy tax:Motif_Goldfish ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 119 ;
+    poke:partOfSpecies poke:Goldfish ;
+    poke:weightKilograms 39.0 .
+
+poke:Seel a poke:Pokemon ;
+    rdfs:label "Seel" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Carnivores_Pinnipeds ;
+    poke:colorCategory "white"^^xsd:string ;
+    poke:colorHex "#EEF5FF"^^xsd:string ;
+    poke:editorialDescription "The Pokemon loves cold climes and uses the hard protrusion on its head to break through thick ice." ;
+    poke:hasEvolution poke:SeelToDewgong ;
+    poke:hasType poke:Water ;
+    poke:heightMeters 1.1 ;
+    poke:inspiredBy tax:Motif_HarpSealPup ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 86 ;
+    poke:partOfSpecies poke:SeaLion ;
+    poke:weightKilograms 90.0 .
+
+poke:SeelToDewgong a poke:Evolution ;
+    poke:evolvesVia poke:Leveling ;
+    poke:fromPokemon poke:Seel ;
+    poke:minimumLevel 34 ;
+    poke:toPokemon poke:Dewgong .
+
+poke:Shadow a poke:Species ;
+    rdfs:label "Shadow Pokémon" .
+
+poke:Shellder a poke:Pokemon ;
+    rdfs:label "Shellder" ;
+    poke:classifiedUnder tax:Taxon_Animals_Invertebrates_Molluscs_Bivalves ;
+    poke:colorCategory "purple"^^xsd:string ;
+    poke:colorHex "#AAADE3"^^xsd:string ;
+    poke:editorialDescription "A Pokemon with an exterior harder than diamond and a tender interior, it attaches itself to an opponent at the risk of revealing its vulnerability." ;
+    poke:hasEvolution poke:ShellderToCloyster ;
+    poke:hasType poke:Water ;
+    poke:heightMeters 0.3 ;
+    poke:inspiredBy tax:Motif_Oyster ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 90 ;
+    poke:partOfSpecies poke:Bivalve ;
+    poke:weightKilograms 4.0 .
+
+poke:ShellderToCloyster a poke:Evolution ;
+    poke:evolvesVia poke:Waterstone ;
+    poke:fromPokemon poke:Shellder ;
+    poke:toPokemon poke:Cloyster .
+
+poke:Sleeping a poke:Species ;
+    rdfs:label "Sleeping Pokémon" .
+
+poke:Slowbro a poke:Pokemon ;
+    rdfs:label "Slowbro" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Ungulates_EvenToed ;
+    poke:colorCategory "pink"^^xsd:string ;
+    poke:colorHex "#F3D1D9"^^xsd:string ;
+    poke:editorialDescription "This Pokemon is the result of a Slowpoke being bitten by a Shellder. If the Shellder is dislodged during a battle, the Slowbro turns back into a regular Slowpoke." ;
+    poke:hasType poke:Psychic,
+        poke:Water ;
+    poke:heightMeters 1.6 ;
+    poke:inspiredBy tax:Motif_GiantSalamander,
+        tax:Motif_Hippo ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 80 ;
+    poke:partOfSpecies poke:HermitCrab ;
+    poke:weightKilograms 78.5 .
+
+poke:Slowpoke a poke:Pokemon ;
+    rdfs:label "Slowpoke" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Ungulates_EvenToed ;
+    poke:colorCategory "pink"^^xsd:string ;
+    poke:colorHex "#F3D1D9"^^xsd:string ;
+    poke:editorialDescription "This Pokemon is known for being oblivious and able to fish well with its tail. It is, however, slow to feel pain when it is under attack." ;
+    poke:hasEvolution poke:SlowpokeToSlowbro ;
+    poke:hasType poke:Psychic,
+        poke:Water ;
+    poke:heightMeters 1.2 ;
+    poke:inspiredBy tax:Motif_GiantSalamander,
+        tax:Motif_Hippo ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 79 ;
+    poke:partOfSpecies poke:Dopey ;
+    poke:weightKilograms 36.0 .
+
+poke:SlowpokeToSlowbro a poke:Evolution ;
+    poke:evolvesVia poke:Leveling ;
+    poke:fromPokemon poke:Slowpoke ;
+    poke:minimumLevel 37 ;
+    poke:toPokemon poke:Slowbro .
+
+poke:Snake a poke:Species ;
+    rdfs:label "Snake Pokémon" .
+
+poke:Spearow a poke:Pokemon ;
+    rdfs:label "Spearow" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Birds_Passerine ;
+    poke:colorCategory "brown"^^xsd:string ;
+    poke:colorHex "#B08D79"^^xsd:string ;
+    poke:editorialDescription "It is very territorial. It is unable to fly long distances due to its short wings. It likes to eat bug Pokemon." ;
+    poke:hasEvolution poke:SpearowToFearow ;
+    poke:hasType poke:Flying,
+        poke:Normal ;
+    poke:heightMeters 0.3 ;
+    poke:inspiredBy tax:Motif_Sparrow ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 21 ;
+    poke:partOfSpecies poke:TinyBird ;
+    poke:weightKilograms 2.0 .
+
+poke:SpearowToFearow a poke:Evolution ;
+    poke:evolvesVia poke:Leveling ;
+    poke:fromPokemon poke:Spearow ;
+    poke:minimumLevel 20 ;
+    poke:toPokemon poke:Fearow .
+
+poke:Spikes a poke:Species ;
+    rdfs:label "Spikes Pokémon" .
+
+poke:Spitfire a poke:Species ;
+    rdfs:label "Spitfire Pokémon" .
+
+poke:Squirtle a poke:Pokemon ;
+    rdfs:label "Squirtle" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Reptiles_Turtles ;
+    poke:colorCategory "blue"^^xsd:string ;
+    poke:colorHex "#B1DDF2"^^xsd:string ;
+    poke:editorialDescription "Its soft shell at birth eventually enlarges and hardens with time. The Pokemon is also capable of spewing a potent foam." ;
+    poke:hasEvolution poke:SquirtleToWartortle ;
+    poke:hasType poke:Water ;
+    poke:heightMeters 0.5 ;
+    poke:inspiredBy tax:Motif_PondTurtle ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 7 ;
+    poke:partOfSpecies poke:TinyTurtle ;
+    poke:weightKilograms 9.0 .
+
+poke:SquirtleToWartortle a poke:Evolution ;
+    poke:evolvesVia poke:Leveling ;
+    poke:fromPokemon poke:Squirtle ;
+    poke:minimumLevel 16 ;
+    poke:toPokemon poke:Wartortle .
+
+poke:StagBeetle a poke:Species ;
+    rdfs:label "Stag Beetle Pokémon" .
+
+poke:StarShape a poke:Species ;
+    rdfs:label "Star Shape Pokémon" .
+
+poke:Starmie a poke:Pokemon ;
+    rdfs:label "Starmie" ;
+    poke:classifiedUnder tax:Taxon_Animals_Invertebrates_Echinoderms ;
+    poke:colorCategory "purple"^^xsd:string ;
+    poke:colorHex "#AAADE3"^^xsd:string ;
+    poke:editorialDescription "Its glistening centre is dubbed the gem of the sea. This core can be made into valuable accessories. It rotates its body to swim." ;
+    poke:hasType poke:Psychic,
+        poke:Water ;
+    poke:heightMeters 1.1 ;
+    poke:inspiredBy tax:Motif_Starfish ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 121 ;
+    poke:partOfSpecies poke:Mysterious ;
+    poke:weightKilograms 80.0 .
+
+poke:Staryu a poke:Pokemon ;
+    rdfs:label "Staryu" ;
+    poke:classifiedUnder tax:Taxon_Animals_Invertebrates_Echinoderms ;
+    poke:colorCategory "brown"^^xsd:string ;
+    poke:colorHex "#B08D79"^^xsd:string ;
+    poke:editorialDescription "Legend has it that stardust fell into the ocean and became Staryu. It has regenerative powers." ;
+    poke:hasEvolution poke:StaryuToStarmie ;
+    poke:hasType poke:Water ;
+    poke:heightMeters 0.8 ;
+    poke:inspiredBy tax:Motif_Starfish ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 120 ;
+    poke:partOfSpecies poke:StarShape ;
+    poke:weightKilograms 34.5 .
+
+poke:StaryuToStarmie a poke:Evolution ;
+    poke:evolvesVia poke:Waterstone ;
+    poke:fromPokemon poke:Staryu ;
+    poke:toPokemon poke:Starmie .
+
+poke:Tentacool a poke:Pokemon ;
+    rdfs:label "Tentacool" ;
+    poke:classifiedUnder tax:Taxon_Animals_Invertebrates_Cnidaria_Jellyfish ;
+    poke:colorCategory "blue"^^xsd:string ;
+    poke:colorHex "#B1DDF2"^^xsd:string ;
+    poke:editorialDescription "Tentacool can become dehydrated when it is washed up on the shore during low tide." ;
+    poke:hasEvolution poke:TentacoolToTentacruel ;
+    poke:hasType poke:Poison,
+        poke:Water ;
+    poke:heightMeters 0.9 ;
+    poke:inspiredBy tax:Motif_AustralianBoxJellyfish ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 72 ;
+    poke:partOfSpecies poke:Jellyfish ;
+    poke:weightKilograms 45.5 .
+
+poke:TentacoolToTentacruel a poke:Evolution ;
+    poke:evolvesVia poke:Leveling ;
+    poke:fromPokemon poke:Tentacool ;
+    poke:minimumLevel 30 ;
+    poke:toPokemon poke:Tentacruel .
+
+poke:Tentacruel a poke:Pokemon ;
+    rdfs:label "Tentacruel" ;
+    poke:classifiedUnder tax:Taxon_Animals_Invertebrates_Cnidaria_Jellyfish ;
+    poke:colorCategory "blue"^^xsd:string ;
+    poke:colorHex "#B1DDF2"^^xsd:string ;
+    poke:editorialDescription "It has 80 tentacles, each with a venomous sting. These have the ability to lengthen to catch prey." ;
+    poke:hasType poke:Poison,
+        poke:Water ;
+    poke:heightMeters 1.6 ;
+    poke:inspiredBy tax:Motif_BoxJellyfish ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 73 ;
+    poke:partOfSpecies poke:Jellyfish ;
+    poke:weightKilograms 55.0 .
+
+poke:TinyTurtle a poke:Species ;
+    rdfs:label "Tiny Turtle Pokémon" .
+
+poke:Transform a poke:Species ;
+    rdfs:label "Transform Pokémon" .
+
+poke:Transport a poke:Species ;
+    rdfs:label "Transport Pokémon" .
+
+poke:TripleBird a poke:Species ;
+    rdfs:label "Triple Bird Pokémon" .
+
+poke:Turtle a poke:Species ;
+    rdfs:label "Turtle Pokémon" .
+
+poke:TwinBird a poke:Species ;
+    rdfs:label "Twin Bird Pokémon" .
+
+poke:Vaporeon a poke:Pokemon ;
+    rdfs:label "Vaporeon" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Carnivores_Eevee ;
+    poke:colorCategory "teal"^^xsd:string ;
+    poke:colorHex "#88C9CB"^^xsd:string ;
+    poke:editorialDescription "Its long tail is often mistaken for a mermaid's because it comes with a fin. The Pokemon melts into water because its cell composition is similar to water molecules." ;
+    poke:hasType poke:Water ;
+    poke:heightMeters 1.0 ;
+    poke:inspiredBy tax:Motif_Cat,
+        tax:Motif_Dog,
+        tax:Motif_Fox,
+        tax:Motif_Mermaid ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 134 ;
+    poke:partOfSpecies poke:BubbleJet ;
+    poke:weightKilograms 29.0 .
+
+poke:Venomoth a poke:Pokemon ;
+    rdfs:label "Venomoth" ;
+    poke:classifiedUnder tax:Taxon_Animals_Invertebrates_Arthropods_InsectsFlying ;
+    poke:colorCategory "purple"^^xsd:string ;
+    poke:colorHex "#AAADE3"^^xsd:string ;
+    poke:editorialDescription "The powder on its wings is toxic." ;
+    poke:hasType poke:Bug,
+        poke:Poison ;
+    poke:heightMeters 1.5 ;
+    poke:inspiredBy tax:Motif_Moth ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 49 ;
+    poke:partOfSpecies poke:PoisonMoth ;
+    poke:weightKilograms 12.5 .
+
+poke:Venonat a poke:Pokemon ;
+    rdfs:label "Venonat" ;
+    poke:classifiedUnder tax:Taxon_Animals_Invertebrates_Arthropods_InsectsFlying ;
+    poke:colorCategory "purple"^^xsd:string ;
+    poke:colorHex "#AAADE3"^^xsd:string ;
+    poke:editorialDescription "Its body is able to generate poison and its nocturnal activities include preying on small bug Pokemon that are attracted to light." ;
+    poke:hasEvolution poke:VenonatToVenomoth ;
+    poke:hasType poke:Bug,
+        poke:Poison ;
+    poke:heightMeters 1.0 ;
+    poke:inspiredBy tax:Motif_FlightlessMoth ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 48 ;
+    poke:partOfSpecies poke:Insect ;
+    poke:weightKilograms 30.0 .
+
+poke:VenonatToVenomoth a poke:Evolution ;
+    poke:evolvesVia poke:Leveling ;
+    poke:fromPokemon poke:Venonat ;
+    poke:minimumLevel 31 ;
+    poke:toPokemon poke:Venomoth .
+
+poke:Venusaur a poke:Pokemon ;
+    rdfs:label "Venusaur" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Amphibians_Frogs ;
+    poke:colorCategory "teal"^^xsd:string ;
+    poke:colorHex "#88C9CB"^^xsd:string ;
+    poke:editorialDescription "It gets a power boost when the petals of its flower spread out and catch the sun's rays, converting light into energy." ;
+    poke:hasType poke:Grass,
+        poke:Poison ;
+    poke:heightMeters 2.0 ;
+    poke:inspiredBy tax:Motif_HornedFrog,
+        tax:Motif_Rafflesia ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 3 ;
+    poke:partOfSpecies poke:Seed ;
+    poke:weightKilograms 100.0 .
+
+poke:Victreebel a poke:Pokemon ;
+    rdfs:label "Victreebel" ;
+    poke:classifiedUnder tax:Taxon_Plants_Flowering_SoftStemmed_Carnivorous ;
+    poke:colorCategory "yellow"^^xsd:string ;
+    poke:colorHex "#EECF73"^^xsd:string ;
+    poke:editorialDescription "Its mouth emits a nectar- like aroma to attract prey, which is then melted with a dissolving fluid." ;
+    poke:hasType poke:Grass,
+        poke:Poison ;
+    poke:heightMeters 1.7 ;
+    poke:inspiredBy tax:Motif_PitcherPlant ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 71 ;
+    poke:partOfSpecies poke:Flycatcher ;
+    poke:weightKilograms 15.5 .
+
+poke:Vileplume a poke:Pokemon ;
+    rdfs:label "Vileplume" ;
+    poke:classifiedUnder tax:Taxon_Plants_Flowering_SoftStemmed ;
+    poke:colorCategory "black/red"^^xsd:string ;
+    poke:colorHex "#A94E51"^^xsd:string ;
+    poke:editorialDescription "It scatters allergenic pollen from its petals, which are the largest in the world." ;
+    poke:hasType poke:Grass,
+        poke:Poison ;
+    poke:heightMeters 1.2 ;
+    poke:inspiredBy tax:Motif_Rafflesia ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 45 ;
+    poke:partOfSpecies poke:Flower ;
+    poke:weightKilograms 18.6 .
+
+poke:Vine a poke:Species ;
+    rdfs:label "Vine Pokémon" .
+
+poke:Virtual a poke:Species ;
+    rdfs:label "Virtual Pokémon" .
+
+poke:Voltorb a poke:Pokemon ;
+    rdfs:label "Voltorb" ;
+    poke:classifiedUnder tax:Taxon_Objects_ManMade_Others ;
+    poke:colorCategory "pink/red"^^xsd:string ;
+    poke:colorHex "#FA7E97"^^xsd:string ;
+    poke:editorialDescription "It is typically found in power stations and has shocked people who mistake it for a Poke Ball. It moves around by rolling and may explode if it hits a bump on uneven ground." ;
+    poke:hasEvolution poke:VoltorbToElectrode ;
+    poke:hasType poke:Electric ;
+    poke:heightMeters 0.5 ;
+    poke:inspiredBy tax:Motif_PokeBall ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 100 ;
+    poke:partOfSpecies poke:Ball ;
+    poke:weightKilograms 10.4 .
+
+poke:VoltorbToElectrode a poke:Evolution ;
+    poke:evolvesVia poke:Leveling ;
+    poke:fromPokemon poke:Voltorb ;
+    poke:minimumLevel 30 ;
+    poke:toPokemon poke:Electrode .
+
+poke:Vulpix a poke:Pokemon ;
+    rdfs:label "Vulpix" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Carnivores_Canines ;
+    poke:colorCategory "orange"^^xsd:string ;
+    poke:colorHex "#ED9D78"^^xsd:string ;
+    poke:editorialDescription "Vulpix feigns injury to flee when it meets a stronger foe. As the Pokemon matures, the single tail splits into six, mirroring how foxes in East Asian folklore have many tails." ;
+    poke:hasEvolution poke:VulpixToNinetales ;
+    poke:hasType poke:Fire ;
+    poke:heightMeters 0.6 ;
+    poke:inspiredBy tax:Motif_Fox ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 37 ;
+    poke:partOfSpecies poke:Fox ;
+    poke:weightKilograms 9.9 .
+
+poke:VulpixToNinetales a poke:Evolution ;
+    poke:evolvesVia poke:Firestone ;
+    poke:fromPokemon poke:Vulpix ;
+    poke:toPokemon poke:Ninetales .
+
+poke:WartortleToBlastoise a poke:Evolution ;
+    poke:evolvesVia poke:Leveling ;
+    poke:fromPokemon poke:Wartortle ;
+    poke:minimumLevel 36 ;
+    poke:toPokemon poke:Blastoise .
+
+poke:Weedle a poke:Pokemon ;
+    rdfs:label "Weedle" ;
+    poke:classifiedUnder tax:Taxon_Animals_Invertebrates_Arthropods_InsectsFlying ;
+    poke:colorCategory "brown"^^xsd:string ;
+    poke:colorHex "#B08D79"^^xsd:string ;
+    poke:editorialDescription "Weedle is very sensitive to smells. It can discern its favourite leaves using its large red nose." ;
+    poke:hasEvolution poke:WeedleToKakuna ;
+    poke:hasType poke:Bug,
+        poke:Poison ;
+    poke:heightMeters 0.3 ;
+    poke:inspiredBy tax:Motif_WaspLarva ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 13 ;
+    poke:partOfSpecies poke:HairyBug ;
+    poke:weightKilograms 3.2 .
+
+poke:WeedleToKakuna a poke:Evolution ;
+    poke:evolvesVia poke:Leveling ;
+    poke:fromPokemon poke:Weedle ;
+    poke:minimumLevel 7 ;
+    poke:toPokemon poke:Kakuna .
+
+poke:WeepinbellToVictreebel a poke:Evolution ;
+    poke:evolvesVia poke:LeafStone ;
+    poke:fromPokemon poke:Weepinbell ;
+    poke:toPokemon poke:Victreebel .
+
+poke:Weezing a poke:Pokemon ;
+    rdfs:label "Weezing" ;
+    poke:classifiedUnder tax:Taxon_Objects_ManMade_ByProducts ;
+    poke:colorCategory "purple"^^xsd:string ;
+    poke:colorHex "#AAADE3"^^xsd:string ;
+    poke:editorialDescription "Perfume can be made from diluting its toxic gases that smell like rubbish. These gases inflate its body." ;
+    poke:hasType poke:Poison ;
+    poke:heightMeters 1.2 ;
+    poke:inspiredBy tax:Motif_Smog ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 110 ;
+    poke:partOfSpecies poke:PoisonGas ;
+    poke:weightKilograms 9.5 .
+
+poke:Wigglytuff a poke:Pokemon ;
+    rdfs:label "Wigglytuff" ;
+    poke:classifiedUnder tax:Taxon_Sprites_NonHumanoid_LivingThings_Light ;
+    poke:colorCategory "pink"^^xsd:string ;
+    poke:colorHex "#F3D1D9"^^xsd:string ;
+    poke:editorialDescription "When angered, this Pokemon, which has fine fur, may inflate and tackle opponents with a body slam." ;
+    poke:hasType poke:Fairy,
+        poke:Normal ;
+    poke:heightMeters 1.0 ;
+    poke:inspiredBy tax:Motif_Balloon,
+        tax:Motif_MoonRabbit ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 40 ;
+    poke:partOfSpecies poke:Balloon ;
+    poke:weightKilograms 12.0 .
+
+poke:WildBull a poke:Species ;
+    rdfs:label "Wild Bull Pokémon" .
+
+poke:WildDuck a poke:Species ;
+    rdfs:label "Wild Duck Pokémon" .
+
+poke:Worm a poke:Species ;
+    rdfs:label "Worm Pokémon" .
+
+poke:Zubat a poke:Pokemon ;
+    rdfs:label "Zubat" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Bats ;
+    poke:colorCategory "lavender"^^xsd:string ;
+    poke:colorHex "#84AAD8"^^xsd:string ;
+    poke:editorialDescription "It is blind as it has no eyes. It emits ultrasonic waves to detect its surroundings." ;
+    poke:hasEvolution poke:ZubatToGolbat ;
+    poke:hasType poke:Flying,
+        poke:Poison ;
+    poke:heightMeters 0.8 ;
+    poke:inspiredBy tax:Motif_Bat ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 41 ;
+    poke:partOfSpecies poke:Bat ;
+    poke:weightKilograms 7.5 .
+
+poke:ZubatToGolbat a poke:Evolution ;
+    poke:evolvesVia poke:Leveling ;
+    poke:fromPokemon poke:Zubat ;
+    poke:minimumLevel 22 ;
+    poke:toPokemon poke:Golbat .
+
+poke:hasEvolution a owl:ObjectProperty ;
+    rdfs:domain poke:Pokemon ;
+    rdfs:range poke:Evolution .
+
+tax:Motif_Akaname a poke:InspirationMotif ;
+    rdfs:label "akaname" ;
+    skos:prefLabel "akaname" .
+
+tax:Motif_Amoeba a poke:InspirationMotif ;
+    rdfs:label "amoeba" ;
+    skos:prefLabel "amoeba" .
+
+tax:Motif_AsianGiantHornet a poke:InspirationMotif ;
+    rdfs:label "Asian giant hornet" ;
+    skos:prefLabel "Asian giant hornet" .
+
+tax:Motif_AustralianBoxJellyfish a poke:InspirationMotif ;
+    rdfs:label "Australian box jellyfish" ;
+    skos:prefLabel "Australian box jellyfish" .
+
+tax:Motif_Bat a poke:InspirationMotif ;
+    rdfs:label "Bat" ;
+    skos:prefLabel "Bat" .
+
+tax:Motif_Bear a poke:InspirationMotif ;
+    rdfs:label "Bear" ;
+    skos:prefLabel "Bear" .
+
+tax:Motif_Bison a poke:InspirationMotif ;
+    rdfs:label "Bison" ;
+    skos:prefLabel "Bison" .
+
+tax:Motif_BlackVeinedWhiteButterfly a poke:InspirationMotif ;
+    rdfs:label "Black-veined white butterfly" ;
+    skos:prefLabel "Black-veined white butterfly" .
+
+tax:Motif_BoxJellyfish a poke:InspirationMotif ;
+    rdfs:label "Box jellyfish" ;
+    skos:prefLabel "Box jellyfish" .
+
+tax:Motif_Bull a poke:InspirationMotif ;
+    rdfs:label "bull" ;
+    skos:prefLabel "bull" .
+
+tax:Motif_CabbageWhiteButterflyCocoon a poke:InspirationMotif ;
+    rdfs:label "Cabbage white butterfly cocoon" ;
+    skos:prefLabel "Cabbage white butterfly cocoon" .
+
+tax:Motif_Carbuncle a poke:InspirationMotif ;
+    rdfs:label "Carbuncle" ;
+    skos:prefLabel "Carbuncle" .
+
+tax:Motif_Carp a poke:InspirationMotif ;
+    rdfs:label "Carp" ;
+    skos:prefLabel "Carp" .
+
+tax:Motif_CoconutTree a poke:InspirationMotif ;
+    rdfs:label "Coconut tree" ;
+    skos:prefLabel "Coconut tree" .
+
+tax:Motif_Crab a poke:InspirationMotif ;
+    rdfs:label "Crab" ;
+    skos:prefLabel "Crab" .
+
+tax:Motif_CurlyFantailGoldfish a poke:InspirationMotif ;
+    rdfs:label "Curly fantail goldfish" ;
+    skos:prefLabel "Curly fantail goldfish" .
+
+tax:Motif_Dugong a poke:InspirationMotif ;
+    rdfs:label "Dugong" ;
+    skos:prefLabel "Dugong" .
+
+tax:Motif_EasternTigerSwallowtailCaterpillar a poke:InspirationMotif ;
+    rdfs:label "Eastern tiger swallowtail caterpillar" ;
+    skos:prefLabel "Eastern tiger swallowtail caterpillar" .
+
+tax:Motif_Egg a poke:InspirationMotif ;
+    rdfs:label "egg" ;
+    skos:prefLabel "egg" .
+
+tax:Motif_Embryo a poke:InspirationMotif ;
+    rdfs:label "Embryo" ;
+    skos:prefLabel "Embryo" .
+
+tax:Motif_FiddlerCrab a poke:InspirationMotif ;
+    rdfs:label "Fiddler crab" ;
+    skos:prefLabel "Fiddler crab" .
+
+tax:Motif_FlightlessMoth a poke:InspirationMotif ;
+    rdfs:label "Flightless moth" ;
+    skos:prefLabel "Flightless moth" .
+
+tax:Motif_Ghost a poke:InspirationMotif ;
+    rdfs:label "Ghost" ;
+    skos:prefLabel "Ghost" .
+
+tax:Motif_Goldfish a poke:InspirationMotif ;
+    rdfs:label "Goldfish" ;
+    skos:prefLabel "Goldfish" .
+
+tax:Motif_Golem a poke:InspirationMotif ;
+    rdfs:label "golem" ;
+    skos:prefLabel "golem" .
+
+tax:Motif_GoliathHeron a poke:InspirationMotif ;
+    rdfs:label "Goliath heron" ;
+    skos:prefLabel "Goliath heron" .
+
+tax:Motif_HarpSeal a poke:InspirationMotif ;
+    rdfs:label "harp seal" ;
+    skos:prefLabel "harp seal" .
+
+tax:Motif_HarpSealPup a poke:InspirationMotif ;
+    rdfs:label "Harp seal pup" ;
+    skos:prefLabel "Harp seal pup" .
+
+tax:Motif_Hedgehog a poke:InspirationMotif ;
+    rdfs:label "hedgehog" ;
+    skos:prefLabel "hedgehog" .
+
+tax:Motif_Hitodama a poke:InspirationMotif ;
+    rdfs:label "hitodama" ;
+    skos:prefLabel "hitodama" .
+
+tax:Motif_Hypnotist a poke:InspirationMotif ;
+    rdfs:label "hypnotist" ;
+    skos:prefLabel "hypnotist" .
+
+tax:Motif_Kangaroo a poke:InspirationMotif ;
+    rdfs:label "Kangaroo" ;
+    skos:prefLabel "Kangaroo" .
+
+tax:Motif_Kappa a poke:InspirationMotif ;
+    rdfs:label "kappa" ;
+    skos:prefLabel "kappa" .
+
+tax:Motif_Karura a poke:InspirationMotif ;
+    rdfs:label "karura" ;
+    skos:prefLabel "karura" .
+
+tax:Motif_LochNessMonster a poke:InspirationMotif ;
+    rdfs:label "Loch Ness monster" ;
+    skos:prefLabel "Loch Ness monster" .
+
+tax:Motif_LungSalamander a poke:InspirationMotif ;
+    rdfs:label "Lung salamander" ;
+    skos:prefLabel "Lung salamander" .
+
+tax:Motif_MalayanTapir a poke:InspirationMotif ;
+    rdfs:label "Malayan tapir" ;
+    skos:prefLabel "Malayan tapir" .
+
+tax:Motif_Mandrake a poke:InspirationMotif ;
+    rdfs:label "mandrake" ;
+    skos:prefLabel "mandrake" .
+
+tax:Motif_ManekiNeko a poke:InspirationMotif ;
+    rdfs:label "maneki-neko" ;
+    skos:prefLabel "maneki-neko" .
+
+tax:Motif_Mermaid a poke:InspirationMotif ;
+    rdfs:label "mermaid" ;
+    skos:prefLabel "mermaid" .
+
+tax:Motif_Mew a poke:InspirationMotif ;
+    rdfs:label "Mew" ;
+    skos:prefLabel "Mew" .
+
+tax:Motif_MimeArtist a poke:InspirationMotif ;
+    rdfs:label "Mime artist" ;
+    skos:prefLabel "Mime artist" .
+
+tax:Motif_MiyamaStagBeetle a poke:InspirationMotif ;
+    rdfs:label "Miyama stag beetle" ;
+    skos:prefLabel "Miyama stag beetle" .
+
+tax:Motif_Moth a poke:InspirationMotif ;
+    rdfs:label "Moth" ;
+    skos:prefLabel "Moth" .
+
+tax:Motif_Nurse a poke:InspirationMotif ;
+    rdfs:label "Nurse" ;
+    skos:prefLabel "Nurse" .
+
+tax:Motif_Osprey a poke:InspirationMotif ;
+    rdfs:label "Osprey" ;
+    skos:prefLabel "Osprey" .
+
+tax:Motif_PalmTreeSeed a poke:InspirationMotif ;
+    rdfs:label "Palm tree seed" ;
+    skos:prefLabel "Palm tree seed" .
+
+tax:Motif_Plesiosaur a poke:InspirationMotif ;
+    rdfs:label "Plesiosaur" ;
+    skos:prefLabel "Plesiosaur" .
+
+tax:Motif_Polygons a poke:InspirationMotif ;
+    rdfs:label "Polygons" ;
+    skos:prefLabel "Polygons" .
+
+tax:Motif_PrayingMantis a poke:InspirationMotif ;
+    rdfs:label "Praying mantis" ;
+    skos:prefLabel "Praying mantis" .
+
+tax:Motif_Pterosaur a poke:InspirationMotif ;
+    rdfs:label "Pterosaur" ;
+    skos:prefLabel "Pterosaur" .
+
+tax:Motif_Raijin a poke:InspirationMotif ;
+    rdfs:label "Raijin" ;
+    skos:prefLabel "Raijin" .
+
+tax:Motif_Raiju a poke:InspirationMotif ;
+    rdfs:label "raiju" ;
+    skos:prefLabel "raiju" .
+
+tax:Motif_Rattlesnake a poke:InspirationMotif ;
+    rdfs:label "rattlesnake" ;
+    skos:prefLabel "rattlesnake" .
+
+tax:Motif_SiameseCat a poke:InspirationMotif ;
+    rdfs:label "Siamese cat" ;
+    skos:prefLabel "Siamese cat" .
+
+tax:Motif_SmileyFace a poke:InspirationMotif ;
+    rdfs:label "Smiley face" ;
+    skos:prefLabel "Smiley face" .
+
+tax:Motif_Tank a poke:InspirationMotif ;
+    rdfs:label "tank" ;
+    skos:prefLabel "tank" .
+
+tax:Motif_Tapir a poke:InspirationMotif ;
+    rdfs:label "Tapir" ;
+    skos:prefLabel "Tapir" .
+
+tax:Motif_Tsuchikorobi a poke:InspirationMotif ;
+    rdfs:label "tsuchikorobi" ;
+    skos:prefLabel "tsuchikorobi" .
+
+tax:Motif_VampireBat a poke:InspirationMotif ;
+    rdfs:label "Vampire bat" ;
+    skos:prefLabel "Vampire bat" .
+
+tax:Motif_Vines a poke:InspirationMotif ;
+    rdfs:label "Vines" ;
+    skos:prefLabel "Vines" .
+
+tax:Motif_WaspLarva a poke:InspirationMotif ;
+    rdfs:label "Wasp larva" ;
+    skos:prefLabel "Wasp larva" .
+
+tax:Motif_WaspPupa a poke:InspirationMotif ;
+    rdfs:label "Wasp pupa" ;
+    skos:prefLabel "Wasp pupa" .
+
+tax:Motif_YamaUba a poke:InspirationMotif ;
+    rdfs:label "Yama-uba" ;
+    skos:prefLabel "Yama-uba" .
+
+tax:Taxon_Animals_Invertebrates_Cnidaria a skos:Concept,
+        poke:BiologicalInspiration ;
+    rdfs:label "Cnidaria" ;
+    skos:broader tax:Taxon_Animals_Invertebrates ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Cnidaria" .
+
+tax:Taxon_Animals_Vertebrates_Carnivores_Bears a skos:Concept,
+        poke:BiologicalInspiration ;
+    rdfs:label "Bears" ;
+    skos:broader tax:Taxon_Animals_Vertebrates_Carnivores ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Bears" .
+
+tax:Taxon_Animals_Vertebrates_Carnivores_Pinnipeds a skos:Concept,
+        poke:BiologicalInspiration ;
+    rdfs:label "Pinnipeds" ;
+    skos:broader tax:Taxon_Animals_Vertebrates_Carnivores ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Pinnipeds" .
+
+tax:Taxon_Animals_Vertebrates_Dinosaurs a skos:Concept,
+        poke:BiologicalInspiration ;
+    rdfs:label "Dinosaurs" ;
+    skos:broader tax:Taxon_Animals_Vertebrates ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Dinosaurs" .
+
+tax:Taxon_Animals_Vertebrates_Insectivores a skos:Concept,
+        poke:BiologicalInspiration ;
+    rdfs:label "Insectivores" ;
+    skos:broader tax:Taxon_Animals_Vertebrates ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Insectivores" .
+
+tax:Taxon_Animals_Vertebrates_Marsupials_Kangaroos a skos:Concept,
+        poke:BiologicalInspiration ;
+    rdfs:label "Kangaroos" ;
+    skos:broader tax:Taxon_Animals_Vertebrates_Marsupials ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Kangaroos" .
+
+tax:Taxon_Animals_Vertebrates_Plesiosaurs a skos:Concept,
+        poke:BiologicalInspiration ;
+    rdfs:label "Plesiosaurs" ;
+    skos:broader tax:Taxon_Animals_Vertebrates ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Plesiosaurs" .
+
+tax:Taxon_Animals_Vertebrates_Primates a skos:Concept,
+        poke:BiologicalInspiration ;
+    rdfs:label "Primates" ;
+    skos:broader tax:Taxon_Animals_Vertebrates ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Primates" .
+
+tax:Taxon_Animals_Vertebrates_Pterosaurs a skos:Concept,
+        poke:BiologicalInspiration ;
+    rdfs:label "Pterosaurs" ;
+    skos:broader tax:Taxon_Animals_Vertebrates ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Pterosaurs" .
+
+tax:Taxon_Animals_Vertebrates_Sirenia a skos:Concept,
+        poke:BiologicalInspiration ;
+    rdfs:label "Sirenia" ;
+    skos:broader tax:Taxon_Animals_Vertebrates ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Sirenia" .
+
+tax:Taxon_Animals_Vertebrates_Sirenia_Dugongs a skos:Concept,
+        poke:BiologicalInspiration ;
+    rdfs:label "Dugongs" ;
+    skos:broader tax:Taxon_Animals_Vertebrates_Sirenia ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Dugongs" .
+
+tax:Taxon_Animals_Vertebrates_Vertebrates a skos:Concept,
+        poke:BiologicalInspiration ;
+    rdfs:label "Vertebrates" ;
+    skos:broader tax:Taxon_Animals_Vertebrates ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Vertebrates" .
+
+tax:Taxon_Animals_Vertebrates_Vertebrates_Eevee a skos:Concept,
+        poke:BiologicalInspiration ;
+    rdfs:label "Eevee" ;
+    skos:broader tax:Taxon_Animals_Vertebrates_Vertebrates ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Eevee" .
+
+tax:Taxon_Artificial_GeneticallyModified a skos:Concept,
+        poke:NonBiologicalInspiration ;
+    rdfs:label "Genetically modified" ;
+    skos:broader tax:Taxon_Artificial ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Genetically modified" .
+
+tax:Taxon_Artificial_ManMade a skos:Concept,
+        poke:NonBiologicalInspiration ;
+    rdfs:label "Man-made" ;
+    skos:broader tax:Taxon_Artificial ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Man-made" .
+
+tax:Taxon_Extraterrestrials a skos:Concept,
+        poke:TaxonomicCategory ;
+    rdfs:label "Extraterrestrials" ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Extraterrestrials" ;
+    skos:topConceptOf poke:StraitsTimesTaxonomyScheme .
+
+tax:Taxon_Objects_Natural a skos:Concept,
+        poke:NonBiologicalInspiration ;
+    rdfs:label "Natural" ;
+    skos:broader tax:Taxon_Objects ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Natural" .
+
+tax:Taxon_Plants_NonFlowering a skos:Concept,
+        poke:BiologicalInspiration ;
+    rdfs:label "Non-flowering" ;
+    skos:broader tax:Taxon_Plants ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Non-flowering" .
+
+tax:Taxon_Plants_NonFlowering_SoftStemmed a skos:Concept,
+        poke:BiologicalInspiration ;
+    rdfs:label "Soft-stemmed" ;
+    skos:broader tax:Taxon_Plants_NonFlowering ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Soft-stemmed" .
+
+tax:Taxon_Plants_NonFlowering_SoftStemmed_Vines a skos:Concept,
+        poke:BiologicalInspiration ;
+    rdfs:label "Vines" ;
+    skos:broader tax:Taxon_Plants_NonFlowering_SoftStemmed ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Vines" .
+
+tax:Taxon_Sprites_Humanoid a skos:Concept,
+        poke:NonBiologicalInspiration ;
+    rdfs:label "Humanoid" ;
+    skos:broader tax:Taxon_Sprites ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Humanoid" .
+
+tax:Taxon_Sprites_Humanoid_LivingThings a skos:Concept,
+        poke:NonBiologicalInspiration ;
+    rdfs:label "Living things" ;
+    skos:broader tax:Taxon_Sprites_Humanoid ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Living things" .
+
+tax:Taxon_Sprites_MythsLegends a skos:Concept,
+        poke:NonBiologicalInspiration ;
+    rdfs:label "Myths/Legends" ;
+    skos:broader tax:Taxon_Sprites ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Myths/Legends" .
+
+tax:Taxon_Sprites_NonHumanoid_LivingThings a skos:Concept,
+        poke:NonBiologicalInspiration ;
+    rdfs:label "Living things" ;
+    skos:broader tax:Taxon_Sprites_NonHumanoid ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Living things" .
+
+tax:Taxon_Sprites_NonHumanoid_Undead a skos:Concept,
+        poke:NonBiologicalInspiration ;
+    rdfs:label "Undead" ;
+    skos:broader tax:Taxon_Sprites_NonHumanoid ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Undead" .
+
+poke:toPokemon a owl:ObjectProperty ;
+    rdfs:domain poke:Evolution ;
+    rdfs:range poke:Pokemon .
+
+poke:Ball a poke:Species ;
+    rdfs:label "Ball Pokémon" .
+
+poke:Balloon a poke:Species ;
+    rdfs:label "Balloon Pokémon" .
+
+poke:Bat a poke:Species ;
+    rdfs:label "Bat Pokémon" .
+
+poke:Bird a poke:Species ;
+    rdfs:label "Bird Pokémon" .
+
+poke:Bivalve a poke:Species ;
+    rdfs:label "Bivalve Pokémon" .
+
+poke:Charmeleon a poke:Pokemon ;
+    rdfs:label "Charmeleon" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Reptiles_Lizards ;
+    poke:colorCategory "orange"^^xsd:string ;
+    poke:colorHex "#ED9D78"^^xsd:string ;
+    poke:editorialDescription "It takes on its foes by swinging its burning tail, which causes the surrounding temperature to rise. In folklore, salamanders are thought to be fire spirits capable of withstanding extreme heat." ;
+    poke:hasEvolution poke:CharmeleonToCharizard ;
+    poke:hasType poke:Fire ;
+    poke:heightMeters 1.1 ;
+    poke:inspiredBy tax:Motif_Lizard,
+        tax:Motif_Salamander ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 5 ;
+    poke:partOfSpecies poke:Flame ;
+    poke:weightKilograms 19.0 .
+
+poke:Cocoon a poke:Species ;
+    rdfs:label "Cocoon Pokémon" .
+
+poke:Dragonair a poke:Pokemon ;
+    rdfs:label "Dragonair" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Reptiles_Dragons ;
+    poke:colorCategory "blue"^^xsd:string ;
+    poke:colorHex "#B1DDF2"^^xsd:string ;
+    poke:editorialDescription "Legends claim its aura can shift the weather. This mirrors Chinese mythology, where dragons are masters of the elements." ;
+    poke:hasEvolution poke:DragonairToDragonite ;
+    poke:hasType poke:Dragon ;
+    poke:heightMeters 4.0 ;
+    poke:inspiredBy tax:Motif_ChineseDragon ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 148 ;
+    poke:partOfSpecies poke:DragonCategory ;
+    poke:weightKilograms 16.5 .
+
+poke:Duck a poke:Species ;
+    rdfs:label "Duck Pokémon" .
+
+poke:Egg a poke:Species ;
+    rdfs:label "Egg Pokémon" .
+
+poke:ElectricCategory a poke:Species ;
+    rdfs:label "Electric Pokémon" .
+
+poke:FairyCategory a poke:Species ;
+    rdfs:label "Fairy Pokémon" .
+
+poke:FireHorse a poke:Species ;
+    rdfs:label "Fire Horse Pokémon" .
+
+poke:Flower a poke:Species ;
+    rdfs:label "Flower Pokémon" .
+
+poke:Flycatcher a poke:Species ;
+    rdfs:label "Flycatcher Pokémon" .
+
+poke:Fox a poke:Species ;
+    rdfs:label "Fox Pokémon" .
+
+poke:Gas a poke:Species ;
+    rdfs:label "Gas Pokémon" .
+
+poke:Generation a owl:Class .
+
+poke:Gloom a poke:Pokemon ;
+    rdfs:label "Gloom" ;
+    poke:classifiedUnder tax:Taxon_Plants_Flowering_SoftStemmed ;
+    poke:colorCategory "black/blue"^^xsd:string ;
+    poke:colorHex "#678DB7"^^xsd:string ;
+    poke:editorialDescription "It produces a sticky, drool-like honey that smells bad." ;
+    poke:hasEvolution poke:GloomToVileplume ;
+    poke:hasType poke:Grass,
+        poke:Poison ;
+    poke:heightMeters 0.8 ;
+    poke:inspiredBy tax:Motif_Rafflesia ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 44 ;
+    poke:partOfSpecies poke:Weed ;
+    poke:weightKilograms 8.6 .
+
+poke:Goldfish a poke:Species ;
+    rdfs:label "Goldfish Pokémon" .
+
+poke:Graveler a poke:Pokemon ;
+    rdfs:label "Graveler" ;
+    poke:classifiedUnder tax:Taxon_Objects_Natural_Ore_Minerals ;
+    poke:colorCategory "white/black"^^xsd:string ;
+    poke:colorHex "#949695"^^xsd:string ;
+    poke:editorialDescription "Likely inspired by a tsuchikorobi, a Japanese being that rolls over travellers, this slow-moving Pokemon likes to eat moss- covered rocks." ;
+    poke:hasEvolution poke:GravelerToGolem ;
+    poke:hasType poke:Ground,
+        poke:Rock ;
+    poke:heightMeters 1.0 ;
+    poke:inspiredBy tax:Motif_Rock,
+        tax:Motif_Tsuchikorobi ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 75 ;
+    poke:partOfSpecies poke:RockCategory ;
+    poke:weightKilograms 105.0 .
+
+poke:Haunter a poke:Pokemon ;
+    rdfs:label "Haunter" ;
+    poke:classifiedUnder tax:Taxon_Sprites_NonHumanoid_Undead_Incorporeal ;
+    poke:colorCategory "purple"^^xsd:string ;
+    poke:colorHex "#AAADE3"^^xsd:string ;
+    poke:editorialDescription "It thrives in the dark and taps foes on their shoulders with its gaseous hand. Its poisonous nature may be inspired by the belief in many cultures that evil spirits cause illnesses." ;
+    poke:hasEvolution poke:HaunterToGengar ;
+    poke:hasType poke:Ghost,
+        poke:Poison ;
+    poke:heightMeters 1.6 ;
+    poke:inspiredBy tax:Motif_EvilSpirit,
+        tax:Motif_Gas ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 93 ;
+    poke:partOfSpecies poke:Gas ;
+    poke:weightKilograms 0.1 .
+
+poke:Hypnosis a poke:Species ;
+    rdfs:label "Hypnosis Pokémon" .
+
+poke:Inspiration a owl:Class ;
+    rdfs:label "Inspiration" ;
+    rdfs:comment "Superclass for the source-backed inspiration taxonomy and specific design motifs." .
+
+poke:Ivysaur a poke:Pokemon ;
+    rdfs:label "Ivysaur" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Amphibians_Frogs ;
+    poke:colorCategory "teal"^^xsd:string ;
+    poke:colorHex "#88C9CB"^^xsd:string ;
+    poke:editorialDescription "It taps the sunlight to gain strength and grow the bud on its back. The bud also matures when it absorbs nutrients and releases a pleasant scent when it blooms." ;
+    poke:hasEvolution poke:IvysaurToVenusaur ;
+    poke:hasType poke:Grass,
+        poke:Poison ;
+    poke:heightMeters 1.0 ;
+    poke:inspiredBy tax:Motif_HornedFrog ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 2 ;
+    poke:partOfSpecies poke:Seed ;
+    poke:weightKilograms 13.0 .
+
+poke:Jellyfish a poke:Species ;
+    rdfs:label "Jellyfish Pokémon" .
+
+poke:Kadabra a poke:Pokemon ;
+    rdfs:label "Kadabra" ;
+    poke:classifiedUnder tax:Taxon_Sprites_MythsLegends_Japanese ;
+    poke:colorCategory "yellow"^^xsd:string ;
+    poke:colorHex "#EECF73"^^xsd:string ;
+    poke:editorialDescription "Its psychic powers are halved without a silver spoon. It resembles a kitsune, an intelligent fox spirit that can shapeshift. Its spoon is a nod to how magicians are said to be able to bend spoons with their mind. Its name references \"abracadabra\", an incantation used in magic." ;
+    poke:hasEvolution poke:KadabraToAlakazam ;
+    poke:hasType poke:Psychic ;
+    poke:heightMeters 1.3 ;
+    poke:inspiredBy tax:Motif_Kitsune ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 64 ;
+    poke:partOfSpecies poke:Psi ;
+    poke:weightKilograms 56.5 .
+
+poke:Kakuna a poke:Pokemon ;
+    rdfs:label "Kakuna" ;
+    poke:classifiedUnder tax:Taxon_Animals_Invertebrates_Arthropods_InsectsFlying ;
+    poke:colorCategory "yellow"^^xsd:string ;
+    poke:colorHex "#EECF73"^^xsd:string ;
+    poke:editorialDescription "Kakuna keeps very still as it latches onto a tree. Its shell heats up as it is gets ready to evolve." ;
+    poke:hasEvolution poke:KakunaToBeedrill ;
+    poke:hasType poke:Bug,
+        poke:Poison ;
+    poke:heightMeters 0.6 ;
+    poke:inspiredBy tax:Motif_WaspPupa ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 14 ;
+    poke:partOfSpecies poke:Cocoon ;
+    poke:weightKilograms 10.0 .
+
+poke:Machoke a poke:Pokemon ;
+    rdfs:label "Machoke" ;
+    poke:classifiedUnder tax:Taxon_Sprites_Humanoid_LivingThings_Neutral ;
+    poke:colorCategory "grey"^^xsd:string ;
+    poke:colorHex "#ABB5C6"^^xsd:string ;
+    poke:editorialDescription "This Pokemon loves training and helps out with tasks like construction. The belt helps it regulate its immense strength." ;
+    poke:hasEvolution poke:MachokeToMachamp ;
+    poke:hasType poke:Fighting ;
+    poke:heightMeters 1.5 ;
+    poke:inspiredBy tax:Motif_Bodybuilder,
+        tax:Motif_Wrestler ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 67 ;
+    poke:partOfSpecies poke:Superpower ;
+    poke:weightKilograms 70.5 .
+
+poke:Magnet a poke:Species ;
+    rdfs:label "Magnet Pokémon" .
+
+poke:Metapod a poke:Pokemon ;
+    rdfs:label "Metapod" ;
+    poke:classifiedUnder tax:Taxon_Animals_Invertebrates_Arthropods_InsectsFlying ;
+    poke:colorCategory "green"^^xsd:string ;
+    poke:colorHex "#B0CA95"^^xsd:string ;
+    poke:editorialDescription "Its sturdy shell shields its tender body. It is unable to withstand a harsh attack, so it stays still to avoid being hit." ;
+    poke:hasEvolution poke:MetapodToButterfree ;
+    poke:hasType poke:Bug ;
+    poke:heightMeters 0.7 ;
+    poke:inspiredBy tax:Motif_CabbageWhiteButterflyCocoon ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 11 ;
+    poke:partOfSpecies poke:Cocoon ;
+    poke:weightKilograms 9.9 .
+
+poke:Mole a poke:Species ;
+    rdfs:label "Mole Pokémon" .
+
+poke:Mushroom a poke:Species ;
+    rdfs:label "Mushroom Pokémon" .
+
+poke:MythicalPokemon a owl:Class ;
+    rdfs:subClassOf poke:Pokemon .
+
+poke:Nidorina a poke:Pokemon ;
+    rdfs:label "Nidorina" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Rodents_Porcupines ;
+    poke:colorCategory "teal"^^xsd:string ;
+    poke:colorHex "#88C9CB"^^xsd:string ;
+    poke:editorialDescription "When Nidorina is with friends or family, it tucks its barbs away so it does not hurt others." ;
+    poke:hasEvolution poke:NidorinaToNidoqueen ;
+    poke:hasType poke:Poison ;
+    poke:heightMeters 0.8 ;
+    poke:inspiredBy tax:Motif_Porcupine,
+        tax:Motif_Rabbit ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 30 ;
+    poke:partOfSpecies poke:PoisonPin ;
+    poke:weightKilograms 20.0 .
+
+poke:Nidorino a poke:Pokemon ;
+    rdfs:label "Nidorino" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Rodents_Porcupines ;
+    poke:colorCategory "purple/grey"^^xsd:string ;
+    poke:colorHex "#E2D4E3"^^xsd:string ;
+    poke:editorialDescription "Nidorino has a horn that is tougher than a diamond. The barbs on its back stand up if it a threat is detected." ;
+    poke:hasEvolution poke:NidorinoToNidoking ;
+    poke:hasType poke:Poison ;
+    poke:heightMeters 0.9 ;
+    poke:inspiredBy tax:Motif_Porcupine,
+        tax:Motif_Rabbit ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 33 ;
+    poke:partOfSpecies poke:PoisonPin ;
+    poke:weightKilograms 19.5 .
+
+poke:Pidgeotto a poke:Pokemon ;
+    rdfs:label "Pidgeotto" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Birds_Passerine ;
+    poke:colorCategory "brown"^^xsd:string ;
+    poke:colorHex "#B08D79"^^xsd:string ;
+    poke:editorialDescription "Pidgeotto stakes its claim over a large swathe of land. It will mercilessly punish foes that trespass its space." ;
+    poke:hasEvolution poke:PidgeottoToPidgeot ;
+    poke:hasType poke:Flying,
+        poke:Normal ;
+    poke:heightMeters 1.1 ;
+    poke:inspiredBy tax:Motif_CarrierPigeon,
+        tax:Motif_HouseSparrow ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 17 ;
+    poke:partOfSpecies poke:Bird ;
+    poke:weightKilograms 30.0 .
+
+poke:PigMonkey a poke:Species ;
+    rdfs:label "Pig Monkey Pokémon" .
+
+poke:PoisonGas a poke:Species ;
+    rdfs:label "Poison Gas Pokémon" .
+
+poke:Poliwhirl a poke:Pokemon ;
+    rdfs:label "Poliwhirl" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Amphibians_Frogs ;
+    poke:colorCategory "lavender"^^xsd:string ;
+    poke:colorHex "#84AAD8"^^xsd:string ;
+    poke:editorialDescription "Even though it can live on land, this Pokemon with well-developed legs prefers a wet habitat." ;
+    poke:hasEvolution poke:PoliwhirlToPoliwrath ;
+    poke:hasType poke:Water ;
+    poke:heightMeters 1.0 ;
+    poke:inspiredBy tax:Motif_Tadpole ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 61 ;
+    poke:partOfSpecies poke:Tadpole ;
+    poke:weightKilograms 20.0 .
+
+poke:RockCategory a poke:Species ;
+    rdfs:label "Rock Pokémon" .
+
+poke:SeaLion a poke:Species ;
+    rdfs:label "Sea Lion Pokémon" .
+
+poke:Sludge a poke:Species ;
+    rdfs:label "Sludge Pokémon" .
+
+poke:Spiral a poke:Species ;
+    rdfs:label "Spiral Pokémon" .
+
+poke:Steel a poke:Type .
+
+poke:ThunderStone a poke:EvolutionaryMethod .
+
+poke:TinyBird a poke:Species ;
+    rdfs:label "Tiny Bird Pokémon" .
+
+poke:Wartortle a poke:Pokemon ;
+    rdfs:label "Wartortle" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Reptiles_Turtles ;
+    poke:colorCategory "purple"^^xsd:string ;
+    poke:colorHex "#AAADE3"^^xsd:string ;
+    poke:editorialDescription "It moves its ears to maintain balance while swimming, and often hides in water to stalk prey. The Pokemon is popular among older people, as its long tail is a mark of longevity." ;
+    poke:hasEvolution poke:WartortleToBlastoise ;
+    poke:hasType poke:Water ;
+    poke:heightMeters 1.0 ;
+    poke:inspiredBy tax:Motif_PondTurtle ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 8 ;
+    poke:partOfSpecies poke:Turtle ;
+    poke:weightKilograms 22.5 .
+
+poke:Weed a poke:Species ;
+    rdfs:label "Weed Pokémon" .
+
+poke:Weepinbell a poke:Pokemon ;
+    rdfs:label "Weepinbell" ;
+    poke:classifiedUnder tax:Taxon_Plants_Flowering_SoftStemmed_Carnivorous ;
+    poke:colorCategory "yellow"^^xsd:string ;
+    poke:colorHex "#EECF73"^^xsd:string ;
+    poke:editorialDescription "A protective fluid protects this Pokemon from being injured by its acid." ;
+    poke:hasEvolution poke:WeepinbellToVictreebel ;
+    poke:hasType poke:Grass,
+        poke:Poison ;
+    poke:heightMeters 1.0 ;
+    poke:inspiredBy tax:Motif_PitcherPlant ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 70 ;
+    poke:partOfSpecies poke:Flycatcher ;
+    poke:weightKilograms 6.4 .
+
+tax:Motif_Baboon a poke:InspirationMotif ;
+    rdfs:label "Baboon" ;
+    skos:prefLabel "Baboon" .
+
+tax:Motif_Baku a poke:InspirationMotif ;
+    rdfs:label "baku" ;
+    skos:prefLabel "baku" .
+
+tax:Motif_Balloon a poke:InspirationMotif ;
+    rdfs:label "Balloon" ;
+    skos:prefLabel "Balloon" .
+
+tax:Motif_CarrierPigeon a poke:InspirationMotif ;
+    rdfs:label "carrier pigeon" ;
+    skos:prefLabel "carrier pigeon" .
+
+tax:Motif_Cobra a poke:InspirationMotif ;
+    rdfs:label "Cobra" ;
+    skos:prefLabel "Cobra" .
+
+tax:Motif_Cordyceps a poke:InspirationMotif ;
+    rdfs:label "Cordyceps" ;
+    skos:prefLabel "Cordyceps" .
+
+tax:Motif_Duck a poke:InspirationMotif ;
+    rdfs:label "Duck" ;
+    skos:prefLabel "Duck" .
+
+tax:Motif_EuropeanDragon a poke:InspirationMotif ;
+    rdfs:label "European dragon" ;
+    skos:prefLabel "European dragon" .
+
+tax:Motif_EvilSpirit a poke:InspirationMotif ;
+    rdfs:label "Evil spirit" ;
+    skos:prefLabel "Evil spirit" .
+
+tax:Motif_GiantSalamander a poke:InspirationMotif ;
+    rdfs:label "giant salamander" ;
+    skos:prefLabel "giant salamander" .
+
+tax:Motif_Hippo a poke:InspirationMotif ;
+    rdfs:label "Hippo" ;
+    skos:prefLabel "Hippo" .
+
+tax:Motif_Horse a poke:InspirationMotif ;
+    rdfs:label "Horse" ;
+    skos:prefLabel "Horse" .
+
+tax:Motif_HorseshoeCrab a poke:InspirationMotif ;
+    rdfs:label "Horseshoe crab" ;
+    skos:prefLabel "Horseshoe crab" .
+
+tax:Motif_HouseSparrow a poke:InspirationMotif ;
+    rdfs:label "House sparrow" ;
+    skos:prefLabel "House sparrow" .
+
+tax:Motif_KaiKenDog a poke:InspirationMotif ;
+    rdfs:label "Kai Ken dog" ;
+    skos:prefLabel "Kai Ken dog" .
+
+tax:Motif_Magnet a poke:InspirationMotif ;
+    rdfs:label "Magnet" ;
+    skos:prefLabel "Magnet" .
+
+tax:Motif_MartialArtist a poke:InspirationMotif ;
+    rdfs:label "Martial artist" ;
+    skos:prefLabel "Martial artist" .
+
+tax:Motif_Mole a poke:InspirationMotif ;
+    rdfs:label "Mole" ;
+    skos:prefLabel "Mole" .
+
+tax:Motif_Mouse a poke:InspirationMotif ;
+    rdfs:label "Mouse" ;
+    skos:prefLabel "Mouse" .
+
+tax:Motif_Nautilus a poke:InspirationMotif ;
+    rdfs:label "Nautilus" ;
+    skos:prefLabel "Nautilus" .
+
+tax:Motif_Ostrich a poke:InspirationMotif ;
+    rdfs:label "Ostrich" ;
+    skos:prefLabel "Ostrich" .
+
+tax:Motif_Oyster a poke:InspirationMotif ;
+    rdfs:label "Oyster" ;
+    skos:prefLabel "Oyster" .
+
+tax:Motif_Pangolin a poke:InspirationMotif ;
+    rdfs:label "Pangolin" ;
+    skos:prefLabel "Pangolin" .
+
+tax:Motif_Pixie a poke:InspirationMotif ;
+    rdfs:label "Pixie" ;
+    skos:prefLabel "Pixie" .
+
+tax:Motif_Platypus a poke:InspirationMotif ;
+    rdfs:label "Platypus" ;
+    skos:prefLabel "Platypus" .
+
+tax:Motif_PokeBall a poke:InspirationMotif ;
+    rdfs:label "Poke Ball" ;
+    skos:prefLabel "Poke Ball" .
+
+tax:Motif_Rat a poke:InspirationMotif ;
+    rdfs:label "Rat" ;
+    skos:prefLabel "Rat" .
+
+tax:Motif_Salamander a poke:InspirationMotif ;
+    rdfs:label "Salamander" ;
+    skos:prefLabel "Salamander" .
+
+tax:Motif_Seahorse a poke:InspirationMotif ;
+    rdfs:label "Seahorse" ;
+    skos:prefLabel "Seahorse" .
+
+tax:Motif_Sludge a poke:InspirationMotif ;
+    rdfs:label "Sludge" ;
+    skos:prefLabel "Sludge" .
+
+tax:Motif_Smog a poke:InspirationMotif ;
+    rdfs:label "Smog" ;
+    skos:prefLabel "Smog" .
+
+tax:Motif_Sparrow a poke:InspirationMotif ;
+    rdfs:label "Sparrow" ;
+    skos:prefLabel "Sparrow" .
+
+tax:Motif_Starfish a poke:InspirationMotif ;
+    rdfs:label "Starfish" ;
+    skos:prefLabel "Starfish" .
+
+tax:Motif_Theropod a poke:InspirationMotif ;
+    rdfs:label "Theropod" ;
+    skos:prefLabel "Theropod" .
+
+tax:Motif_Wrestler a poke:InspirationMotif ;
+    rdfs:label "wrestler" ;
+    skos:prefLabel "wrestler" .
+
+tax:Taxon_Animals a skos:Concept,
+        poke:BiologicalInspiration ;
+    rdfs:label "Animals" ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Animals" ;
+    skos:topConceptOf poke:StraitsTimesTaxonomyScheme .
+
+tax:Taxon_Animals_Invertebrates_Arthropods a skos:Concept,
+        poke:BiologicalInspiration ;
+    rdfs:label "Arthropods" ;
+    skos:broader tax:Taxon_Animals_Invertebrates ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Arthropods" .
+
+tax:Taxon_Animals_Invertebrates_Cnidaria_Jellyfish a skos:Concept,
+        poke:BiologicalInspiration ;
+    rdfs:label "Jellyfish" ;
+    skos:broader tax:Taxon_Animals_Invertebrates_Cnidaria ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Jellyfish" .
+
+tax:Taxon_Animals_Invertebrates_Echinoderms a skos:Concept,
+        poke:BiologicalInspiration ;
+    rdfs:label "Echinoderms" ;
+    skos:broader tax:Taxon_Animals_Invertebrates ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Echinoderms" .
+
+tax:Taxon_Animals_Invertebrates_Molluscs a skos:Concept,
+        poke:BiologicalInspiration ;
+    rdfs:label "Molluscs" ;
+    skos:broader tax:Taxon_Animals_Invertebrates ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Molluscs" .
+
+tax:Taxon_Animals_Invertebrates_Molluscs_Bivalves a skos:Concept,
+        poke:BiologicalInspiration ;
+    rdfs:label "Bivalves" ;
+    skos:broader tax:Taxon_Animals_Invertebrates_Molluscs ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Bivalves" .
+
+tax:Taxon_Animals_Invertebrates_Molluscs_Cephalopods a skos:Concept,
+        poke:BiologicalInspiration ;
+    rdfs:label "Cephalopods" ;
+    skos:broader tax:Taxon_Animals_Invertebrates_Molluscs ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Cephalopods" .
+
+tax:Taxon_Animals_Vertebrates_Amphibians a skos:Concept,
+        poke:BiologicalInspiration ;
+    rdfs:label "Amphibians" ;
+    skos:broader tax:Taxon_Animals_Vertebrates ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Amphibians" .
+
+tax:Taxon_Animals_Vertebrates_Amphibians_Salamanders a skos:Concept,
+        poke:BiologicalInspiration ;
+    rdfs:label "Salamanders" ;
+    skos:broader tax:Taxon_Animals_Vertebrates_Amphibians ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Salamanders" .
+
+tax:Taxon_Animals_Vertebrates_Bats a skos:Concept,
+        poke:BiologicalInspiration ;
+    rdfs:label "Bats" ;
+    skos:broader tax:Taxon_Animals_Vertebrates ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Bats" .
+
+tax:Taxon_Animals_Vertebrates_Birds_Ostriches a skos:Concept,
+        poke:BiologicalInspiration ;
+    rdfs:label "Ostriches" ;
+    skos:broader tax:Taxon_Animals_Vertebrates_Birds ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Ostriches" .
+
+tax:Taxon_Animals_Vertebrates_Birds_Waterfowl a skos:Concept,
+        poke:BiologicalInspiration ;
+    rdfs:label "Waterfowl" ;
+    skos:broader tax:Taxon_Animals_Vertebrates_Birds ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Waterfowl" .
+
+tax:Taxon_Animals_Vertebrates_Carnivores_Felines a skos:Concept,
+        poke:BiologicalInspiration ;
+    rdfs:label "Felines" ;
+    skos:broader tax:Taxon_Animals_Vertebrates_Carnivores ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Felines" .
+
+tax:Taxon_Animals_Vertebrates_Dinosaurs_Theropods a skos:Concept,
+        poke:BiologicalInspiration ;
+    rdfs:label "Theropods" ;
+    skos:broader tax:Taxon_Animals_Vertebrates_Dinosaurs ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Theropods" .
+
+tax:Taxon_Animals_Vertebrates_Fish a skos:Concept,
+        poke:BiologicalInspiration ;
+    rdfs:label "Fish" ;
+    skos:broader tax:Taxon_Animals_Vertebrates ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Fish" .
+
+tax:Taxon_Animals_Vertebrates_Fish_Syngnathids a skos:Concept,
+        poke:BiologicalInspiration ;
+    rdfs:label "Syngnathids" ;
+    skos:broader tax:Taxon_Animals_Vertebrates_Fish ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Syngnathids" .
+
+tax:Taxon_Animals_Vertebrates_Insectivores_Moles a skos:Concept,
+        poke:BiologicalInspiration ;
+    rdfs:label "Moles" ;
+    skos:broader tax:Taxon_Animals_Vertebrates_Insectivores ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Moles" .
+
+tax:Taxon_Animals_Vertebrates_Marsupials a skos:Concept,
+        poke:BiologicalInspiration ;
+    rdfs:label "Marsupials" ;
+    skos:broader tax:Taxon_Animals_Vertebrates ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Marsupials" .
+
+tax:Taxon_Animals_Vertebrates_Marsupials_Platypuses a skos:Concept,
+        poke:BiologicalInspiration ;
+    rdfs:label "Platypuses" ;
+    skos:broader tax:Taxon_Animals_Vertebrates_Marsupials ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Platypuses" .
+
+tax:Taxon_Animals_Vertebrates_Pangolins a skos:Concept,
+        poke:BiologicalInspiration ;
+    rdfs:label "Pangolins" ;
+    skos:broader tax:Taxon_Animals_Vertebrates ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Pangolins" .
+
+tax:Taxon_Animals_Vertebrates_Primates_Monkeys a skos:Concept,
+        poke:BiologicalInspiration ;
+    rdfs:label "Monkeys" ;
+    skos:broader tax:Taxon_Animals_Vertebrates_Primates ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Monkeys" .
+
+tax:Taxon_Animals_Vertebrates_Reptiles_Lizards a skos:Concept,
+        poke:BiologicalInspiration ;
+    rdfs:label "Lizards" ;
+    skos:broader tax:Taxon_Animals_Vertebrates_Reptiles ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Lizards" .
+
+tax:Taxon_Animals_Vertebrates_Reptiles_Snakes a skos:Concept,
+        poke:BiologicalInspiration ;
+    rdfs:label "Snakes" ;
+    skos:broader tax:Taxon_Animals_Vertebrates_Reptiles ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Snakes" .
+
+tax:Taxon_Animals_Vertebrates_Rodents_Mice a skos:Concept,
+        poke:BiologicalInspiration ;
+    rdfs:label "Mice" ;
+    skos:broader tax:Taxon_Animals_Vertebrates_Rodents ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Mice" .
+
+tax:Taxon_Animals_Vertebrates_Rodents_Rats a skos:Concept,
+        poke:BiologicalInspiration ;
+    rdfs:label "Rats" ;
+    skos:broader tax:Taxon_Animals_Vertebrates_Rodents ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Rats" .
+
+tax:Taxon_Animals_Vertebrates_Ungulates a skos:Concept,
+        poke:BiologicalInspiration ;
+    rdfs:label "Ungulates" ;
+    skos:broader tax:Taxon_Animals_Vertebrates ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Ungulates" .
+
+tax:Taxon_Artificial a skos:Concept,
+        poke:NonBiologicalInspiration ;
+    rdfs:label "Artificial" ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Artificial" ;
+    skos:topConceptOf poke:StraitsTimesTaxonomyScheme .
+
+tax:Taxon_Extraterrestrials_Aliens a skos:Concept,
+        poke:TaxonomicCategory ;
+    rdfs:label "Aliens" ;
+    skos:broader tax:Taxon_Extraterrestrials ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Aliens" .
+
+tax:Taxon_Fungi a skos:Concept,
+        poke:BiologicalInspiration ;
+    rdfs:label "Fungi" ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Fungi" ;
+    skos:topConceptOf poke:StraitsTimesTaxonomyScheme .
+
+tax:Taxon_Objects a skos:Concept,
+        poke:NonBiologicalInspiration ;
+    rdfs:label "Objects" ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Objects" ;
+    skos:topConceptOf poke:StraitsTimesTaxonomyScheme .
+
+tax:Taxon_Objects_ManMade a skos:Concept,
+        poke:NonBiologicalInspiration ;
+    rdfs:label "Man-made" ;
+    skos:broader tax:Taxon_Objects ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Man-made" .
+
+tax:Taxon_Objects_ManMade_Others a skos:Concept,
+        poke:NonBiologicalInspiration ;
+    rdfs:label "Others" ;
+    skos:broader tax:Taxon_Objects_ManMade ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Others" .
+
+tax:Taxon_Objects_Natural_Ore a skos:Concept,
+        poke:NonBiologicalInspiration ;
+    rdfs:label "Ore" ;
+    skos:broader tax:Taxon_Objects_Natural ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Ore" .
+
+tax:Taxon_Objects_Natural_Ore_Metals a skos:Concept,
+        poke:NonBiologicalInspiration ;
+    rdfs:label "Metals" ;
+    skos:broader tax:Taxon_Objects_Natural_Ore ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Metals" .
+
+tax:Taxon_Plants a skos:Concept,
+        poke:BiologicalInspiration ;
+    rdfs:label "Plants" ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Plants" ;
+    skos:topConceptOf poke:StraitsTimesTaxonomyScheme .
+
+tax:Taxon_Plants_Flowering a skos:Concept,
+        poke:BiologicalInspiration ;
+    rdfs:label "Flowering" ;
+    skos:broader tax:Taxon_Plants ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Flowering" .
+
+tax:Taxon_Plants_Flowering_WoodyStemmed a skos:Concept,
+        poke:BiologicalInspiration ;
+    rdfs:label "Woody-stemmed" ;
+    skos:broader tax:Taxon_Plants_Flowering ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Woody-stemmed" .
+
+tax:Taxon_Sprites_NonHumanoid a skos:Concept,
+        poke:NonBiologicalInspiration ;
+    rdfs:label "Non-humanoid" ;
+    skos:broader tax:Taxon_Sprites ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Non-humanoid" .
+
+tax:Taxon_Unexplained a skos:Concept,
+        poke:TaxonomicCategory ;
+    rdfs:label "Unexplained" ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Unexplained" ;
+    skos:topConceptOf poke:StraitsTimesTaxonomyScheme .
+
+poke:Dragon a poke:Type .
+
+poke:Drill a poke:Species ;
+    rdfs:label "Drill Pokémon" .
+
+poke:Eevee a poke:Pokemon ;
+    rdfs:label "Eevee" ;
+    poke:classifiedUnder tax:Taxon_Animals_Vertebrates_Carnivores_Eevee ;
+    poke:colorCategory "brown"^^xsd:string ;
+    poke:colorHex "#B08D79"^^xsd:string ;
+    poke:editorialDescription "It has an irregular genetic code, and was designed as a \"blank slate\" Pokemon that could evolve into different elemental types. It is highly adaptable to different environments, given its ability to take on many forms." ;
+    poke:hasEvolution poke:EeveeToFlareon,
+        poke:EeveeToJolteon,
+        poke:EeveeToVaporeon ;
+    poke:hasType poke:Normal ;
+    poke:heightMeters 0.3 ;
+    poke:inspiredBy tax:Motif_Cat,
+        tax:Motif_Dog,
+        tax:Motif_Fox ;
+    poke:introducedIn poke:Generation1 ;
+    poke:nationalPokedexNumber 133 ;
+    poke:partOfSpecies poke:EvolutionCategory ;
+    poke:weightKilograms 6.5 .
+
+poke:Firestone a poke:EvolutionaryMethod .
+
+poke:Ghost a poke:Type .
+
+poke:LeafStone a poke:EvolutionaryMethod .
+
+poke:Psi a poke:Species ;
+    rdfs:label "Psi Pokémon" .
+
+poke:Seed a poke:Species ;
+    rdfs:label "Seed Pokémon" .
+
+poke:Shellfish a poke:Species ;
+    rdfs:label "Shellfish Pokémon" .
+
+poke:Superpower a poke:Species ;
+    rdfs:label "Superpower Pokémon" .
+
+poke:Tadpole a poke:Species ;
+    rdfs:label "Tadpole Pokémon" .
+
+tax:Motif_Bodybuilder a poke:InspirationMotif ;
+    rdfs:label "Bodybuilder" ;
+    skos:prefLabel "Bodybuilder" .
+
+tax:Motif_ChineseDragon a poke:InspirationMotif ;
+    rdfs:label "Chinese dragon" ;
+    skos:prefLabel "Chinese dragon" .
+
+tax:Motif_Gas a poke:InspirationMotif ;
+    rdfs:label "gas" ;
+    skos:prefLabel "gas" .
+
+tax:Motif_HornedFrog a poke:InspirationMotif ;
+    rdfs:label "Horned frog" ;
+    skos:prefLabel "Horned frog" .
+
+tax:Motif_Kaiju a poke:InspirationMotif ;
+    rdfs:label "kaiju" ;
+    skos:prefLabel "kaiju" .
+
+tax:Motif_Kitsune a poke:InspirationMotif ;
+    rdfs:label "Kitsune" ;
+    skos:prefLabel "Kitsune" .
+
+tax:Motif_LegendaryBird a poke:InspirationMotif ;
+    rdfs:label "Legendary bird" ;
+    skos:prefLabel "Legendary bird" .
+
+tax:Motif_Lizard a poke:InspirationMotif ;
+    rdfs:label "lizard" ;
+    skos:prefLabel "lizard" .
+
+tax:Motif_MoonRabbit a poke:InspirationMotif ;
+    rdfs:label "moon rabbit" ;
+    skos:prefLabel "moon rabbit" .
+
+tax:Motif_PitcherPlant a poke:InspirationMotif ;
+    rdfs:label "Pitcher plant" ;
+    skos:prefLabel "Pitcher plant" .
+
+tax:Motif_PondTurtle a poke:InspirationMotif ;
+    rdfs:label "Pond turtle" ;
+    skos:prefLabel "Pond turtle" .
+
+tax:Motif_Tadpole a poke:InspirationMotif ;
+    rdfs:label "Tadpole" ;
+    skos:prefLabel "Tadpole" .
+
+tax:Taxon_Animals_Vertebrates_Birds_LegendaryBirds a skos:Concept,
+        poke:BiologicalInspiration ;
+    rdfs:label "Legendary birds" ;
+    skos:broader tax:Taxon_Animals_Vertebrates_Birds ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Legendary birds" .
+
+tax:Taxon_Animals_Vertebrates_Carnivores_Eevee a skos:Concept,
+        poke:BiologicalInspiration ;
+    rdfs:label "Eevee" ;
+    skos:broader tax:Taxon_Animals_Vertebrates_Carnivores ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Eevee" .
+
+tax:Taxon_Animals_Vertebrates_Fish_FreshwaterFish a skos:Concept,
+        poke:BiologicalInspiration ;
+    rdfs:label "Freshwater fish" ;
+    skos:broader tax:Taxon_Animals_Vertebrates_Fish ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Freshwater fish" .
+
+tax:Taxon_Animals_Vertebrates_Reptiles_Turtles a skos:Concept,
+        poke:BiologicalInspiration ;
+    rdfs:label "Turtles" ;
+    skos:broader tax:Taxon_Animals_Vertebrates_Reptiles ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Turtles" .
+
+tax:Taxon_Animals_Vertebrates_Rodents a skos:Concept,
+        poke:BiologicalInspiration ;
+    rdfs:label "Rodents" ;
+    skos:broader tax:Taxon_Animals_Vertebrates ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Rodents" .
+
+tax:Taxon_Animals_Vertebrates_Ungulates_EvenToed a skos:Concept,
+        poke:BiologicalInspiration ;
+    rdfs:label "Even-toed" ;
+    skos:broader tax:Taxon_Animals_Vertebrates_Ungulates ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Even-toed" .
+
+tax:Taxon_Plants_Flowering_SoftStemmed_Carnivorous a skos:Concept,
+        poke:BiologicalInspiration ;
+    rdfs:label "Carnivorous" ;
+    skos:broader tax:Taxon_Plants_Flowering_SoftStemmed ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Carnivorous" .
+
+tax:Taxon_Sprites a skos:Concept,
+        poke:NonBiologicalInspiration ;
+    rdfs:label "Sprites" ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Sprites" ;
+    skos:topConceptOf poke:StraitsTimesTaxonomyScheme .
+
+tax:Taxon_Sprites_NonHumanoid_LivingThings_Light a skos:Concept,
+        poke:NonBiologicalInspiration ;
+    rdfs:label "Light" ;
+    skos:broader tax:Taxon_Sprites_NonHumanoid_LivingThings ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Light" .
+
+tax:Taxon_Sprites_NonHumanoid_Undead_Incorporeal a skos:Concept,
+        poke:NonBiologicalInspiration ;
+    rdfs:label "Incorporeal" ;
+    skos:broader tax:Taxon_Sprites_NonHumanoid_Undead ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Incorporeal" .
+
+poke:Flame a poke:Species ;
+    rdfs:label "Flame Pokémon" .
+
+poke:LegendaryPokemon a owl:Class ;
+    rdfs:subClassOf poke:Pokemon ;
+    owl:disjointWith poke:MythicalPokemon .
+
+poke:MoonStone a poke:EvolutionaryMethod .
+
+poke:PoisonPin a poke:Species ;
+    rdfs:label "Poison Pin Pokémon" .
+
+poke:Trading a poke:EvolutionaryMethod .
+
+poke:Waterstone a poke:EvolutionaryMethod .
+
+tax:Motif_Dog a poke:InspirationMotif ;
+    rdfs:label "dog" ;
+    skos:prefLabel "dog" .
+
+tax:Motif_Rabbit a poke:InspirationMotif ;
+    rdfs:label "rabbit" ;
+    skos:prefLabel "rabbit" .
+
+tax:Motif_Rafflesia a poke:InspirationMotif ;
+    rdfs:label "Rafflesia" ;
+    skos:prefLabel "Rafflesia" .
+
+tax:Motif_Rhinoceros a poke:InspirationMotif ;
+    rdfs:label "rhinoceros" ;
+    skos:prefLabel "rhinoceros" .
+
+tax:Motif_Rock a poke:InspirationMotif ;
+    rdfs:label "Rock" ;
+    skos:prefLabel "Rock" .
+
+tax:Taxon_Animals_Invertebrates a skos:Concept,
+        poke:BiologicalInspiration ;
+    rdfs:label "Invertebrates" ;
+    skos:broader tax:Taxon_Animals ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Invertebrates" .
+
+tax:Taxon_Animals_Invertebrates_Arthropods_Crustaceans a skos:Concept,
+        poke:BiologicalInspiration ;
+    rdfs:label "Crustaceans" ;
+    skos:broader tax:Taxon_Animals_Invertebrates_Arthropods ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Crustaceans" .
+
+tax:Taxon_Animals_Vertebrates_Birds a skos:Concept,
+        poke:BiologicalInspiration ;
+    rdfs:label "Birds" ;
+    skos:broader tax:Taxon_Animals_Vertebrates ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Birds" .
+
+tax:Taxon_Animals_Vertebrates_Carnivores_Canines a skos:Concept,
+        poke:BiologicalInspiration ;
+    rdfs:label "Canines" ;
+    skos:broader tax:Taxon_Animals_Vertebrates_Carnivores ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Canines" .
+
+tax:Taxon_Animals_Vertebrates_Reptiles a skos:Concept,
+        poke:BiologicalInspiration ;
+    rdfs:label "Reptiles" ;
+    skos:broader tax:Taxon_Animals_Vertebrates ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Reptiles" .
+
+tax:Taxon_Animals_Vertebrates_Reptiles_Dragons a skos:Concept,
+        poke:BiologicalInspiration ;
+    rdfs:label "Dragons" ;
+    skos:broader tax:Taxon_Animals_Vertebrates_Reptiles ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Dragons" .
+
+tax:Taxon_Objects_ManMade_ByProducts a skos:Concept,
+        poke:NonBiologicalInspiration ;
+    rdfs:label "By-products" ;
+    skos:broader tax:Taxon_Objects_ManMade ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "By-products" .
+
+tax:Taxon_Objects_Natural_Ore_Minerals a skos:Concept,
+        poke:NonBiologicalInspiration ;
+    rdfs:label "Minerals" ;
+    skos:broader tax:Taxon_Objects_Natural_Ore ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Minerals" .
+
+tax:Taxon_Plants_Flowering_SoftStemmed a skos:Concept,
+        poke:BiologicalInspiration ;
+    rdfs:label "Soft-stemmed" ;
+    skos:broader tax:Taxon_Plants_Flowering ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Soft-stemmed" .
+
+poke:DragonCategory a poke:Species ;
+    rdfs:label "Dragon Pokémon" .
+
+poke:Fairy a poke:Type .
+
+poke:Ice a poke:Type .
+
+tax:Motif_Cat a poke:InspirationMotif ;
+    rdfs:label "Cat" ;
+    skos:prefLabel "Cat" .
+
+tax:Taxon_Animals_Vertebrates_Birds_Passerine a skos:Concept,
+        poke:BiologicalInspiration ;
+    rdfs:label "Passerine" ;
+    skos:broader tax:Taxon_Animals_Vertebrates_Birds ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Passerine" .
+
+tax:Taxon_Animals_Vertebrates_Carnivores a skos:Concept,
+        poke:BiologicalInspiration ;
+    rdfs:label "Carnivores" ;
+    skos:broader tax:Taxon_Animals_Vertebrates ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Carnivores" .
+
+tax:Taxon_Sprites_MythsLegends_Japanese a skos:Concept,
+        poke:NonBiologicalInspiration ;
+    rdfs:label "Japanese" ;
+    skos:broader tax:Taxon_Sprites_MythsLegends ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Japanese" .
+
+poke:Mouse a poke:Species ;
+    rdfs:label "Mouse Pokémon" .
+
+poke:TaxonomicCategory a owl:Class ;
+    rdfs:label "Taxonomic inspiration category" ;
+    rdfs:comment "A node in the Straits Times Tree of Life hierarchy; encoded as an SKOS concept." ;
+    rdfs:subClassOf poke:Inspiration .
+
+tax:Motif_Fox a poke:InspirationMotif ;
+    rdfs:label "Fox" ;
+    skos:prefLabel "Fox" .
+
+tax:Motif_Porcupine a poke:InspirationMotif ;
+    rdfs:label "Porcupine" ;
+    skos:prefLabel "Porcupine" .
+
+tax:Taxon_Animals_Vertebrates_Amphibians_Frogs a skos:Concept,
+        poke:BiologicalInspiration ;
+    rdfs:label "Frogs" ;
+    skos:broader tax:Taxon_Animals_Vertebrates_Amphibians ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Frogs" .
+
+tax:Taxon_Animals_Vertebrates_Rodents_Porcupines a skos:Concept,
+        poke:BiologicalInspiration ;
+    rdfs:label "Porcupines" ;
+    skos:broader tax:Taxon_Animals_Vertebrates_Rodents ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Porcupines" .
+
+tax:Taxon_Animals_Vertebrates_Ungulates_OddToed a skos:Concept,
+        poke:BiologicalInspiration ;
+    rdfs:label "Odd-toed" ;
+    skos:broader tax:Taxon_Animals_Vertebrates_Ungulates ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Odd-toed" .
+
+tax:Taxon_Sprites_Humanoid_LivingThings_Neutral a skos:Concept,
+        poke:NonBiologicalInspiration ;
+    rdfs:label "Neutral" ;
+    skos:broader tax:Taxon_Sprites_Humanoid_LivingThings ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Neutral" .
+
+poke:EvolutionaryMethod a owl:Class .
+
+poke:Fighting a poke:Type .
+
+poke:Electric a poke:Type .
+
+tax:Taxon_Animals_Invertebrates_Arthropods_InsectsFlying a skos:Concept,
+        poke:BiologicalInspiration ;
+    rdfs:label "Insects (flying)" ;
+    skos:broader tax:Taxon_Animals_Invertebrates_Arthropods ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Insects (flying)" .
+
+poke:Rock a poke:Type .
+
+poke:Bug a poke:Type .
+
+poke:Fire a poke:Type .
+
+poke:Grass a poke:Type .
+
+poke:Ground a poke:Type .
+
+poke:Psychic a poke:Type .
+
+tax:Taxon_Animals_Vertebrates a skos:Concept,
+        poke:BiologicalInspiration ;
+    rdfs:label "Vertebrates" ;
+    skos:broader tax:Taxon_Animals ;
+    skos:inScheme poke:StraitsTimesTaxonomyScheme ;
+    skos:prefLabel "Vertebrates" .
+
+poke:Flying a poke:Type .
+
+poke:Type a owl:Class .
+
+poke:NonBiologicalInspiration a owl:Class ;
+    rdfs:label "Non-biological inspiration" ;
+    rdfs:comment "Source taxonomy categories rooted in Objects, Artificial, or Sprites." ;
+    rdfs:subClassOf poke:TaxonomicCategory .
+
+poke:Normal a poke:Type .
+
+poke:Water a poke:Type .
+
+poke:Poison a poke:Type .
+
+poke:Leveling a poke:EvolutionaryMethod .
+
+poke:BiologicalInspiration a owl:Class ;
+    rdfs:label "Biological inspiration" ;
+    rdfs:comment "Source taxonomy categories rooted in Animals, Plants, or Fungi." ;
+    rdfs:subClassOf poke:TaxonomicCategory .
+
+poke:Evolution a owl:Class .
+
+poke:Species a owl:Class .
+
+poke:StraitsTimesTaxonomyScheme a skos:ConceptScheme ;
+    skos:prefLabel "Straits Times Pokémon Tree of Life — Generation I category hierarchy" .
+
+poke:InspirationMotif a owl:Class ;
+    rdfs:label "Specific inspiration motif" ;
+    rdfs:comment "A specific inspiration phrase from the bulk-info dataset, not inferred from the taxonomy hierarchy." ;
+    rdfs:subClassOf poke:Inspiration .
+
+poke:Generation1 a poke:Generation .
+
+poke:Pokemon a owl:Class .
+
+# ================================================================
+# PokéSprite · standard-form box sprites (Gen 8 asset collection)
+# Source: https://github.com/msikma/pokesprite
+# Only the first 151 National Pokédex entries are included.
+# Sprite files are © Nintendo/Creatures Inc./GAME FREAK Inc.
+# These are image references, not additional Pokémon facts.
+# ================================================================
+poke:spriteUrl a owl:DatatypeProperty ;
+    rdfs:label "PokéSprite image URL" ;
+    rdfs:domain poke:Pokemon ;
+    rdfs:range xsd:anyURI ;
+    rdfs:comment "Gen 8 collection, normal standard-form box icon from PokéSprite. Some Gen 8 entries reuse Gen 7 art." .
+
+# #001 — Bulbasaur
+poke:Bulbasaur poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/bulbasaur.png"^^xsd:anyURI .
+# #002 — Ivysaur
+poke:Ivysaur poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/ivysaur.png"^^xsd:anyURI .
+# #003 — Venusaur
+poke:Venusaur poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/venusaur.png"^^xsd:anyURI .
+# #004 — Charmander
+poke:Charmander poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/charmander.png"^^xsd:anyURI .
+# #005 — Charmeleon
+poke:Charmeleon poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/charmeleon.png"^^xsd:anyURI .
+# #006 — Charizard
+poke:Charizard poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/charizard.png"^^xsd:anyURI .
+# #007 — Squirtle
+poke:Squirtle poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/squirtle.png"^^xsd:anyURI .
+# #008 — Wartortle
+poke:Wartortle poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/wartortle.png"^^xsd:anyURI .
+# #009 — Blastoise
+poke:Blastoise poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/blastoise.png"^^xsd:anyURI .
+# #010 — Caterpie
+poke:Caterpie poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/caterpie.png"^^xsd:anyURI .
+# #011 — Metapod
+poke:Metapod poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/metapod.png"^^xsd:anyURI .
+# #012 — Butterfree
+poke:Butterfree poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/butterfree.png"^^xsd:anyURI .
+# #013 — Weedle
+poke:Weedle poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/weedle.png"^^xsd:anyURI .
+# #014 — Kakuna
+poke:Kakuna poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/kakuna.png"^^xsd:anyURI .
+# #015 — Beedrill
+poke:Beedrill poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/beedrill.png"^^xsd:anyURI .
+# #016 — Pidgey
+poke:Pidgey poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/pidgey.png"^^xsd:anyURI .
+# #017 — Pidgeotto
+poke:Pidgeotto poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/pidgeotto.png"^^xsd:anyURI .
+# #018 — Pidgeot
+poke:Pidgeot poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/pidgeot.png"^^xsd:anyURI .
+# #019 — Rattata
+poke:Rattata poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/rattata.png"^^xsd:anyURI .
+# #020 — Raticate
+poke:Raticate poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/raticate.png"^^xsd:anyURI .
+# #021 — Spearow
+poke:Spearow poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/spearow.png"^^xsd:anyURI .
+# #022 — Fearow
+poke:Fearow poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/fearow.png"^^xsd:anyURI .
+# #023 — Ekans
+poke:Ekans poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/ekans.png"^^xsd:anyURI .
+# #024 — Arbok
+poke:Arbok poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/arbok.png"^^xsd:anyURI .
+# #025 — Pikachu
+poke:Pikachu poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/pikachu.png"^^xsd:anyURI .
+# #026 — Raichu
+poke:Raichu poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/raichu.png"^^xsd:anyURI .
+# #027 — Sandshrew
+poke:Sandshrew poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/sandshrew.png"^^xsd:anyURI .
+# #028 — Sandslash
+poke:Sandslash poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/sandslash.png"^^xsd:anyURI .
+# #029 — Nidoran♀
+poke:NidoranFemale poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/nidoran-f.png"^^xsd:anyURI .
+# #030 — Nidorina
+poke:Nidorina poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/nidorina.png"^^xsd:anyURI .
+# #031 — Nidoqueen
+poke:Nidoqueen poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/nidoqueen.png"^^xsd:anyURI .
+# #032 — Nidoran♂
+poke:NidoranMale poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/nidoran-m.png"^^xsd:anyURI .
+# #033 — Nidorino
+poke:Nidorino poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/nidorino.png"^^xsd:anyURI .
+# #034 — Nidoking
+poke:Nidoking poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/nidoking.png"^^xsd:anyURI .
+# #035 — Clefairy
+poke:Clefairy poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/clefairy.png"^^xsd:anyURI .
+# #036 — Clefable
+poke:Clefable poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/clefable.png"^^xsd:anyURI .
+# #037 — Vulpix
+poke:Vulpix poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/vulpix.png"^^xsd:anyURI .
+# #038 — Ninetales
+poke:Ninetales poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/ninetales.png"^^xsd:anyURI .
+# #039 — Jigglypuff
+poke:Jigglypuff poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/jigglypuff.png"^^xsd:anyURI .
+# #040 — Wigglytuff
+poke:Wigglytuff poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/wigglytuff.png"^^xsd:anyURI .
+# #041 — Zubat
+poke:Zubat poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/zubat.png"^^xsd:anyURI .
+# #042 — Golbat
+poke:Golbat poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/golbat.png"^^xsd:anyURI .
+# #043 — Oddish
+poke:Oddish poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/oddish.png"^^xsd:anyURI .
+# #044 — Gloom
+poke:Gloom poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/gloom.png"^^xsd:anyURI .
+# #045 — Vileplume
+poke:Vileplume poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/vileplume.png"^^xsd:anyURI .
+# #046 — Paras
+poke:Paras poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/paras.png"^^xsd:anyURI .
+# #047 — Parasect
+poke:Parasect poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/parasect.png"^^xsd:anyURI .
+# #048 — Venonat
+poke:Venonat poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/venonat.png"^^xsd:anyURI .
+# #049 — Venomoth
+poke:Venomoth poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/venomoth.png"^^xsd:anyURI .
+# #050 — Diglett
+poke:Diglett poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/diglett.png"^^xsd:anyURI .
+# #051 — Dugtrio
+poke:Dugtrio poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/dugtrio.png"^^xsd:anyURI .
+# #052 — Meowth
+poke:Meowth poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/meowth.png"^^xsd:anyURI .
+# #053 — Persian
+poke:Persian poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/persian.png"^^xsd:anyURI .
+# #054 — Psyduck
+poke:Psyduck poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/psyduck.png"^^xsd:anyURI .
+# #055 — Golduck
+poke:Golduck poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/golduck.png"^^xsd:anyURI .
+# #056 — Mankey
+poke:Mankey poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/mankey.png"^^xsd:anyURI .
+# #057 — Primeape
+poke:Primeape poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/primeape.png"^^xsd:anyURI .
+# #058 — Growlithe
+poke:Growlithe poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/growlithe.png"^^xsd:anyURI .
+# #059 — Arcanine
+poke:Arcanine poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/arcanine.png"^^xsd:anyURI .
+# #060 — Poliwag
+poke:Poliwag poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/poliwag.png"^^xsd:anyURI .
+# #061 — Poliwhirl
+poke:Poliwhirl poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/poliwhirl.png"^^xsd:anyURI .
+# #062 — Poliwrath
+poke:Poliwrath poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/poliwrath.png"^^xsd:anyURI .
+# #063 — Abra
+poke:Abra poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/abra.png"^^xsd:anyURI .
+# #064 — Kadabra
+poke:Kadabra poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/kadabra.png"^^xsd:anyURI .
+# #065 — Alakazam
+poke:Alakazam poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/alakazam.png"^^xsd:anyURI .
+# #066 — Machop
+poke:Machop poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/machop.png"^^xsd:anyURI .
+# #067 — Machoke
+poke:Machoke poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/machoke.png"^^xsd:anyURI .
+# #068 — Machamp
+poke:Machamp poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/machamp.png"^^xsd:anyURI .
+# #069 — Bellsprout
+poke:Bellsprout poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/bellsprout.png"^^xsd:anyURI .
+# #070 — Weepinbell
+poke:Weepinbell poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/weepinbell.png"^^xsd:anyURI .
+# #071 — Victreebel
+poke:Victreebel poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/victreebel.png"^^xsd:anyURI .
+# #072 — Tentacool
+poke:Tentacool poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/tentacool.png"^^xsd:anyURI .
+# #073 — Tentacruel
+poke:Tentacruel poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/tentacruel.png"^^xsd:anyURI .
+# #074 — Geodude
+poke:Geodude poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/geodude.png"^^xsd:anyURI .
+# #075 — Graveler
+poke:Graveler poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/graveler.png"^^xsd:anyURI .
+# #076 — Golem
+poke:Golem poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/golem.png"^^xsd:anyURI .
+# #077 — Ponyta
+poke:Ponyta poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/ponyta.png"^^xsd:anyURI .
+# #078 — Rapidash
+poke:Rapidash poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/rapidash.png"^^xsd:anyURI .
+# #079 — Slowpoke
+poke:Slowpoke poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/slowpoke.png"^^xsd:anyURI .
+# #080 — Slowbro
+poke:Slowbro poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/slowbro.png"^^xsd:anyURI .
+# #081 — Magnemite
+poke:Magnemite poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/magnemite.png"^^xsd:anyURI .
+# #082 — Magneton
+poke:Magneton poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/magneton.png"^^xsd:anyURI .
+# #083 — Farfetch'd
+poke:Farfetchd poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/farfetchd.png"^^xsd:anyURI .
+# #084 — Doduo
+poke:Doduo poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/doduo.png"^^xsd:anyURI .
+# #085 — Dodrio
+poke:Dodrio poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/dodrio.png"^^xsd:anyURI .
+# #086 — Seel
+poke:Seel poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/seel.png"^^xsd:anyURI .
+# #087 — Dewgong
+poke:Dewgong poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/dewgong.png"^^xsd:anyURI .
+# #088 — Grimer
+poke:Grimer poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/grimer.png"^^xsd:anyURI .
+# #089 — Muk
+poke:Muk poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/muk.png"^^xsd:anyURI .
+# #090 — Shellder
+poke:Shellder poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/shellder.png"^^xsd:anyURI .
+# #091 — Cloyster
+poke:Cloyster poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/cloyster.png"^^xsd:anyURI .
+# #092 — Gastly
+poke:Gastly poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/gastly.png"^^xsd:anyURI .
+# #093 — Haunter
+poke:Haunter poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/haunter.png"^^xsd:anyURI .
+# #094 — Gengar
+poke:Gengar poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/gengar.png"^^xsd:anyURI .
+# #095 — Onix
+poke:Onix poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/onix.png"^^xsd:anyURI .
+# #096 — Drowzee
+poke:Drowzee poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/drowzee.png"^^xsd:anyURI .
+# #097 — Hypno
+poke:Hypno poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/hypno.png"^^xsd:anyURI .
+# #098 — Krabby
+poke:Krabby poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/krabby.png"^^xsd:anyURI .
+# #099 — Kingler
+poke:Kingler poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/kingler.png"^^xsd:anyURI .
+# #100 — Voltorb
+poke:Voltorb poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/voltorb.png"^^xsd:anyURI .
+# #101 — Electrode
+poke:Electrode poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/electrode.png"^^xsd:anyURI .
+# #102 — Exeggcute
+poke:Exeggcute poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/exeggcute.png"^^xsd:anyURI .
+# #103 — Exeggutor
+poke:Exeggutor poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/exeggutor.png"^^xsd:anyURI .
+# #104 — Cubone
+poke:Cubone poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/cubone.png"^^xsd:anyURI .
+# #105 — Marowak
+poke:Marowak poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/marowak.png"^^xsd:anyURI .
+# #106 — Hitmonlee
+poke:Hitmonlee poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/hitmonlee.png"^^xsd:anyURI .
+# #107 — Hitmonchan
+poke:Hitmonchan poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/hitmonchan.png"^^xsd:anyURI .
+# #108 — Lickitung
+poke:Lickitung poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/lickitung.png"^^xsd:anyURI .
+# #109 — Koffing
+poke:Koffing poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/koffing.png"^^xsd:anyURI .
+# #110 — Weezing
+poke:Weezing poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/weezing.png"^^xsd:anyURI .
+# #111 — Rhyhorn
+poke:Rhyhorn poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/rhyhorn.png"^^xsd:anyURI .
+# #112 — Rhydon
+poke:Rhydon poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/rhydon.png"^^xsd:anyURI .
+# #113 — Chansey
+poke:Chansey poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/chansey.png"^^xsd:anyURI .
+# #114 — Tangela
+poke:Tangela poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/tangela.png"^^xsd:anyURI .
+# #115 — Kangaskhan
+poke:Kangaskhan poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/kangaskhan.png"^^xsd:anyURI .
+# #116 — Horsea
+poke:Horsea poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/horsea.png"^^xsd:anyURI .
+# #117 — Seadra
+poke:Seadra poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/seadra.png"^^xsd:anyURI .
+# #118 — Goldeen
+poke:Goldeen poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/goldeen.png"^^xsd:anyURI .
+# #119 — Seaking
+poke:Seaking poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/seaking.png"^^xsd:anyURI .
+# #120 — Staryu
+poke:Staryu poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/staryu.png"^^xsd:anyURI .
+# #121 — Starmie
+poke:Starmie poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/starmie.png"^^xsd:anyURI .
+# #122 — Mr. Mime
+poke:MrMime poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/mr-mime.png"^^xsd:anyURI .
+# #123 — Scyther
+poke:Scyther poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/scyther.png"^^xsd:anyURI .
+# #124 — Jynx
+poke:Jynx poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/jynx.png"^^xsd:anyURI .
+# #125 — Electabuzz
+poke:Electabuzz poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/electabuzz.png"^^xsd:anyURI .
+# #126 — Magmar
+poke:Magmar poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/magmar.png"^^xsd:anyURI .
+# #127 — Pinsir
+poke:Pinsir poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/pinsir.png"^^xsd:anyURI .
+# #128 — Tauros
+poke:Tauros poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/tauros.png"^^xsd:anyURI .
+# #129 — Magikarp
+poke:Magikarp poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/magikarp.png"^^xsd:anyURI .
+# #130 — Gyarados
+poke:Gyarados poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/gyarados.png"^^xsd:anyURI .
+# #131 — Lapras
+poke:Lapras poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/lapras.png"^^xsd:anyURI .
+# #132 — Ditto
+poke:Ditto poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/ditto.png"^^xsd:anyURI .
+# #133 — Eevee
+poke:Eevee poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/eevee.png"^^xsd:anyURI .
+# #134 — Vaporeon
+poke:Vaporeon poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/vaporeon.png"^^xsd:anyURI .
+# #135 — Jolteon
+poke:Jolteon poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/jolteon.png"^^xsd:anyURI .
+# #136 — Flareon
+poke:Flareon poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/flareon.png"^^xsd:anyURI .
+# #137 — Porygon
+poke:Porygon poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/porygon.png"^^xsd:anyURI .
+# #138 — Omanyte
+poke:Omanyte poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/omanyte.png"^^xsd:anyURI .
+# #139 — Omastar
+poke:Omastar poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/omastar.png"^^xsd:anyURI .
+# #140 — Kabuto
+poke:Kabuto poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/kabuto.png"^^xsd:anyURI .
+# #141 — Kabutops
+poke:Kabutops poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/kabutops.png"^^xsd:anyURI .
+# #142 — Aerodactyl
+poke:Aerodactyl poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/aerodactyl.png"^^xsd:anyURI .
+# #143 — Snorlax
+poke:Snorlax poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/snorlax.png"^^xsd:anyURI .
+# #144 — Articuno
+poke:Articuno poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/articuno.png"^^xsd:anyURI .
+# #145 — Zapdos
+poke:Zapdos poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/zapdos.png"^^xsd:anyURI .
+# #146 — Moltres
+poke:Moltres poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/moltres.png"^^xsd:anyURI .
+# #147 — Dratini
+poke:Dratini poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/dratini.png"^^xsd:anyURI .
+# #148 — Dragonair
+poke:Dragonair poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/dragonair.png"^^xsd:anyURI .
+# #149 — Dragonite
+poke:Dragonite poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/dragonite.png"^^xsd:anyURI .
+# #150 — Mewtwo
+poke:Mewtwo poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/mewtwo.png"^^xsd:anyURI .
+# #151 — Mew
+poke:Mew poke:spriteUrl "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/mew.png"^^xsd:anyURI .

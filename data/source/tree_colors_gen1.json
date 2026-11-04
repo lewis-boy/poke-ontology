@@ -1,0 +1,752 @@
+{
+  "0001": {
+    "name": "Bulbasaur",
+    "colour": "teal",
+    "hex": "#88C9CB"
+  },
+  "0002": {
+    "name": "Ivysaur",
+    "colour": "teal",
+    "hex": "#88C9CB"
+  },
+  "0003": {
+    "name": "Venusaur",
+    "colour": "teal",
+    "hex": "#88C9CB"
+  },
+  "0004": {
+    "name": "Charmander",
+    "colour": "orange",
+    "hex": "#ED9D78"
+  },
+  "0005": {
+    "name": "Charmeleon",
+    "colour": "orange",
+    "hex": "#ED9D78"
+  },
+  "0006": {
+    "name": "Charizard",
+    "colour": "orange",
+    "hex": "#ED9D78"
+  },
+  "0007": {
+    "name": "Squirtle",
+    "colour": "blue",
+    "hex": "#B1DDF2"
+  },
+  "0008": {
+    "name": "Wartortle",
+    "colour": "purple",
+    "hex": "#AAADE3"
+  },
+  "0009": {
+    "name": "Blastoise",
+    "colour": "blue",
+    "hex": "#B1DDF2"
+  },
+  "0010": {
+    "name": "Caterpie",
+    "colour": "green",
+    "hex": "#B0CA95"
+  },
+  "0011": {
+    "name": "Metapod",
+    "colour": "green",
+    "hex": "#B0CA95"
+  },
+  "0012": {
+    "name": "Butterfree",
+    "colour": "white/black",
+    "hex": "#949695"
+  },
+  "0013": {
+    "name": "Weedle",
+    "colour": "brown",
+    "hex": "#B08D79"
+  },
+  "0014": {
+    "name": "Kakuna",
+    "colour": "yellow",
+    "hex": "#EECF73"
+  },
+  "0015": {
+    "name": "Beedrill",
+    "colour": "yellow",
+    "hex": "#EECF73"
+  },
+  "0016": {
+    "name": "Pidgey",
+    "colour": "brown",
+    "hex": "#B08D79"
+  },
+  "0017": {
+    "name": "Pidgeotto",
+    "colour": "brown",
+    "hex": "#B08D79"
+  },
+  "0018": {
+    "name": "Pidgeot",
+    "colour": "brown",
+    "hex": "#B08D79"
+  },
+  "0019": {
+    "name": "Rattata",
+    "colour": "purple",
+    "hex": "#AAADE3"
+  },
+  "0020": {
+    "name": "Raticate",
+    "colour": "brown",
+    "hex": "#B08D79"
+  },
+  "0021": {
+    "name": "Spearow",
+    "colour": "brown",
+    "hex": "#B08D79"
+  },
+  "0022": {
+    "name": "Fearow",
+    "colour": "brown",
+    "hex": "#B08D79"
+  },
+  "0023": {
+    "name": "Ekans",
+    "colour": "purple/grey",
+    "hex": "#E2D4E3"
+  },
+  "0024": {
+    "name": "Arbok",
+    "colour": "purple/grey",
+    "hex": "#E2D4E3"
+  },
+  "0025": {
+    "name": "Pikachu",
+    "colour": "yellow",
+    "hex": "#EECF73"
+  },
+  "0026": {
+    "name": "Raichu",
+    "colour": "yellow",
+    "hex": "#EECF73"
+  },
+  "0027": {
+    "name": "Sandshrew",
+    "colour": "yellow",
+    "hex": "#EECF73"
+  },
+  "0028": {
+    "name": "Sandslash",
+    "colour": "yellow",
+    "hex": "#EECF73"
+  },
+  "0029": {
+    "name": "Nidoran♀",
+    "colour": "lavender",
+    "hex": "#84AAD8"
+  },
+  "0030": {
+    "name": "Nidorina",
+    "colour": "teal",
+    "hex": "#88C9CB"
+  },
+  "0031": {
+    "name": "Nidoqueen",
+    "colour": "teal",
+    "hex": "#88C9CB"
+  },
+  "0032": {
+    "name": "Nidoran♂",
+    "colour": "purple/grey",
+    "hex": "#E2D4E3"
+  },
+  "0033": {
+    "name": "Nidorino",
+    "colour": "purple/grey",
+    "hex": "#E2D4E3"
+  },
+  "0034": {
+    "name": "Nidoking",
+    "colour": "purple/grey",
+    "hex": "#E2D4E3"
+  },
+  "0035": {
+    "name": "Clefairy",
+    "colour": "pink",
+    "hex": "#F3D1D9"
+  },
+  "0036": {
+    "name": "Clefable",
+    "colour": "pink",
+    "hex": "#F3D1D9"
+  },
+  "0037": {
+    "name": "Vulpix",
+    "colour": "orange",
+    "hex": "#ED9D78"
+  },
+  "0038": {
+    "name": "Ninetales",
+    "colour": "beige",
+    "hex": "#F6EFD4"
+  },
+  "0039": {
+    "name": "Jigglypuff",
+    "colour": "pink",
+    "hex": "#F3D1D9"
+  },
+  "0040": {
+    "name": "Wigglytuff",
+    "colour": "pink",
+    "hex": "#F3D1D9"
+  },
+  "0041": {
+    "name": "Zubat",
+    "colour": "lavender",
+    "hex": "#84AAD8"
+  },
+  "0042": {
+    "name": "Golbat",
+    "colour": "purple",
+    "hex": "#AAADE3"
+  },
+  "0043": {
+    "name": "Oddish",
+    "colour": "black/blue",
+    "hex": "#678DB7"
+  },
+  "0044": {
+    "name": "Gloom",
+    "colour": "black/blue",
+    "hex": "#678DB7"
+  },
+  "0045": {
+    "name": "Vileplume",
+    "colour": "black/red",
+    "hex": "#A94E51"
+  },
+  "0046": {
+    "name": "Paras",
+    "colour": "fire",
+    "hex": "#F1B770"
+  },
+  "0047": {
+    "name": "Parasect",
+    "colour": "pink",
+    "hex": "#F3D1D9"
+  },
+  "0048": {
+    "name": "Venonat",
+    "colour": "purple",
+    "hex": "#AAADE3"
+  },
+  "0049": {
+    "name": "Venomoth",
+    "colour": "purple",
+    "hex": "#AAADE3"
+  },
+  "0050": {
+    "name": "Diglett",
+    "colour": "brown",
+    "hex": "#B08D79"
+  },
+  "0051": {
+    "name": "Dugtrio",
+    "colour": "brown",
+    "hex": "#B08D79"
+  },
+  "0052": {
+    "name": "Meowth",
+    "colour": "beige",
+    "hex": "#F6EFD4"
+  },
+  "0053": {
+    "name": "Persian",
+    "colour": "beige",
+    "hex": "#F6EFD4"
+  },
+  "0054": {
+    "name": "Psyduck",
+    "colour": "yellow",
+    "hex": "#EECF73"
+  },
+  "0055": {
+    "name": "Golduck",
+    "colour": "blue",
+    "hex": "#B1DDF2"
+  },
+  "0056": {
+    "name": "Mankey",
+    "colour": "sand",
+    "hex": "#F2E5DB"
+  },
+  "0057": {
+    "name": "Primeape",
+    "colour": "sand",
+    "hex": "#F2E5DB"
+  },
+  "0058": {
+    "name": "Growlithe",
+    "colour": "orange",
+    "hex": "#ED9D78"
+  },
+  "0059": {
+    "name": "Arcanine",
+    "colour": "orange",
+    "hex": "#ED9D78"
+  },
+  "0060": {
+    "name": "Poliwag",
+    "colour": "lavender",
+    "hex": "#84AAD8"
+  },
+  "0061": {
+    "name": "Poliwhirl",
+    "colour": "lavender",
+    "hex": "#84AAD8"
+  },
+  "0062": {
+    "name": "Poliwrath",
+    "colour": "lavender",
+    "hex": "#84AAD8"
+  },
+  "0063": {
+    "name": "Abra",
+    "colour": "yellow",
+    "hex": "#EECF73"
+  },
+  "0064": {
+    "name": "Kadabra",
+    "colour": "yellow",
+    "hex": "#EECF73"
+  },
+  "0065": {
+    "name": "Alakazam",
+    "colour": "yellow",
+    "hex": "#EECF73"
+  },
+  "0066": {
+    "name": "Machop",
+    "colour": "grey",
+    "hex": "#ABB5C6"
+  },
+  "0067": {
+    "name": "Machoke",
+    "colour": "grey",
+    "hex": "#ABB5C6"
+  },
+  "0068": {
+    "name": "Machamp",
+    "colour": "grey",
+    "hex": "#ABB5C6"
+  },
+  "0069": {
+    "name": "Bellsprout",
+    "colour": "yellow",
+    "hex": "#EECF73"
+  },
+  "0070": {
+    "name": "Weepinbell",
+    "colour": "yellow",
+    "hex": "#EECF73"
+  },
+  "0071": {
+    "name": "Victreebel",
+    "colour": "yellow",
+    "hex": "#EECF73"
+  },
+  "0072": {
+    "name": "Tentacool",
+    "colour": "blue",
+    "hex": "#B1DDF2"
+  },
+  "0073": {
+    "name": "Tentacruel",
+    "colour": "blue",
+    "hex": "#B1DDF2"
+  },
+  "0074": {
+    "name": "Geodude",
+    "colour": "white/black",
+    "hex": "#949695"
+  },
+  "0075": {
+    "name": "Graveler",
+    "colour": "white/black",
+    "hex": "#949695"
+  },
+  "0076": {
+    "name": "Golem",
+    "colour": "white/black",
+    "hex": "#949695"
+  },
+  "0077": {
+    "name": "Ponyta",
+    "colour": "beige",
+    "hex": "#F6EFD4"
+  },
+  "0078": {
+    "name": "Rapidash",
+    "colour": "beige",
+    "hex": "#F6EFD4"
+  },
+  "0079": {
+    "name": "Slowpoke",
+    "colour": "pink",
+    "hex": "#F3D1D9"
+  },
+  "0080": {
+    "name": "Slowbro",
+    "colour": "pink",
+    "hex": "#F3D1D9"
+  },
+  "0081": {
+    "name": "Magnemite",
+    "colour": "white/black",
+    "hex": "#949695"
+  },
+  "0082": {
+    "name": "Magneton",
+    "colour": "white/black",
+    "hex": "#949695"
+  },
+  "0083": {
+    "name": "Farfetch'd",
+    "colour": "brown",
+    "hex": "#B08D79"
+  },
+  "0084": {
+    "name": "Doduo",
+    "colour": "brown",
+    "hex": "#B08D79"
+  },
+  "0085": {
+    "name": "Dodrio",
+    "colour": "brown",
+    "hex": "#B08D79"
+  },
+  "0086": {
+    "name": "Seel",
+    "colour": "white",
+    "hex": "#EEF5FF"
+  },
+  "0087": {
+    "name": "Dewgong",
+    "colour": "white",
+    "hex": "#EEF5FF"
+  },
+  "0088": {
+    "name": "Grimer",
+    "colour": "purple",
+    "hex": "#AAADE3"
+  },
+  "0089": {
+    "name": "Muk",
+    "colour": "purple",
+    "hex": "#AAADE3"
+  },
+  "0090": {
+    "name": "Shellder",
+    "colour": "purple",
+    "hex": "#AAADE3"
+  },
+  "0091": {
+    "name": "Cloyster",
+    "colour": "purple",
+    "hex": "#AAADE3"
+  },
+  "0092": {
+    "name": "Gastly",
+    "colour": "purple",
+    "hex": "#AAADE3"
+  },
+  "0093": {
+    "name": "Haunter",
+    "colour": "purple",
+    "hex": "#AAADE3"
+  },
+  "0094": {
+    "name": "Gengar",
+    "colour": "purple",
+    "hex": "#AAADE3"
+  },
+  "0095": {
+    "name": "Onix",
+    "colour": "white/black",
+    "hex": "#949695"
+  },
+  "0096": {
+    "name": "Drowzee",
+    "colour": "black/yellow",
+    "hex": "#B99A48"
+  },
+  "0097": {
+    "name": "Hypno",
+    "colour": "yellow",
+    "hex": "#EECF73"
+  },
+  "0098": {
+    "name": "Krabby",
+    "colour": "orange",
+    "hex": "#ED9D78"
+  },
+  "0099": {
+    "name": "Kingler",
+    "colour": "orange",
+    "hex": "#ED9D78"
+  },
+  "0100": {
+    "name": "Voltorb",
+    "colour": "pink/red",
+    "hex": "#FA7E97"
+  },
+  "0101": {
+    "name": "Electrode",
+    "colour": "pink/red",
+    "hex": "#FA7E97"
+  },
+  "0102": {
+    "name": "Exeggcute",
+    "colour": "pink",
+    "hex": "#F3D1D9"
+  },
+  "0103": {
+    "name": "Exeggutor",
+    "colour": "brown",
+    "hex": "#B08D79"
+  },
+  "0104": {
+    "name": "Cubone",
+    "colour": "mud",
+    "hex": "#D3CEB1"
+  },
+  "0105": {
+    "name": "Marowak",
+    "colour": "mud",
+    "hex": "#D3CEB1"
+  },
+  "0106": {
+    "name": "Hitmonlee",
+    "colour": "brown",
+    "hex": "#B08D79"
+  },
+  "0107": {
+    "name": "Hitmonchan",
+    "colour": "brown",
+    "hex": "#B08D79"
+  },
+  "0108": {
+    "name": "Lickitung",
+    "colour": "pink",
+    "hex": "#F3D1D9"
+  },
+  "0109": {
+    "name": "Koffing",
+    "colour": "purple",
+    "hex": "#AAADE3"
+  },
+  "0110": {
+    "name": "Weezing",
+    "colour": "purple",
+    "hex": "#AAADE3"
+  },
+  "0111": {
+    "name": "Rhyhorn",
+    "colour": "grey",
+    "hex": "#ABB5C6"
+  },
+  "0112": {
+    "name": "Rhydon",
+    "colour": "grey",
+    "hex": "#ABB5C6"
+  },
+  "0113": {
+    "name": "Chansey",
+    "colour": "pink",
+    "hex": "#F3D1D9"
+  },
+  "0114": {
+    "name": "Tangela",
+    "colour": "black/blue",
+    "hex": "#678DB7"
+  },
+  "0115": {
+    "name": "Kangaskhan",
+    "colour": "brown",
+    "hex": "#B08D79"
+  },
+  "0116": {
+    "name": "Horsea",
+    "colour": "blue",
+    "hex": "#B1DDF2"
+  },
+  "0117": {
+    "name": "Seadra",
+    "colour": "blue",
+    "hex": "#B1DDF2"
+  },
+  "0118": {
+    "name": "Goldeen",
+    "colour": "orange",
+    "hex": "#ED9D78"
+  },
+  "0119": {
+    "name": "Seaking",
+    "colour": "orange",
+    "hex": "#ED9D78"
+  },
+  "0120": {
+    "name": "Staryu",
+    "colour": "brown",
+    "hex": "#B08D79"
+  },
+  "0121": {
+    "name": "Starmie",
+    "colour": "purple",
+    "hex": "#AAADE3"
+  },
+  "0122": {
+    "name": "Mr. Mime",
+    "colour": "pink/red",
+    "hex": "#FA7E97"
+  },
+  "0123": {
+    "name": "Scyther",
+    "colour": "green",
+    "hex": "#B0CA95"
+  },
+  "0124": {
+    "name": "Jynx",
+    "colour": "red",
+    "hex": "#EB6A59"
+  },
+  "0125": {
+    "name": "Electabuzz",
+    "colour": "yellow",
+    "hex": "#EECF73"
+  },
+  "0126": {
+    "name": "Magmar",
+    "colour": "orange/black",
+    "hex": "#D47145"
+  },
+  "0127": {
+    "name": "Pinsir",
+    "colour": "brown",
+    "hex": "#B08D79"
+  },
+  "0128": {
+    "name": "Tauros",
+    "colour": "brown",
+    "hex": "#B08D79"
+  },
+  "0129": {
+    "name": "Magikarp",
+    "colour": "orange",
+    "hex": "#ED9D78"
+  },
+  "0130": {
+    "name": "Gyarados",
+    "colour": "blue",
+    "hex": "#B1DDF2"
+  },
+  "0131": {
+    "name": "Lapras",
+    "colour": "blue",
+    "hex": "#B1DDF2"
+  },
+  "0132": {
+    "name": "Ditto",
+    "colour": "purple",
+    "hex": "#AAADE3"
+  },
+  "0133": {
+    "name": "Eevee",
+    "colour": "brown",
+    "hex": "#B08D79"
+  },
+  "0134": {
+    "name": "Vaporeon",
+    "colour": "teal",
+    "hex": "#88C9CB"
+  },
+  "0135": {
+    "name": "Jolteon",
+    "colour": "yellow",
+    "hex": "#EECF73"
+  },
+  "0136": {
+    "name": "Flareon",
+    "colour": "orange",
+    "hex": "#ED9D78"
+  },
+  "0137": {
+    "name": "Porygon",
+    "colour": "pink/red",
+    "hex": "#FA7E97"
+  },
+  "0138": {
+    "name": "Omanyte",
+    "colour": "blue",
+    "hex": "#B1DDF2"
+  },
+  "0139": {
+    "name": "Omastar",
+    "colour": "blue",
+    "hex": "#B1DDF2"
+  },
+  "0140": {
+    "name": "Kabuto",
+    "colour": "brown",
+    "hex": "#B08D79"
+  },
+  "0141": {
+    "name": "Kabutops",
+    "colour": "brown",
+    "hex": "#B08D79"
+  },
+  "0142": {
+    "name": "Aerodactyl",
+    "colour": "purple/grey",
+    "hex": "#E2D4E3"
+  },
+  "0143": {
+    "name": "Snorlax",
+    "colour": "beige",
+    "hex": "#F6EFD4"
+  },
+  "0144": {
+    "name": "Articuno",
+    "colour": "blue",
+    "hex": "#B1DDF2"
+  },
+  "0145": {
+    "name": "Zapdos",
+    "colour": "yellow",
+    "hex": "#EECF73"
+  },
+  "0146": {
+    "name": "Moltres",
+    "colour": "fire",
+    "hex": "#F1B770"
+  },
+  "0147": {
+    "name": "Dratini",
+    "colour": "blue",
+    "hex": "#B1DDF2"
+  },
+  "0148": {
+    "name": "Dragonair",
+    "colour": "blue",
+    "hex": "#B1DDF2"
+  },
+  "0149": {
+    "name": "Dragonite",
+    "colour": "yellow",
+    "hex": "#EECF73"
+  },
+  "0150": {
+    "name": "Mewtwo",
+    "colour": "purple/grey",
+    "hex": "#E2D4E3"
+  }
+}
