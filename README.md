@@ -1,6 +1,6 @@
 # DexDeck V2 — Gen I Pokémon Trivia
 
-A React + Vite + TypeScript trivia game powered by a Generation I RDF knowledge graph. This version incorporates feedback on question difficulty, stronger distractors, and the *Straits Times Pokémon Tree of Life* source colors.
+A React + Vite + TypeScript trivia game powered by a Generation I RDF knowledge graph. This version incorporates feedback on question difficulty, stronger distractors, and the _Straits Times Pokémon Tree of Life_ source colors.
 
 ## Run locally
 
@@ -20,20 +20,24 @@ npm run build
 npm run test:engine
 ```
 
+## Current look at the ontology
+
+![DexDeck Gameplay](images/ontology-vis.png)
+
 ## What's changed since V1
 
-| Area | V2 implementation |
-| --- | --- |
-| Difficulty | Removed the Casual/Trainer/Professor switch; all questions use stronger distractors |
-| Categories | **Mixed**, **Pokémon Typing**, **Pokédex Species**, **Evolution Lab**, **Hidden Origins** |
-| Tree of Life game mode | Removed from the menu/question engine (taxonomy data **retained** for related-answer selection) |
-| Size Matters | Removed from the menu/question engine (height and weight **retained** in RDF) |
-| Typing choices | Type overlap + source color + common color/type gameplay associations; includes believable mono/dual alternatives |
+| Area                    | V2 implementation                                                                                                                                         |
+| ----------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Difficulty              | Removed the Casual/Trainer/Professor switch; all questions use stronger distractors                                                                       |
+| Categories              | **Mixed**, **Pokémon Typing**, **Pokédex Species**, **Evolution Lab**, **Hidden Origins**                                                                 |
+| Tree of Life game mode  | Removed from the menu/question engine (taxonomy data **retained** for related-answer selection)                                                           |
+| Size Matters            | Removed from the menu/question engine (height and weight **retained** in RDF)                                                                             |
+| Typing choices          | Type overlap + source color + common color/type gameplay associations; includes believable mono/dual alternatives                                         |
 | Pokédex Species choices | Ranks **real** Pokédex categories by shared types, taxonomy, inspirations, color, evolutionary family, similar labels, and topic-word gameplay heuristics |
-| Evolution Lab | Primarily asks **"Which of these Pokémon evolves at level N?"**; distractors evolve at other levels within 7 of N. Also includes stones/trading questions |
-| Hidden Origins | Uses source-documented motifs and picks alternatives from related taxonomy branches |
-| Source colors | Adds `poke:colorCategory` and `poke:colorHex` for **150** base Gen I Pokémon |
-| Science notes | Entire `poke:scienceNote` property and all **51** annotations removed from TTL |
+| Evolution Lab           | Primarily asks **"Which of these Pokémon evolves at level N?"**; distractors evolve at other levels within 7 of N. Also includes stones/trading questions |
+| Hidden Origins          | Uses source-documented motifs and picks alternatives from related taxonomy branches                                                                       |
+| Source colors           | Adds `poke:colorCategory` and `poke:colorHex` for **150** base Gen I Pokémon                                                                              |
+| Science notes           | Entire `poke:scienceNote` property and all **51** annotations removed from TTL                                                                            |
 
 ### Sample questions
 
@@ -44,7 +48,7 @@ npm run test:engine
 - Ghost / Poison
 - **Poison**
 
-The first three are *gameplay distractors*, not facts asserted in the ontology. They reflect the source's `purple/grey` color label and plausible type associations.
+The first three are _gameplay distractors_, not facts asserted in the ontology. They reflect the source's `purple/grey` color label and plausible type associations.
 
 **Pokédex Species** — What is Charmander's official Pokédex species category?
 
@@ -109,7 +113,7 @@ The RDF graph is the data authority. The question generator currently runs in th
 
 ## Using the Straits Times data responsibly
 
-The first dataset contained `colour` and `hex` values for **150 / 151 original Gen I Pokémon**. Mew did not have its own source entry, so it remains `null` for both fields. These values represent the article's **illustrative color grouping and hex swatch**, not measured or canonical dominant pixel colors. They are used *only for selecting gameplay distractors*. The game additionally applies transparent, subjective **color-to-type association heuristics** (e.g. purple may suggest Psychic or Ghost) to make choices deceptive. These heuristics are **not added to the RDF as facts**.
+The first dataset contained `colour` and `hex` values for **150 / 151 original Gen I Pokémon**. Mew did not have its own source entry, so it remains `null` for both fields. These values represent the article's **illustrative color grouping and hex swatch**, not measured or canonical dominant pixel colors. They are used _only for selecting gameplay distractors_. The game additionally applies transparent, subjective **color-to-type association heuristics** (e.g. purple may suggest Psychic or Ghost) to make choices deceptive. These heuristics are **not added to the RDF as facts**.
 
 The species-category facts and evolution records remain separate from the newspaper's interpretive taxonomy. No new biological interpretations were invented for the graph.
 
@@ -131,12 +135,11 @@ OWL-RL reasoning remains a **later milestone**. The evolution property-chain axi
 
 This is an independent educational fan project. Pokémon is owned by its respective rights holders. No official Pokémon sprites are bundled: the hero art uses CSS geometric illustration.
 
-
 ## Pokémon sprite illustrations (PokéSprite)
 
 Every original Gen I Pokémon now has a `poke:spriteUrl` literal in `ontology/pokemon.ttl` and a corresponding `spriteUrl` property in `src/data/pokemon.json`. These point to the **regular/normal-form Gen 8-style box sprites** in [msikma/pokesprite](https://github.com/msikma/pokesprite). Images are 68×56 PNG and are displayed pixel-sharp in the UI. The Gen 8 directory includes reused Gen 7 art where there is no newer sprite, according to the repository's metadata. The linked repository's Gen 8 set is its newest sprite collection; it is not a claim to include sprite artwork from newer Pokémon games.
 
-Sprites show in the homepage, category cards, and trivia questions. For evolution questions, each Pokémon *answer option* gets a sprite (instead of a sprite revealing the correct option in the question). Other questions show the subject Pokémon's sprite.
+Sprites show in the homepage, category cards, and trivia questions. For evolution questions, each Pokémon _answer option_ gets a sprite (instead of a sprite revealing the correct option in the question). Other questions show the subject Pokémon's sprite.
 
 By default, images load from PokéSprite's raw GitHub URLs, so **internet access is required** while playing. You can store them locally instead:
 
