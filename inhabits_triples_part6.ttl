@@ -1,0 +1,196 @@
+# PokeChannel: LLM-extracted habitat suggestions — HUMAN REVIEW REQUIRED
+# Paste only reviewed facts into the main pokemon.ttl.
+# poke: matches the existing ontology namespace.
+@prefix poke: <https://example.org/pokemon/> .
+@prefix habitat: <https://example.org/pokemon/habitat/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+# Add these vocabulary definitions ONCE to the main ontology:
+poke:Habitat a owl:Class .
+poke:inhabits a owl:ObjectProperty ;
+    rdfs:domain poke:Pokemon ;
+    rdfs:range poke:Habitat .
+
+# Habitat resources (check labels, synonyms and duplicates before merging):
+habitat:Beaches a poke:Habitat ; rdfs:label "beaches" .
+habitat:BouldersInStreams a poke:Habitat ; rdfs:label "boulders in streams" .
+habitat:Coral a poke:Habitat ; rdfs:label "coral" .
+habitat:DirtyUnkemptHouse a poke:Habitat ; rdfs:label "dirty, unkempt house" .
+habitat:DirtyUnkemptHouses a poke:Habitat ; rdfs:label "dirty, unkempt houses" .
+habitat:ElectricPowerPlants a poke:Habitat ; rdfs:label "electric power plants" .
+habitat:ElectricalPowerPlants a poke:Habitat ; rdfs:label "electrical power plants" .
+habitat:FallsAndRivers a poke:Habitat ; rdfs:label "falls and rivers" .
+habitat:Garbage a poke:Habitat ; rdfs:label "garbage" .
+habitat:GarbageAreas a poke:Habitat ; rdfs:label "garbage areas" .
+habitat:GarbageDumps a poke:Habitat ; rdfs:label "garbage dumps" .
+habitat:GarbageSites a poke:Habitat ; rdfs:label "garbage sites" .
+habitat:HollowedRocksInStreams a poke:Habitat ; rdfs:label "hollowed rocks in streams" .
+habitat:MoltenLava a poke:Habitat ; rdfs:label "molten lava" .
+habitat:OceansWithGentleCurrents a poke:Habitat ; rdfs:label "oceans with gentle currents" .
+habitat:PollutedAir a poke:Habitat ; rdfs:label "polluted air" .
+habitat:RiverbedBoulders a poke:Habitat ; rdfs:label "riverbed boulders" .
+habitat:Riverbeds a poke:Habitat ; rdfs:label "riverbeds" .
+habitat:RiversAndPonds a poke:Habitat ; rdfs:label "rivers and ponds" .
+habitat:RocksOrCoral a poke:Habitat ; rdfs:label "rocks or coral" .
+habitat:Seaside a poke:Habitat ; rdfs:label "seaside" .
+habitat:ShadeOfCorals a poke:Habitat ; rdfs:label "shade of corals" .
+habitat:Stream a poke:Habitat ; rdfs:label "stream" .
+habitat:Streams a poke:Habitat ; rdfs:label "streams" .
+habitat:TangleOfVines a poke:Habitat ; rdfs:label "tangle of vines" .
+habitat:ToxicWasteAndGarbage a poke:Habitat ; rdfs:label "toxic waste and garbage" .
+habitat:TrashSites a poke:Habitat ; rdfs:label "trash sites" .
+habitat:Tropics a poke:Habitat ; rdfs:label "tropics" .
+habitat:VolcanicRegions a poke:Habitat ; rdfs:label "volcanic regions" .
+habitat:Water a poke:Habitat ; rdfs:label "water" .
+
+# Pokémon habitat statements (verbatim evidence in comments):
+# #101 electrode
+# [101-emerald] evidence: appear in great numbers at electric power plants
+poke:Electrode poke:inhabits habitat:ElectricPowerPlants .
+
+# #101 electrode
+# [101-sapphire] evidence: congregates mostly at electrical power plants
+# [101-alpha-sapphire] evidence: One of Electrode’s characteristics is its attraction to electricity. It is a problematical Pokémon that congregates mostly at electrical power plants to feed on electricity that has just been generated.
+# qualifier: mostly
+poke:Electrode poke:inhabits habitat:ElectricalPowerPlants .
+
+# #103 exeggutor
+# [103-ruby] evidence: EXEGGUTOR originally came from the tropics.
+# [103-sapphire] evidence: EXEGGUTOR originally came from the tropics.
+# [103-emerald] evidence: Originally from the tropics, EXEGGUTOR’s heads grow larger from exposure to strong sunlight.
+poke:Exeggutor poke:inhabits habitat:Tropics .
+
+# #109 koffing
+# [109-sword] evidence: It floats into garbage dumps, seeking out the fumes of raw, rotting trash.
+poke:Koffing poke:inhabits habitat:GarbageDumps .
+
+# #109 koffing
+# [109-shield] evidence: It adores polluted air.
+poke:Koffing poke:inhabits habitat:PollutedAir .
+
+# #110 weezing
+# [110-omega-ruby] evidence: Weezing loves the gases given off by rotted kitchen garbage. This Pokémon will find a dirty, unkempt house and make it its home.
+poke:Weezing poke:inhabits habitat:DirtyUnkemptHouse .
+
+# #110 weezing
+# [110-ruby] evidence: This POKéMON will find a dirty, unkempt house and make it its home.
+poke:Weezing poke:inhabits habitat:DirtyUnkemptHouses .
+
+# #110 weezing
+# [110-lets-go-pikachu] evidence: This Pokémon lives and grows by absorbing poison gas, dust, and germs that exist inside garbage.
+# [110-lets-go-eevee] evidence: This Pokémon lives and grows by absorbing poison gas, dust, and germs that exist inside garbage.
+poke:Weezing poke:inhabits habitat:Garbage .
+
+# #110 weezing
+# [110-black] evidence: It grows by feeding on gases released by garbage.
+# [110-white] evidence: It grows by feeding on gases released by garbage.
+poke:Weezing poke:inhabits habitat:GarbageAreas .
+
+# #110 weezing
+# [110-diamond] evidence: It grows by feeding on gases released by garbage.
+# [110-pearl] evidence: It grows by feeding on gases released by garbage.
+# [110-platinum] evidence: It grows by feeding on gases released by garbage.
+poke:Weezing poke:inhabits habitat:GarbageSites .
+
+# #110 weezing
+# [110-yellow] evidence: It lives and grows by absorbing dust, germs and poison gases that are contained in toxic waste and garbage.
+poke:Weezing poke:inhabits habitat:ToxicWasteAndGarbage .
+
+# #110 weezing
+# [110-black-2] evidence: Inhaling toxic fumes from trash and mixing them inside its body lets it spread an even fouler stench.
+# [110-white-2] evidence: Inhaling toxic fumes from trash and mixing them inside its body lets it spread an even fouler stench.
+poke:Weezing poke:inhabits habitat:TrashSites .
+
+# #112 rhydon
+# [112-x] evidence: Protected by an armor-like hide, it is capable of living in molten lava of 3,600 degrees Fahrenheit.
+poke:Rhydon poke:inhabits habitat:MoltenLava .
+
+# #112 rhydon
+# [112-legends-arceus] evidence: It swaggers around volcanic regions, protected from the lava's heat by its tough, armorlike hide.
+poke:Rhydon poke:inhabits habitat:VolcanicRegions .
+
+# #114 tangela
+# [114-sword] evidence: Hidden beneath a tangle of vines that grows nonstop even if the vines are torn off, this Pokémon’s true appearance remains a mystery.
+poke:Tangela poke:inhabits habitat:TangleOfVines .
+
+# #116 horsea
+# [116-sword] evidence: Horsea makes its home in oceans with gentle currents.
+poke:Horsea poke:inhabits habitat:OceansWithGentleCurrents .
+
+# #116 horsea
+# [116-ruby] evidence: If the ocean current turns fast, this POKéMON anchors itself by wrapping its tail around rocks or coral to prevent being washed away.
+# qualifier: if the ocean current turns fast
+# REVIEW qualified statement before enabling:
+# poke:Horsea poke:inhabits habitat:RocksOrCoral .
+
+# #116 horsea
+# [116-diamond] evidence: It makes its nest in the shade of corals.
+# [116-pearl] evidence: It makes its nest in the shade of corals.
+# [116-platinum] evidence: It makes its nest in the shade of corals.
+# [116-black] evidence: It makes its nest in the shade of corals.
+# [116-white] evidence: It makes its nest in the shade of corals.
+# [116-black-2] evidence: It makes its nest in the shade of corals.
+# [116-white-2] evidence: It makes its nest in the shade of corals.
+# [116-y] evidence: It makes its nest in the shade of corals.
+poke:Horsea poke:inhabits habitat:ShadeOfCorals .
+
+# #117 seadra
+# [117-yellow] evidence: hooks its tail to coral to stay in place while sleeping
+# [117-ruby] evidence: wriggling itself between the branches of coral
+# [117-omega-ruby] evidence: Seadra sleeps after wriggling itself between the branches of coral.
+# [117-lets-go-pikachu] evidence: It hooks its tail to coral to stay in place while sleeping.
+# [117-lets-go-eevee] evidence: hooks its tail to coral to stay in place while sleeping
+poke:Seadra poke:inhabits habitat:Coral .
+
+# #118 goldeen
+# [118-emerald] evidence: In the springtime, schools of GOLDEEN can be seen swimming up falls and rivers.
+poke:Goldeen poke:inhabits habitat:FallsAndRivers .
+
+# #118 goldeen
+# [118-sapphire] evidence: GOLDEEN loves swimming wild and free in rivers and ponds.
+poke:Goldeen poke:inhabits habitat:RiversAndPonds .
+
+# #118 goldeen
+# [118-crystal] evidence: During spawning season, they swim gracefully in the water, searching for their perfect mate.
+# qualifier: During spawning season
+# [118-ruby] evidence: GOLDEEN is a very beautiful POKéMON with fins that billow elegantly in water.
+poke:Goldeen poke:inhabits habitat:Water .
+
+# #119 seaking
+# [119-diamond] evidence: It makes its nest by hollowing out boulders in streams with its horn.
+poke:Seaking poke:inhabits habitat:BouldersInStreams .
+
+# #119 seaking
+# [119-pearl] evidence: It lives in hollowed rocks in streams.
+poke:Seaking poke:inhabits habitat:HollowedRocksInStreams .
+
+# #119 seaking
+# [119-silver] evidence: Using its horn, it bores holes in riverbed boulders, making nests to prevent its eggs from washing away.
+# [119-soulsilver] evidence: Using its horn, it bores holes in riverbed boulders, making nests to prevent its eggs from washing away.
+# [119-shield] evidence: Using its horn, it bores holes in riverbed boulders, making nests to prevent its eggs from washing away.
+poke:Seaking poke:inhabits habitat:RiverbedBoulders .
+
+# #119 seaking
+# [119-ruby] evidence: SEAKING males can be seen performing courtship dances in riverbeds
+poke:Seaking poke:inhabits habitat:Riverbeds .
+
+# #119 seaking
+# [119-lets-go-pikachu] evidence: It is the male’s job to make a nest by carving out boulders in a stream using the horn on its head.
+# [119-lets-go-eevee] evidence: It is the male’s job to make a nest by carving out boulders in a stream using the horn on its head.
+poke:Seaking poke:inhabits habitat:Stream .
+
+# #119 seaking
+# [119-yellow] evidence: It is the male's job to make a nest by carving out boulders in a stream using the horn on its head.
+# [119-y] evidence: It makes its nest by hollowing out boulders in streams with its horn.
+poke:Seaking poke:inhabits habitat:Streams .
+
+# #120 staryu
+# [120-sword] evidence: If you visit a beach at the end of summer, you’ll be able to see groups of Staryu lighting up in a steady rhythm.
+# qualifier: if you visit a beach at the end of summer
+# REVIEW qualified statement before enabling:
+# poke:Staryu poke:inhabits habitat:Beaches .
+
+# #120 staryu
+# [120-sun] evidence: Large numbers of these Pokémon make their home at the seaside.
+poke:Staryu poke:inhabits habitat:Seaside .

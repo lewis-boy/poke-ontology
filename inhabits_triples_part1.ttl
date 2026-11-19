@@ -1,0 +1,172 @@
+# PokeChannel: LLM-extracted habitat suggestions — HUMAN REVIEW REQUIRED
+# Paste only reviewed facts into the main pokemon.ttl.
+# poke: matches the existing ontology namespace.
+@prefix poke: <https://example.org/pokemon/> .
+@prefix habitat: <https://example.org/pokemon/habitat/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+# Add these vocabulary definitions ONCE to the main ontology:
+poke:Habitat a owl:Class .
+poke:inhabits a owl:ObjectProperty ;
+    rdfs:domain poke:Pokemon ;
+    rdfs:range poke:Habitat .
+
+# Habitat resources (check labels, synonyms and duplicates before merging):
+habitat:AnyKindOfEnvironment a poke:Habitat ; rdfs:label "any kind of environment" .
+habitat:Anywhere a poke:Habitat ; rdfs:label "anywhere" .
+habitat:AreasWhereFoodIsAvailable a poke:Habitat ; rdfs:label "areas where food is available" .
+habitat:Foliage a poke:Habitat ; rdfs:label "foliage" .
+habitat:Forests a poke:Habitat ; rdfs:label "forests" .
+habitat:ForestsAndGrasslands a poke:Habitat ; rdfs:label "forests and grasslands" .
+habitat:ForestsAndWoods a poke:Habitat ; rdfs:label "forests and woods" .
+habitat:Grass a poke:Habitat ; rdfs:label "grass" .
+habitat:GrassAndBushes a poke:Habitat ; rdfs:label "grass and bushes" .
+habitat:HotPlaces a poke:Habitat ; rdfs:label "hot places" .
+habitat:ManyPlaces a poke:Habitat ; rdfs:label "many places" .
+habitat:NooksOfBranches a poke:Habitat ; rdfs:label "nooks of branches" .
+habitat:RockyMountains a poke:Habitat ; rdfs:label "rocky mountains" .
+habitat:TallGrass a poke:Habitat ; rdfs:label "tall grass" .
+habitat:Trees a poke:Habitat ; rdfs:label "trees" .
+habitat:UnderLeaves a poke:Habitat ; rdfs:label "under leaves" .
+habitat:UnderLeavesAndNooksOfBranches a poke:Habitat ; rdfs:label "under leaves and nooks of branches" .
+habitat:Water a poke:Habitat ; rdfs:label "water" .
+
+# Pokémon habitat statements (verbatim evidence in comments):
+# #004 charmander
+# [004-red] evidence: Obviously prefers hot places.
+# [004-blue] evidence: Obviously prefers hot places.
+poke:Charmander poke:inhabits habitat:HotPlaces .
+
+# #005 charmeleon
+# [005-diamond] evidence: In the rocky mountains where CHARMELEON live, their fiery tails shine at night like stars.
+# [005-pearl] evidence: In the rocky mountains where CHARMELEON live, their fiery tails shine at night like stars.
+# [005-platinum] evidence: In the rocky mountains where CHARMELEON live, their fiery tails shine at night like stars.
+# [005-black] evidence: In the rocky mountains where Charmeleon live, their fiery tails shine at night like stars.
+# [005-white] evidence: In the rocky mountains where Charmeleon live, their fiery tails shine at night like stars.
+# [005-black-2] evidence: In the rocky mountains where Charmeleon live, their fiery tails shine at night like stars.
+# [005-white-2] evidence: In the rocky mountains where Charmeleon live, their fiery tails shine at night like stars.
+poke:Charmeleon poke:inhabits habitat:RockyMountains .
+
+# #008 wartortle
+# [008-red] evidence: Often hides in water to stalk unwary prey.
+# qualifier: often
+# [008-blue] evidence: Often hides in water to stalk unwary prey.
+# qualifier: often
+# [008-leafgreen] evidence: It often hides in water
+# qualifier: often
+# REVIEW qualified statement before enabling:
+# poke:Wartortle poke:inhabits habitat:Water .
+
+# #010 caterpie
+# [010-crystal] evidence: It crawls into foliage where it camouflages itself among leaves that are the same color as its body.
+poke:Caterpie poke:inhabits habitat:Foliage .
+
+# #013 weedle
+# [013-red] evidence: Often found in forests
+# qualifier: Often
+# [013-blue] evidence: Often found in forests
+# qualifier: Often
+# [013-leafgreen] evidence: I
+# qualifier: Often
+# REVIEW qualified statement before enabling:
+# poke:Weedle poke:inhabits habitat:Forests .
+
+# #013 weedle
+# [013-firered] evidence: Often found in forests and grasslands.
+# qualifier: often
+# [013-x] evidence: Often found in forests and grasslands.
+poke:Weedle poke:inhabits habitat:ForestsAndGrasslands .
+
+# #013 weedle
+# [013-yellow] evidence: hides in grass and bushes
+# qualifier: hides
+# [013-lets-go-pikachu] evidence: It hides in grass and bushes where it eats leaves.
+poke:Weedle poke:inhabits habitat:GrassAndBushes .
+
+# #013 weedle
+# [013-silver] evidence: usually be found under the leaves
+# qualifier: usually
+# REVIEW qualified statement before enabling:
+# poke:Weedle poke:inhabits habitat:UnderLeaves .
+
+# #014 kakuna
+# [014-black] evidence: While awaiting evolution, it hides from predators under leaves and in nooks of branches.
+# qualifier: while awaiting evolution
+# [014-white] evidence: While awaiting evolution, it hides from predators under leaves and in nooks of branches.
+# qualifier: while awaiting evolution
+# [014-black-2] evidence: While awaiting evolution, it hides from predators under leaves and in nooks of branches.
+# qualifier: while awaiting evolution
+# [014-white-2] evidence: While awaiting evolution, it hides from predators under leaves and in nooks of branches.
+# qualifier: while awaiting evolution
+# [014-y] evidence: While awaiting evolution, it hides from predators under leaves and in nooks of branches.
+poke:Kakuna poke:inhabits habitat:NooksOfBranches .
+
+# #014 kakuna
+# [014-crystal] evidence: Nearly incapable of movement, it leans against stout trees while waiting for its evolution.
+# [014-ruby] evidence: KAKUNA remains virtually immobile as it clings to a tree.
+# [014-sapphire] evidence: KAKUNA remains virtually immobile as it clings to a tree.
+# [014-emerald] evidence: It remains virtually immobile while it clings to a tree.
+# [014-omega-ruby] evidence: Kakuna remains virtually immobile as it clings to a tree.
+# [014-alpha-sapphire] evidence: Kakuna remains virtually immobile as it clings to a tree.
+poke:Kakuna poke:inhabits habitat:Trees .
+
+# #014 kakuna
+# [014-black] evidence: While awaiting evolution, it hides from predators under leaves and in nooks of branches.
+# qualifier: while awaiting evolution
+# [014-white] evidence: While awaiting evolution, it hides from predators under leaves and in nooks of branches.
+# qualifier: while awaiting evolution
+# [014-black-2] evidence: While awaiting evolution, it hides from predators under leaves and in nooks of branches.
+# qualifier: while awaiting evolution
+# [014-white-2] evidence: While awaiting evolution, it hides from predators under leaves and in nooks of branches.
+# qualifier: while awaiting evolution
+# [014-y] evidence: While awaiting evolution, it hides from predators under leaves and in nooks of branches.
+poke:Kakuna poke:inhabits habitat:UnderLeaves .
+
+# #014 kakuna
+# [014-diamond] evidence: While awaiting evolution, it hides from predators under leaves and in nooks of branches.
+# qualifier: while awaiting evolution
+# [014-pearl] evidence: While awaiting evolution, it hides from predators under leaves and in nooks of branches.
+# qualifier: while awaiting evolution
+# [014-platinum] evidence: While awaiting evolution, it hides from predators under leaves and in nooks of branches.
+# qualifier: while awaiting evolution
+# REVIEW qualified statement before enabling:
+# poke:Kakuna poke:inhabits habitat:UnderLeavesAndNooksOfBranches .
+
+# #016 pidgey
+# [016-red] evidence: A common sight in forests and woods.
+# [016-blue] evidence: A common sight in forests and woods.
+# [016-leafgreen] evidence: A common sight in forests and woods.
+# [016-x] evidence: A common sight in forests and woods.
+poke:Pidgey poke:inhabits habitat:ForestsAndWoods .
+
+# #016 pidgey
+# [016-crystal] evidence: in the grass
+poke:Pidgey poke:inhabits habitat:Grass .
+
+# #016 pidgey
+# [016-gold] evidence: It usually hides in tall grass.
+# [016-firered] evidence: hides in tall grass
+# [016-heartgold] evidence: It usually hides in tall grass.
+poke:Pidgey poke:inhabits habitat:TallGrass .
+
+# #019 rattata
+# [019-diamond] evidence: Cautious in the extreme, its hardy vitality lets it live in any kind of environment.
+# [019-pearl] evidence: Cautious in the extreme, its hardy vitality lets it live in any kind of environment.
+# [019-platinum] evidence: Cautious in the extreme, its hardy vitality lets it live in any kind of environment.
+poke:Rattata poke:inhabits habitat:AnyKindOfEnvironment .
+
+# #019 rattata
+# [019-ruby] evidence: It is not picky about where it lives - it will make its nest anywhere.
+# [019-sapphire] evidence: It is not picky about where it lives - it will make its nest anywhere.
+# [019-emerald] evidence: It will make its nest anywhere.
+poke:Rattata poke:inhabits habitat:Anywhere .
+
+# #019 rattata
+# [019-gold] evidence: Wherever food is available, it will settle down and produce offspring continuously
+poke:Rattata poke:inhabits habitat:AreasWhereFoodIsAvailable .
+
+# #019 rattata
+# [019-red] evidence: it is a common sight in many places
+# [019-blue] evidence: it is a common sight in many places
+poke:Rattata poke:inhabits habitat:ManyPlaces .

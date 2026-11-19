@@ -1,0 +1,221 @@
+# PokeChannel: LLM-extracted habitat suggestions — HUMAN REVIEW REQUIRED
+# Paste only reviewed facts into the main pokemon.ttl.
+# poke: matches the existing ontology namespace.
+@prefix poke: <https://example.org/pokemon/> .
+@prefix habitat: <https://example.org/pokemon/habitat/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+# Add these vocabulary definitions ONCE to the main ontology:
+poke:Habitat a owl:Class .
+poke:inhabits a owl:ObjectProperty ;
+    rdfs:domain poke:Pokemon ;
+    rdfs:range poke:Habitat .
+
+# Habitat resources (check labels, synonyms and duplicates before merging):
+habitat:AreasOfLimitedRainfall a poke:Habitat ; rdfs:label "areas of limited rainfall" .
+habitat:AridDesert a poke:Habitat ; rdfs:label "arid desert" .
+habitat:AridRegionsWithMinimalRainfall a poke:Habitat ; rdfs:label "arid regions with minimal rainfall" .
+habitat:Burrow a poke:Habitat ; rdfs:label "burrow" .
+habitat:Burrows a poke:Habitat ; rdfs:label "burrows" .
+habitat:DeepAndQuietMountains a poke:Habitat ; rdfs:label "deep and quiet mountains" .
+habitat:DeepBurrows a poke:Habitat ; rdfs:label "deep burrows" .
+habitat:DeepBurrowsInAridAreas a poke:Habitat ; rdfs:label "deep burrows in arid areas" .
+habitat:DeepInTheMountains a poke:Habitat ; rdfs:label "deep in the mountains" .
+habitat:DeepUndergroundAridLocations a poke:Habitat ; rdfs:label "deep underground arid locations" .
+habitat:DeepUndergroundInAridLocations a poke:Habitat ; rdfs:label "deep underground in arid locations" .
+habitat:Desert a poke:Habitat ; rdfs:label "desert" .
+habitat:DesertSand a poke:Habitat ; rdfs:label "desert sand" .
+habitat:DesertsAndAridZones a poke:Habitat ; rdfs:label "deserts and arid zones" .
+habitat:DryAreas a poke:Habitat ; rdfs:label "dry areas" .
+habitat:DrySandyPlaces a poke:Habitat ; rdfs:label "dry, sandy places" .
+habitat:Forests a poke:Habitat ; rdfs:label "forests" .
+habitat:Grass a poke:Habitat ; rdfs:label "grass" .
+habitat:GrassyAreas a poke:Habitat ; rdfs:label "grassy areas" .
+habitat:Ground a poke:Habitat ; rdfs:label "ground" .
+habitat:Nest a poke:Habitat ; rdfs:label "nest" .
+habitat:QuietMountainRetreats a poke:Habitat ; rdfs:label "quiet mountain retreats" .
+habitat:QuietMountains a poke:Habitat ; rdfs:label "quiet mountains" .
+habitat:QuietPlaces a poke:Habitat ; rdfs:label "quiet places" .
+habitat:QuietRemoteMountains a poke:Habitat ; rdfs:label "quiet, remote mountains" .
+habitat:TallGrass a poke:Habitat ; rdfs:label "tall grass" .
+habitat:TreeBranches a poke:Habitat ; rdfs:label "tree branches" .
+habitat:Underground a poke:Habitat ; rdfs:label "underground" .
+
+# Pokémon habitat statements (verbatim evidence in comments):
+# #021 spearow
+# [021-diamond] evidence: searches in grass for prey.
+# [021-pearl] evidence: searches in grass for prey.
+# [021-platinum] evidence: searches in grass for prey.
+poke:Spearow poke:inhabits habitat:Grass .
+
+# #021 spearow
+# [021-red] evidence: Eats bugs in grassy areas.
+# [021-blue] evidence: Eats bugs in grassy areas.
+# [021-leafgreen] evidence: Eats bugs in grassy areas.
+poke:Spearow poke:inhabits habitat:GrassyAreas .
+
+# #021 spearow
+# [021-gold] evidence: flaps its short wings to flush out insects from tall grass.
+# [021-heartgold] evidence: flush out insects from tall grass
+poke:Spearow poke:inhabits habitat:TallGrass .
+
+# #023 ekans
+# [023-silver] evidence: It always hides in grass.
+# qualifier: always
+# [023-diamond] evidence: It sneaks through grass without making a sound and strikes unsuspecting prey from behind.
+# [023-pearl] evidence: It sneaks through grass without making a sound and strikes unsuspecting prey from behind.
+# [023-platinum] evidence: It sneaks through grass without making a sound and strikes unsuspecting prey from behind.
+# [023-soulsilver] evidence: It always hides in grass.
+poke:Ekans poke:inhabits habitat:Grass .
+
+# #023 ekans
+# [023-yellow] evidence: At night, it wraps its long body around tree branches to rest.
+# qualifier: at night
+# [023-lets-go-pikachu] evidence: At night, it wraps its long body around tree branches to rest.
+# qualifier: at night
+# [023-lets-go-eevee] evidence: At night, it wraps its long body around tree branches to rest.
+# qualifier: at night
+# REVIEW qualified statement before enabling:
+# poke:Ekans poke:inhabits habitat:TreeBranches .
+
+# #025 pikachu
+# [025-diamond] evidence: It lives in forests with others.
+# [025-ultra-sun] evidence: Forests where nests of Pikachu live are dangerous, since the trees are so often struck by lightning.
+# [025-lets-go-pikachu] evidence: This forest-dwelling Pokémon stores electricity in its cheeks, so you’ll feel a tingly shock if you touch it.
+# [025-lets-go-eevee] evidence: This forest-dwelling Pokémon stores electricity in its cheeks, so you’ll feel a tingly shock if you touch it.
+poke:Pikachu poke:inhabits habitat:Forests .
+
+# #026 raichu
+# [026-ruby] evidence: Scorched patches of ground will be found near this POKéMON’s nest.
+# [026-omega-ruby] evidence: Scorched patches of ground will be found near this Pokémon’s nest.
+poke:Raichu poke:inhabits habitat:Ground .
+
+# #027 sandshrew
+# [027-ultra-sun] evidence: It lives in areas of limited rainfall.
+poke:Sandshrew poke:inhabits habitat:AreasOfLimitedRainfall .
+
+# #027 sandshrew
+# [027-ruby] evidence: SANDSHREW’s body is configured to absorb water without waste, enabling it to survive in an arid desert.
+poke:Sandshrew poke:inhabits habitat:AridDesert .
+
+# #027 sandshrew
+# [027-diamond] evidence: It lives in arid regions with minimal rainfall.
+# [027-pearl] evidence: It lives in arid regions with minimal rainfall.
+# [027-platinum] evidence: It lives in arid regions with minimal rainfall.
+# [027-black] evidence: It lives in arid regions with minimal rainfall.
+# [027-white] evidence: It lives in arid regions with minimal rainfall.
+poke:Sandshrew poke:inhabits habitat:AridRegionsWithMinimalRainfall .
+
+# #027 sandshrew
+# [027-black-2] evidence: It digs deep burrows to live in.
+# [027-white-2] evidence: It digs deep burrows to live in.
+poke:Sandshrew poke:inhabits habitat:DeepBurrows .
+
+# #027 sandshrew
+# [027-silver] evidence: Disliking water, it lives in deep burrows in arid areas.
+# [027-soulsilver] evidence: Disliking water, it lives in deep burrows in arid areas.
+# [027-y] evidence: Disliking water, it lives in deep burrows in arid areas.
+poke:Sandshrew poke:inhabits habitat:DeepBurrowsInAridAreas .
+
+# #027 sandshrew
+# [027-leafgreen] evidence: Burrows deep underground in arid locations far from water.
+poke:Sandshrew poke:inhabits habitat:DeepUndergroundAridLocations .
+
+# #027 sandshrew
+# [027-red] evidence: Burrows deep underground in arid locations far from water.
+# [027-blue] evidence: Burrows deep underground in arid locations far from water.
+poke:Sandshrew poke:inhabits habitat:DeepUndergroundInAridLocations .
+
+# #027 sandshrew
+# [027-emerald] evidence: Its hide has turned tough and solid as a result of living in the desert.
+poke:Sandshrew poke:inhabits habitat:Desert .
+
+# #027 sandshrew
+# [027-sapphire] evidence: At night, it burrows into the desert sand to sleep.
+# qualifier: at night
+# REVIEW qualified statement before enabling:
+# poke:Sandshrew poke:inhabits habitat:DesertSand .
+
+# #027 sandshrew
+# [027-moon] evidence: It usually makes its home in deserts and arid zones, where rain does not fall.
+# qualifier: usually
+# REVIEW qualified statement before enabling:
+# poke:Sandshrew poke:inhabits habitat:DesertsAndAridZones .
+
+# #027 sandshrew
+# [027-crystal] evidence: It prefers dry, sandy places because it uses the sand to protect itself when threatened.
+poke:Sandshrew poke:inhabits habitat:DrySandyPlaces .
+
+# #027 sandshrew
+# [027-firered] evidence: It burrows and lives underground.
+# [027-x] evidence: It burrows and lives underground.
+# [027-shield] evidence: It burrows into the ground to create its nest.
+poke:Sandshrew poke:inhabits habitat:Underground .
+
+# #028 sandslash
+# [028-sword] evidence: The drier the area Sandslash lives in, the harder and smoother the Pokémon’s spikes will feel when touched.
+poke:Sandslash poke:inhabits habitat:DryAreas .
+
+# #030 nidorina
+# [030-yellow] evidence: When resting deep in its burrow
+# qualifier: when resting
+# [030-lets-go-pikachu] evidence: When resting deep in its burrow, its barbs always retract.
+# qualifier: when resting
+# [030-lets-go-eevee] evidence: When resting deep in its burrow, its barbs always retract.
+poke:Nidorina poke:inhabits habitat:Burrows .
+
+# #031 nidoqueen
+# [031-black] evidence: It will protect the young in its burrow with its life.
+# [031-white] evidence: It will protect the young in its burrow with its life.
+# [031-black-2] evidence: It will protect the young in its burrow with its life.
+# [031-white-2] evidence: It will protect the young in its burrow with its life.
+poke:Nidoqueen poke:inhabits habitat:Burrow .
+
+# #031 nidoqueen
+# [031-diamond] evidence: It will protect the young in its burrow with its life.
+# [031-pearl] evidence: It will protect the young in its burrow with its life.
+# [031-platinum] evidence: It will protect the young in its burrow with its life.
+poke:Nidoqueen poke:inhabits habitat:Burrows .
+
+# #031 nidoqueen
+# [031-soulsilver] evidence: It uses its scaly, rugged body to seal the entrance of its nest and protect its young from predators.
+poke:Nidoqueen poke:inhabits habitat:Nest .
+
+# #035 clefairy
+# [035-emerald] evidence: nestled up against each other in deep and quiet mountains
+poke:Clefairy poke:inhabits habitat:DeepAndQuietMountains .
+
+# #035 clefairy
+# [035-ruby] evidence: When dawn arrives, the tired CLEFAIRY return to their quiet mountain retreats
+# [035-sapphire] evidence: When dawn arrives, the tired CLEFAIRY return to their quiet mountain retreats
+# [035-omega-ruby] evidence: When dawn arrives, the tired Clefairy return to their quiet mountain retreats and go to sleep nestled up against each other.
+# [035-alpha-sapphire] evidence: When dawn arrives, the tired Clefairy return to their quiet mountain retreats and go to sleep nestled up against each other.
+poke:Clefairy poke:inhabits habitat:QuietMountainRetreats .
+
+# #036 clefable
+# [036-sun] evidence: They live quietly in packs deep in the mountains.
+poke:Clefable poke:inhabits habitat:DeepInTheMountains .
+
+# #036 clefable
+# [036-pearl] evidence: It lives on quiet mountains.
+# [036-x] evidence: It lives on quiet mountains.
+poke:Clefable poke:inhabits habitat:QuietMountains .
+
+# #036 clefable
+# [036-gold] evidence: It usually hides in quiet places.
+# qualifier: usually
+# [036-heartgold] evidence: It usually hides in quiet places.
+# qualifier: usually
+# [036-black-2] evidence: Their ears are sensitive enough to hear a pin drop from over a mile away, so they’re usually found in quiet places.
+# qualifier: usually
+# [036-white-2] evidence: Their ears are sensitive enough to hear a pin drop from over a mile away, so they’re usually found in quiet places.
+# qualifier: usually
+# [036-shield] evidence: they’re usually found in quiet places
+# qualifier: usually
+# REVIEW qualified statement before enabling:
+# poke:Clefable poke:inhabits habitat:QuietPlaces .
+
+# #036 clefable
+# [036-crystal] evidence: Said to live in quiet, remote mountains, this type of fairy has a strong aversion to being seen.
+poke:Clefable poke:inhabits habitat:QuietRemoteMountains .

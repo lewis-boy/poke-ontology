@@ -1,0 +1,288 @@
+# PokeChannel: LLM-extracted habitat suggestions — HUMAN REVIEW REQUIRED
+# Paste only reviewed facts into the main pokemon.ttl.
+# poke: matches the existing ontology namespace.
+@prefix poke: <https://example.org/pokemon/> .
+@prefix habitat: <https://example.org/pokemon/habitat/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+# Add these vocabulary definitions ONCE to the main ontology:
+poke:Habitat a owl:Class .
+poke:inhabits a owl:ObjectProperty ;
+    rdfs:domain poke:Pokemon ;
+    rdfs:range poke:Habitat .
+
+# Habitat resources (check labels, synonyms and duplicates before merging):
+habitat:Air a poke:Habitat ; rdfs:label "air" .
+habitat:AreasWhereReedyPlantsGrow a poke:Habitat ; rdfs:label "areas where reedy plants grow" .
+habitat:Beach a poke:Habitat ; rdfs:label "beach" .
+habitat:Beaches a poke:Habitat ; rdfs:label "beaches" .
+habitat:BitterlyColdIce a poke:Habitat ; rdfs:label "bitterly cold ice" .
+habitat:BurrowsDugOnSandyBeaches a poke:Habitat ; rdfs:label "burrows dug on sandy beaches" .
+habitat:BurrowsOnSandyBeaches a poke:Habitat ; rdfs:label "burrows on sandy beaches" .
+habitat:ColdSeas a poke:Habitat ; rdfs:label "cold seas" .
+habitat:DarkCornersOfARoom a poke:Habitat ; rdfs:label "dark corners of a room" .
+habitat:DarkPlaces a poke:Habitat ; rdfs:label "dark places" .
+habitat:Darkness a poke:Habitat ; rdfs:label "darkness" .
+habitat:DeepUnderground a poke:Habitat ; rdfs:label "deep underground" .
+habitat:DirtyTowns a poke:Habitat ; rdfs:label "dirty towns" .
+habitat:Filth a poke:Habitat ; rdfs:label "filth" .
+habitat:FilthyAreas a poke:Habitat ; rdfs:label "filthy areas" .
+habitat:FrigidSeasWithIceFloes a poke:Habitat ; rdfs:label "frigid seas with ice floes" .
+habitat:FrigidWaters a poke:Habitat ; rdfs:label "frigid waters" .
+habitat:Icebergs a poke:Habitat ; rdfs:label "icebergs" .
+habitat:InsideWalls a poke:Habitat ; rdfs:label "inside walls" .
+habitat:NearTheSea a poke:Habitat ; rdfs:label "near the sea" .
+habitat:PeopleSShadowsAtNight a poke:Habitat ; rdfs:label "people’s shadows at night" .
+habitat:PollutedPlaces a poke:Habitat ; rdfs:label "polluted places" .
+habitat:PowerLines a poke:Habitat ; rdfs:label "power lines" .
+habitat:PowerPlants a poke:Habitat ; rdfs:label "power plants" .
+habitat:ReedyPlantAreas a poke:Habitat ; rdfs:label "reedy plant areas" .
+habitat:SeafloorSand a poke:Habitat ; rdfs:label "seafloor sand" .
+habitat:SeasWithHarshTidalCurrents a poke:Habitat ; rdfs:label "seas with harsh tidal currents" .
+habitat:Shadows a poke:Habitat ; rdfs:label "shadows" .
+habitat:ShadowyCornersOfRooms a poke:Habitat ; rdfs:label "shadowy corners of rooms" .
+habitat:ShallowOceanWaters a poke:Habitat ; rdfs:label "shallow ocean waters" .
+habitat:ShallowWaters a poke:Habitat ; rdfs:label "shallow waters" .
+habitat:SludgeFilledAreas a poke:Habitat ; rdfs:label "sludge‑filled areas" .
+habitat:SteelTowers a poke:Habitat ; rdfs:label "steel towers" .
+habitat:UnderHouseEaves a poke:Habitat ; rdfs:label "under house eaves" .
+habitat:UnderTheEavesOfHouses a poke:Habitat ; rdfs:label "under the eaves of houses" .
+habitat:Underground a poke:Habitat ; rdfs:label "underground" .
+habitat:UndergroundTunnels a poke:Habitat ; rdfs:label "underground tunnels" .
+
+# Pokémon habitat statements (verbatim evidence in comments):
+# #081 magnemite
+# [081-red] evidence: Uses anti-gravity to stay suspended.
+# [081-blue] evidence: Uses anti-gravity to stay suspended.
+poke:Magnemite poke:inhabits habitat:Air .
+
+# #081 magnemite
+# [081-ruby] evidence: MAGNEMITE attaches itself to power lines to feed on electricity.
+# [081-omega-ruby] evidence: Magnemite attaches itself to power lines to feed on electricity.
+poke:Magnemite poke:inhabits habitat:PowerLines .
+
+# #081 magnemite
+# [081-sun] evidence: They can be found clinging to the steel towers used to support power lines.
+poke:Magnemite poke:inhabits habitat:SteelTowers .
+
+# #083 farfetchd
+# [083-yellow] evidence: Lives where reedy plants grow.
+poke:Farfetchd poke:inhabits habitat:AreasWhereReedyPlantsGrow .
+
+# #083 farfetchd
+# [083-lets-go-pikachu] evidence: They live where reedy plants grow.
+# [083-lets-go-eevee] evidence: They live where reedy plants grow.
+poke:Farfetchd poke:inhabits habitat:ReedyPlantAreas .
+
+# #086 seel
+# [086-ultra-sun] evidence: It has always been supposed that Seel live only in cold seas.
+# qualifier: supposed
+# [086-ultra-moon] evidence: Thanks to its thick fat, cold seas don’t bother it at all, but it gets tired pretty easily in warm waters.
+poke:Seel poke:inhabits habitat:ColdSeas .
+
+# #086 seel
+# [086-lets-go-pikachu] evidence: Loves freezing-cold conditions. Relishes swimming in a frigid climate of around 14 degrees Fahrenheit.
+# [086-lets-go-eevee] evidence: Loves freezing-cold conditions. Relishes swimming in a frigid climate of around 14 degrees Fahrenheit.
+poke:Seel poke:inhabits habitat:FrigidWaters .
+
+# #086 seel
+# [086-diamond] evidence: A Pokémon that lives on icebergs.
+# [086-pearl] evidence: A Pokémon that lives on icebergs.
+# [086-platinum] evidence: A Pokémon that lives on icebergs.
+# [086-black] evidence: A Pokémon that lives on icebergs.
+# [086-white] evidence: A Pokémon that lives on icebergs.
+# [086-x] evidence: A Pokémon that lives on icebergs.
+poke:Seel poke:inhabits habitat:Icebergs .
+
+# #086 seel
+# [086-silver] evidence: In daytime, it is often found asleep on the seabed in shallow waters.
+# qualifier: In daytime
+# [086-soulsilver] evidence: In daytime, it is often found asleep on the seabed in shallow waters.
+# qualifier: In daytime, often
+# REVIEW qualified statement before enabling:
+# poke:Seel poke:inhabits habitat:ShallowWaters .
+
+# #087 dewgong
+# [087-ultra-moon] evidence: It sunbathes on the beach after meals.
+poke:Dewgong poke:inhabits habitat:Beach .
+
+# #087 dewgong
+# [087-ruby] evidence: DEWGONG loves to snooze on bitterly cold ice
+# [087-sapphire] evidence: DEWGONG loves to snooze on bitterly cold ice
+# [087-emerald] evidence: It loves to snooze on bitterly cold ice
+# [087-omega-ruby] evidence: Dewgong loves to snooze on bitterly cold ice.
+# [087-alpha-sapphire] evidence: Dewgong loves to snooze on bitterly cold ice.
+poke:Dewgong poke:inhabits habitat:BitterlyColdIce .
+
+# #087 dewgong
+# [087-silver] evidence: It loves frigid seas with ice floes.
+poke:Dewgong poke:inhabits habitat:FrigidSeasWithIceFloes .
+
+# #087 dewgong
+# [087-crystal] evidence: It sleeps under shallow ocean waters during the day
+poke:Dewgong poke:inhabits habitat:ShallowOceanWaters .
+
+# #088 grimer
+# [088-diamond] evidence: It appears among filth.
+# [088-pearl] evidence: It appears among filth.
+# [088-platinum] evidence: It appears among filth.
+# [088-black] evidence: It appears among filth.
+# [088-white] evidence: It appears among filth.
+poke:Grimer poke:inhabits habitat:Filth .
+
+# #088 grimer
+# [088-red] evidence: Appears in filthy areas.
+# [088-blue] evidence: Appears in filthy areas.
+# [088-leafgreen] evidence: Appears in filthy areas.
+# [088-y] evidence: Appears in filthy areas.
+poke:Grimer poke:inhabits habitat:FilthyAreas .
+
+# #088 grimer
+# [088-black-2] evidence: these Pokémon now gather in polluted places
+# [088-white-2] evidence: these Pokémon now gather in polluted places
+poke:Grimer poke:inhabits habitat:PollutedPlaces .
+
+# #089 muk
+# [089-alpha-sapphire] evidence: In dirty towns where people think nothing of throwing away litter on the streets, Muk are certain to gather.
+poke:Muk poke:inhabits habitat:DirtyTowns .
+
+# #089 muk
+# [089-x] evidence: They love to gather in smelly areas where sludge accumulates
+poke:Muk poke:inhabits habitat:SludgeFilledAreas .
+
+# #090 shellder
+# [090-ruby] evidence: At night, this POKéMON uses its broad tongue to burrow a hole in the seafloor sand and then sleep in it.
+# qualifier: At night
+# [090-sapphire] evidence: At night, this POKéMON uses its broad tongue to burrow a hole in the seafloor sand and then sleep in it.
+# qualifier: At night
+# [090-emerald] evidence: At night, it burrows a hole in the seafloor with its broad tongue to make a place to sleep.
+# qualifier: At night
+# [090-omega-ruby] evidence: At night, this Pokémon uses its broad tongue to burrow a hole in the seafloor sand and then sleep in it.
+# qualifier: at night
+# [090-alpha-sapphire] evidence: At night, this Pokémon uses its broad tongue to burrow a hole in the seafloor sand and then sleep in it.
+# qualifier: at night
+# REVIEW qualified statement before enabling:
+# poke:Shellder poke:inhabits habitat:SeafloorSand .
+
+# #091 cloyster
+# [091-silver] evidence: CLOYSTER that live in seas with harsh tidal currents grow large, sharp spikes on their shells.
+# [091-soulsilver] evidence: CLOYSTER that live in seas with harsh tidal currents grow large, sharp spikes on their shells.
+# [091-x] evidence: Cloyster that live in seas with harsh tidal currents grow large, sharp spikes on their shells.
+poke:Cloyster poke:inhabits habitat:SeasWithHarshTidalCurrents .
+
+# #092 gastly
+# [092-ruby] evidence: Groups of this POKéMON cluster under the eaves of houses to escape the ravages of wind.
+# [092-sapphire] evidence: Groups of this POKéMON cluster under the eaves of houses to escape the ravages of wind.
+# [092-emerald] evidence: They cluster under the eaves of houses to escape the ravages of wind.
+poke:Gastly poke:inhabits habitat:UnderHouseEaves .
+
+# #092 gastly
+# [092-omega-ruby] evidence: Groups of this Pokémon cluster under the eaves of houses to escape the ravages of wind.
+# [092-alpha-sapphire] evidence: Groups of this Pokémon cluster under the eaves of houses to escape the ravages of wind.
+poke:Gastly poke:inhabits habitat:UnderTheEavesOfHouses .
+
+# #093 haunter
+# [093-black] evidence: It likes to lurk in the dark and tap shoulders with a gaseous hand.
+# [093-white] evidence: It likes to lurk in the dark and tap shoulders with a gaseous hand.
+# [093-black-2] evidence: It likes to lurk in the dark and tap shoulders with a gaseous hand.
+# [093-white-2] evidence: It likes to lurk in the dark and tap shoulders with a gaseous hand.
+poke:Haunter poke:inhabits habitat:DarkPlaces .
+
+# #093 haunter
+# [093-crystal] evidence: It hides in the dark
+# [093-platinum] evidence: It likes to lurk in the dark
+# [093-pearl] evidence: It lurks in darkness for prey.
+# [093-heartgold] evidence: In total darkness, where nothing is visible, HAUNTER lurks, silently stalking its next victim.
+# [093-x] evidence: If you get the feeling of being watched in darkness when nobody is around, Haunter is there.
+# [093-y] evidence: It lurks in darkness for prey.
+# [093-omega-ruby] evidence: If one beckons you while floating in darkness, you must never approach it.
+# [093-alpha-sapphire] evidence: If one beckons you while floating in darkness, you must never approach it.
+# [093-sun] evidence: It strikes at humans from total darkness.
+poke:Haunter poke:inhabits habitat:Darkness .
+
+# #093 haunter
+# [093-diamond] evidence: It lurks inside walls to keep an eye on its foes.
+poke:Haunter poke:inhabits habitat:InsideWalls .
+
+# #094 gengar
+# [094-ultra-moon] evidence: Gengar will lurk in whatever dark corner of a room it can find and wait for its chance to catch its prey.
+# qualifier: will
+# REVIEW qualified statement before enabling:
+# poke:Gengar poke:inhabits habitat:DarkCornersOfARoom .
+
+# #094 gengar
+# [094-black] evidence: floats in darkness
+# [094-white] evidence: floats in darkness
+# [094-black-2] evidence: floats in darkness
+# [094-white-2] evidence: floats in darkness
+poke:Gengar poke:inhabits habitat:Darkness .
+
+# #094 gengar
+# [094-y] evidence: Hiding in people’s shadows at night, it absorbs their heat.
+poke:Gengar poke:inhabits habitat:PeopleSShadowsAtNight .
+
+# #094 gengar
+# [094-diamond] evidence: It hides in shadows.
+# [094-x] evidence: It hides in shadows.
+poke:Gengar poke:inhabits habitat:Shadows .
+
+# #094 gengar
+# [094-pearl] evidence: Lurking in the shadowy corners of rooms, it awaits chances to steal its prey’s life force.
+poke:Gengar poke:inhabits habitat:ShadowyCornersOfRooms .
+
+# #095 onix
+# [095-legends-arceus] evidence: Tremors shake the earth above as it burrows deep beneath the ground, feeding on boulders as it goes.
+poke:Onix poke:inhabits habitat:DeepUnderground .
+
+# #095 onix
+# [095-firered] evidence: It usually lives underground.
+# qualifier: usually
+# [095-diamond] evidence: When it travels underground, it causes rumbling and tremors.
+# [095-pearl] evidence: It squirms through the ground using its long and rugged body. It always eats while burrowing.
+# [095-platinum] evidence: It burrows through the ground at a speed of 50 mph while feeding on large boulders.
+# [095-heartgold] evidence: It twists and squirms through the ground. The thunderous roar of its tunneling echoes a long way.
+# [095-sword] evidence: As it digs through the ground, it absorbs many hard objects.
+# [095-shield] evidence: It rapidly bores through the ground at 50 mph by squirming and twisting its massive, rugged body.
+poke:Onix poke:inhabits habitat:Underground .
+
+# #095 onix
+# [095-black] evidence: It burrows through the ground at a speed of 50 mph while feeding on large boulders.
+# [095-white] evidence: It burrows through the ground at a speed of 50 mph while feeding on large boulders.
+# [095-black-2] evidence: Opening its large mouth, it ingests massive amounts of soil and creates long tunnels.
+# [095-white-2] evidence: Opening its large mouth, it ingests massive amounts of soil and creates long tunnels.
+# [095-lets-go-eevee] evidence: Burrows at high speed in search of food.
+poke:Onix poke:inhabits habitat:UndergroundTunnels .
+
+# #098 krabby
+# [098-ruby] evidence: KRABBY live on beaches, burrowed inside holes dug into the sand.
+# [098-sapphire] evidence: KRABBY live on beaches, burrowed inside holes dug into the sand.
+# [098-emerald] evidence: KRABBY live in holes dug into beaches.
+# [098-omega-ruby] evidence: Krabby live on beaches, burrowed inside holes dug into the sand.
+# [098-alpha-sapphire] evidence: Krabby live on beaches, burrowed inside holes dug into the sand.
+poke:Krabby poke:inhabits habitat:Beaches .
+
+# #098 krabby
+# [098-black] evidence: It lives in burrows dug on sandy beaches.
+# [098-white] evidence: It lives in burrows dug on sandy beaches.
+# [098-black-2] evidence: It lives in burrows dug on sandy beaches.
+# [098-white-2] evidence: It lives in burrows dug on sandy beaches.
+poke:Krabby poke:inhabits habitat:BurrowsDugOnSandyBeaches .
+
+# #098 krabby
+# [098-diamond] evidence: It lives in burrows dug on sandy beaches.
+# [098-pearl] evidence: It lives in burrows dug on sandy beaches.
+# [098-platinum] evidence: It lives in burrows dug on sandy beaches.
+poke:Krabby poke:inhabits habitat:BurrowsOnSandyBeaches .
+
+# #098 krabby
+# [098-y] evidence: It can be found near the sea.
+# [098-sword] evidence: It can be found near the sea.
+poke:Krabby poke:inhabits habitat:NearTheSea .
+
+# #100 voltorb
+# [100-red] evidence: Usually found in power plants.
+# [100-blue] evidence: Usually found in power plants.
+# [100-y] evidence: Usually found in power plants.
+# qualifier: usually
+poke:Voltorb poke:inhabits habitat:PowerPlants .

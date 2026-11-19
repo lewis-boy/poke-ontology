@@ -1,0 +1,145 @@
+# PokeChannel: LLM-extracted habitat suggestions — HUMAN REVIEW REQUIRED
+# Paste only reviewed facts into the main pokemon.ttl.
+# poke: matches the existing ontology namespace.
+@prefix poke: <https://example.org/pokemon/> .
+@prefix habitat: <https://example.org/pokemon/habitat/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+# Add these vocabulary definitions ONCE to the main ontology:
+poke:Habitat a owl:Class .
+poke:inhabits a owl:ObjectProperty ;
+    rdfs:domain poke:Pokemon ;
+    rdfs:range poke:Habitat .
+
+# Habitat resources (check labels, synonyms and duplicates before merging):
+habitat:BodiesOfRapidlyFlowingWater a poke:Habitat ; rdfs:label "bodies of rapidly flowing water" .
+habitat:FloorsOfBodiesOfWater a poke:Habitat ; rdfs:label "floors of bodies of water" .
+habitat:Island a poke:Habitat ; rdfs:label "island" .
+habitat:PristineOceansAndLakes a poke:Habitat ; rdfs:label "pristine oceans and lakes" .
+habitat:RemoteIsland a poke:Habitat ; rdfs:label "remote island" .
+habitat:Sea a poke:Habitat ; rdfs:label "sea" .
+habitat:SeasAndLakes a poke:Habitat ; rdfs:label "seas and lakes" .
+habitat:SnowyMountains a poke:Habitat ; rdfs:label "snowy mountains" .
+habitat:TheSea a poke:Habitat ; rdfs:label "the sea" .
+habitat:TheSkies a poke:Habitat ; rdfs:label "the skies" .
+habitat:Thunderclouds a poke:Habitat ; rdfs:label "thunderclouds" .
+habitat:Underwater a poke:Habitat ; rdfs:label "underwater" .
+habitat:WarmSeas a poke:Habitat ; rdfs:label "warm seas" .
+habitat:Water a poke:Habitat ; rdfs:label "water" .
+
+# Pokémon habitat statements (verbatim evidence in comments):
+# #141 kabutops
+# [141-shield] evidence: Inhabited warm seas
+poke:Kabutops poke:inhabits habitat:WarmSeas .
+
+# #141 kabutops
+# [141-omega-ruby] evidence: Kabutops swam underwater to hunt for its prey in ancient times. The Pokémon was apparently evolving from being a water dweller to living on land as evident from the beginnings of change in its gills and legs.
+# qualifier: in ancient times
+# [141-alpha-sapphire] evidence: Kabutops swam underwater to hunt for its prey in ancient times. The Pokémon was apparently evolving from being a water dweller to living on land as evident from the beginnings of change in its gills and legs.
+# qualifier: in ancient times
+# REVIEW qualified statement before enabling:
+# poke:Kabutops poke:inhabits habitat:Water .
+
+# #142 aerodactyl
+# [142-diamond] evidence: A Pokémon that roamed the skies in the dinosaur era.
+# [142-pearl] evidence: A Pokémon that roamed the skies in the dinosaur era.
+# [142-platinum] evidence: A Pokémon that roamed the skies in the dinosaur era.
+poke:Aerodactyl poke:inhabits habitat:TheSkies .
+
+# #144 articuno
+# [144-shield] evidence: Articuno is said to live in snowy mountains riddled with permafrost.
+poke:Articuno poke:inhabits habitat:SnowyMountains .
+
+# #145 zapdos
+# [145-ruby] evidence: It usually lives in thunderclouds.
+# qualifier: usually
+# [145-sapphire] evidence: It usually lives in thunderclouds.
+# qualifier: usually
+# [145-emerald] evidence: It usually lives in thunderclouds.
+# qualifier: usually
+# [145-diamond] evidence: A legendary Pokémon that is said to live in thunderclouds.
+# qualifier: said to
+# [145-pearl] evidence: A legendary Pokémon that is said to live in thunderclouds.
+# qualifier: said to
+# [145-platinum] evidence: A legendary Pokémon that is said to live in thunderclouds.
+# qualifier: said to
+# [145-soulsilver] evidence: This legendary bird Pokémon is said to appear only when a thundercloud parts into two halves.
+# [145-black] evidence: A legendary Pokémon that is said to live in thunderclouds. It freely controls lightning bolts.
+# [145-white] evidence: A legendary Pokémon that is said to live in thunderclouds. It freely controls lightning bolts.
+# [145-black-2] evidence: A legendary Pokémon that is said to live in thunderclouds. It freely controls lightning bolts.
+# [145-white-2] evidence: A legendary Pokémon that is said to live in thunderclouds. It freely controls lightning bolts.
+# [145-y] evidence: A legendary Pokémon that is said to live in thunderclouds.
+# qualifier: said to
+# [145-omega-ruby] evidence: It usually lives in thunderclouds.
+# qualifier: usually
+# [145-alpha-sapphire] evidence: It usually lives in thunderclouds.
+# qualifier: usually
+poke:Zapdos poke:inhabits habitat:Thunderclouds .
+
+# #147 dratini
+# [147-sword] evidence: Dratini dwells near bodies of rapidly flowing water, such as the plunge pools of waterfalls.
+poke:Dratini poke:inhabits habitat:BodiesOfRapidlyFlowingWater .
+
+# #147 dratini
+# [147-ultra-sun] evidence: It’s still weak, so it lurks on the floor of bodies of water, eating whatever food sinks down and living a quiet life.
+poke:Dratini poke:inhabits habitat:FloorsOfBodiesOfWater .
+
+# #147 dratini
+# [147-red] evidence: Long considered a mythical POKéMON until recently when a small colony was found living underwater.
+# [147-blue] evidence: Long considered a mythical POKéMON until recently when a small colony was found living underwater.
+# [147-leafgreen] evidence: a small colony was found living underwater
+poke:Dratini poke:inhabits habitat:Underwater .
+
+# #148 dragonair
+# [148-sword] evidence: This Pokémon lives in pristine oceans and lakes.
+poke:Dragonair poke:inhabits habitat:PristineOceansAndLakes .
+
+# #148 dragonair
+# [148-firered] evidence: It is said to live in seas and lakes.
+# qualifier: It is said to
+# [148-diamond] evidence: It is said to live in seas and lakes.
+# [148-pearl] evidence: It is said to live in seas and lakes.
+# [148-platinum] evidence: It is said to live in seas and lakes.
+# [148-black] evidence: It is said to live in seas and lakes.
+# qualifier: is said to
+# [148-white] evidence: It is said to live in seas and lakes.
+# qualifier: is said to
+# [148-black-2] evidence: It is said to live in seas and lakes.
+# qualifier: is said to
+# [148-white-2] evidence: It is said to live in seas and lakes.
+# qualifier: is said to
+poke:Dragonair poke:inhabits habitat:SeasAndLakes .
+
+# #149 dragonite
+# [149-crystal] evidence: Only they live there.
+poke:Dragonite poke:inhabits habitat:Island .
+
+# #149 dragonite
+# [149-sun] evidence: a remote island—a paradise occupied solely by Dragonite
+poke:Dragonite poke:inhabits habitat:RemoteIsland .
+
+# #149 dragonite
+# [149-red] evidence: An extremely rarely seen marine POKéMON.
+# [149-blue] evidence: An extremely rarely seen marine POKéMON.
+# [149-diamond] evidence: It is said to make its home somewhere in the sea.
+# qualifier: It is said to
+# [149-pearl] evidence: It is said to make its home somewhere in the sea.
+# qualifier: It is said to
+# [149-platinum] evidence: It is said to make its home somewhere in the sea.
+# qualifier: It is said to
+poke:Dragonite poke:inhabits habitat:Sea .
+
+# #149 dragonite
+# [149-black] evidence: It is said to make its home somewhere in the sea.
+# qualifier: it is said to
+# [149-white] evidence: It is said to make its home somewhere in the sea.
+# qualifier: it is said to
+# [149-black-2] evidence: It is said to make its home somewhere in the sea.
+# qualifier: it is said to
+# [149-white-2] evidence: It is said to make its home somewhere in the sea.
+# qualifier: it is said to
+# [149-y] evidence: It is said to make its home somewhere in the sea.
+# qualifier: said
+# REVIEW qualified statement before enabling:
+# poke:Dragonite poke:inhabits habitat:TheSea .

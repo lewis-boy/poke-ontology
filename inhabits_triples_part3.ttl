@@ -1,0 +1,335 @@
+# PokeChannel: LLM-extracted habitat suggestions — HUMAN REVIEW REQUIRED
+# Paste only reviewed facts into the main pokemon.ttl.
+# poke: matches the existing ontology namespace.
+@prefix poke: <https://example.org/pokemon/> .
+@prefix habitat: <https://example.org/pokemon/habitat/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+# Add these vocabulary definitions ONCE to the main ontology:
+poke:Habitat a owl:Class .
+poke:inhabits a owl:ObjectProperty ;
+    rdfs:domain poke:Pokemon ;
+    rdfs:range poke:Habitat .
+
+# Habitat resources (check labels, synonyms and duplicates before merging):
+habitat:Caves a poke:Habitat ; rdfs:label "caves" .
+habitat:City a poke:Habitat ; rdfs:label "city" .
+habitat:ColdUnderground a poke:Habitat ; rdfs:label "cold underground" .
+habitat:DampPlaces a poke:Habitat ; rdfs:label "damp places" .
+habitat:DarkDampPlaces a poke:Habitat ; rdfs:label "dark, damp places" .
+habitat:DarkSpot a poke:Habitat ; rdfs:label "dark spot" .
+habitat:Darkness a poke:Habitat ; rdfs:label "darkness" .
+habitat:DeepUnderground a poke:Habitat ; rdfs:label "deep underground" .
+habitat:DeepUndergroundSoil a poke:Habitat ; rdfs:label "deep underground soil" .
+habitat:Forest a poke:Habitat ; rdfs:label "forest" .
+habitat:ForestsAndCaves a poke:Habitat ; rdfs:label "forests and caves" .
+habitat:GloomyCaves a poke:Habitat ; rdfs:label "gloomy caves" .
+habitat:Ground a poke:Habitat ; rdfs:label "ground" .
+habitat:HoleInATree a poke:Habitat ; rdfs:label "hole in a tree" .
+habitat:HumidForests a poke:Habitat ; rdfs:label "humid forests" .
+habitat:Lakes a poke:Habitat ; rdfs:label "lakes" .
+habitat:Lakeshores a poke:Habitat ; rdfs:label "lakeshores" .
+habitat:LargeTrees a poke:Habitat ; rdfs:label "large trees" .
+habitat:NightSkies a poke:Habitat ; rdfs:label "night skies" .
+habitat:OldBuildingsAndCaves a poke:Habitat ; rdfs:label "old buildings and caves" .
+habitat:PerpetuallyDarkPlaces a poke:Habitat ; rdfs:label "perpetually dark places" .
+habitat:RootsOfLargeTrees a poke:Habitat ; rdfs:label "roots of large trees" .
+habitat:ShadowsOfTallTrees a poke:Habitat ; rdfs:label "shadows of tall trees" .
+habitat:ShallowGround a poke:Habitat ; rdfs:label "shallow ground" .
+habitat:Soil a poke:Habitat ; rdfs:label "soil" .
+habitat:Streets a poke:Habitat ; rdfs:label "streets" .
+habitat:TreeRoots a poke:Habitat ; rdfs:label "tree roots" .
+habitat:Trees a poke:Habitat ; rdfs:label "trees" .
+habitat:TreetopColonies a poke:Habitat ; rdfs:label "treetop colonies" .
+habitat:UnderTheEavesOfOldHouses a poke:Habitat ; rdfs:label "under the eaves of old houses" .
+habitat:Underground a poke:Habitat ; rdfs:label "underground" .
+habitat:UndergroundTunnels a poke:Habitat ; rdfs:label "underground tunnels" .
+habitat:VolcanicAreas a poke:Habitat ; rdfs:label "volcanic areas" .
+habitat:Water a poke:Habitat ; rdfs:label "water" .
+habitat:Waterways a poke:Habitat ; rdfs:label "waterways" .
+
+# Pokémon habitat statements (verbatim evidence in comments):
+# #041 zubat
+# [041-sapphire] evidence: During the daytime, it stays in caves or under the eaves of old houses, sleeping while hanging upside down.
+# qualifier: During the daytime
+# [041-alpha-sapphire] evidence: During the daytime, it stays in caves or under the eaves of old houses, sleeping while hanging upside down.
+# [041-sun] evidence: It sleeps in caves during the day.
+# [041-shield] evidence: Zubat live in caves, down where the sun’s light won’t reach.
+poke:Zubat poke:inhabits habitat:Caves .
+
+# #041 zubat
+# [041-ruby] evidence: ZUBAT remains quietly unmoving in a dark spot during the bright daylight hours.
+# qualifier: during the bright daylight hours
+# [041-omega-ruby] evidence: Zubat remains quietly unmoving in a dark spot during the bright daylight hours.
+poke:Zubat poke:inhabits habitat:DarkSpot .
+
+# #041 zubat
+# [041-pearl] evidence: Disliking sunlight, it sleeps deep in forests and caves until sundown.
+poke:Zubat poke:inhabits habitat:ForestsAndCaves .
+
+# #041 zubat
+# [041-legends-arceus] evidence: Makes its home in gloomy caves.
+poke:Zubat poke:inhabits habitat:GloomyCaves .
+
+# #041 zubat
+# [041-crystal] evidence: During the day, it gathers with others and hangs from the ceilings of old buildings and caves.
+# qualifier: During the day
+# REVIEW qualified statement before enabling:
+# poke:Zubat poke:inhabits habitat:OldBuildingsAndCaves .
+
+# #041 zubat
+# [041-red] evidence: Forms colonies in perpetually dark places.
+# [041-blue] evidence: Forms colonies in perpetually dark places.
+# [041-leafgreen] evidence: It forms colonies in perpetually dark places and uses ultrasonic waves to identify and approach targets.
+poke:Zubat poke:inhabits habitat:PerpetuallyDarkPlaces .
+
+# #041 zubat
+# [041-sapphire] evidence: During the daytime, it stays in caves or under the eaves of old houses, sleeping while hanging upside down.
+# qualifier: During the daytime
+# [041-alpha-sapphire] evidence: During the daytime, it stays in caves or under the eaves of old houses, sleeping while hanging upside down.
+poke:Zubat poke:inhabits habitat:UnderTheEavesOfOldHouses .
+
+# #042 golbat
+# [042-emerald] evidence: flits about in darkness
+poke:Golbat poke:inhabits habitat:Darkness .
+
+# #042 golbat
+# [042-ruby] evidence: flits around in the night skies
+# [042-omega-ruby] evidence: This Pokémon flits around in the night skies, seeking fresh blood.
+poke:Golbat poke:inhabits habitat:NightSkies .
+
+# #043 oddish
+# [043-crystal] evidence: During the day, it stays in the cold underground to avoid the sun.
+# qualifier: During the day
+# [043-x] evidence: During the day, it stays in the cold underground to avoid the sun.
+# qualifier: During the day
+# [043-shield] evidence: During the day, it stays in the cold underground
+# qualifier: During the day
+# REVIEW qualified statement before enabling:
+# poke:Oddish poke:inhabits habitat:ColdUnderground .
+
+# #043 oddish
+# [043-red] evidence: During the day, it keeps its face buried in the ground.
+# qualifier: During the day
+# [043-blue] evidence: During the day, it keeps its face buried in the ground.
+# qualifier: During the day
+# [043-emerald] evidence: During the daytime, it buries itself in the ground, leaving only its leaves exposed to avoid detection by its enemies.
+# qualifier: During the daytime
+# [043-leafgreen] evidence: During the day, it keeps its face buried in the ground.
+# qualifier: during the day
+# [043-diamond] evidence: It often plants its root feet in the ground during the day
+# qualifier: during the day
+# [043-pearl] evidence: It often plants its root feet in the ground during the day
+# qualifier: during the day
+# [043-platinum] evidence: It often plants its root feet in the ground during the day
+# qualifier: during the day
+# [043-black] evidence: It often plants its root feet in the ground during the day
+# qualifier: often
+# [043-white] evidence: It often plants its root feet in the ground during the day
+# qualifier: often
+# [043-black-2] evidence: It often plants its root feet in the ground during the day
+# qualifier: often
+# [043-white-2] evidence: It often plants its root feet in the ground during the day
+# qualifier: often
+# [043-lets-go-eevee] evidence: If you try to yank it out of the ground
+poke:Oddish poke:inhabits habitat:Ground .
+
+# #043 oddish
+# [043-ruby] evidence: During the daytime, ODDISH buries itself in soil to absorb nutrients from the ground using its entire body.
+# qualifier: During the daytime
+# [043-omega-ruby] evidence: During the daytime, Oddish buries itself in soil to absorb nutrients from the ground using its entire body.
+# qualifier: During the daytime
+# REVIEW qualified statement before enabling:
+# poke:Oddish poke:inhabits habitat:Soil .
+
+# #043 oddish
+# [043-gold] evidence: In the day, it stays quietly underground.
+# qualifier: In the day
+# [043-heartgold] evidence: In the day, it stays quietly underground.
+# qualifier: in the day
+# REVIEW qualified statement before enabling:
+# poke:Oddish poke:inhabits habitat:Underground .
+
+# #046 paras
+# [046-legends-arceus] evidence: Sometimes seen at the foot of trees in humid forests.
+# qualifier: Sometimes
+# REVIEW qualified statement before enabling:
+# poke:Paras poke:inhabits habitat:HumidForests .
+
+# #046 paras
+# [046-leafgreen] evidence: Burrows to suck tree roots.
+poke:Paras poke:inhabits habitat:TreeRoots .
+
+# #046 paras
+# [046-red] evidence: Burrows to suck tree roots.
+# [046-blue] evidence: Burrows to suck tree roots.
+# [046-yellow] evidence: Burrows under the ground to gnaw on tree roots.
+# [046-y] evidence: Burrows under the ground
+# [046-lets-go-pikachu] evidence: Burrows under the ground to gnaw on tree roots.
+# [046-lets-go-eevee] evidence: Burrows under the ground to gnaw on tree roots.
+poke:Paras poke:inhabits habitat:Underground .
+
+# #047 parasect
+# [047-red] evidence: Prefers damp places.
+# qualifier: Prefers
+# [047-blue] evidence: Prefers damp places.
+# qualifier: Prefers
+# [047-leafgreen] evidence: Prefers damp places.
+poke:Parasect poke:inhabits habitat:DampPlaces .
+
+# #047 parasect
+# [047-gold] evidence: stays mostly in dark, damp places
+# qualifier: mostly
+# [047-heartgold] evidence: It stays mostly in dark, damp places, the preference not of the bug, but of the big mushroom on its back.
+# qualifier: mostly
+# REVIEW qualified statement before enabling:
+# poke:Parasect poke:inhabits habitat:DarkDampPlaces .
+
+# #047 parasect
+# [047-legends-arceus] evidence: Mushroom-lacking specimens of this Pokémon lie unmoving in the forest
+poke:Parasect poke:inhabits habitat:Forest .
+
+# #047 parasect
+# [047-ruby] evidence: PARASECT is known to infest large trees en masse and drain nutrients from the lower trunk and roots.
+# [047-sapphire] evidence: PARASECT is known to infest large trees en masse and drain nutrients from the lower trunk and roots.
+# [047-omega-ruby] evidence: Parasect is known to infest large trees en masse and drain nutrients from the lower trunk and roots.
+# [047-alpha-sapphire] evidence: Parasect is known to infest large trees en masse and drain nutrients from the lower trunk and roots.
+poke:Parasect poke:inhabits habitat:LargeTrees .
+
+# #047 parasect
+# [047-emerald] evidence: PARASECT are known to infest the roots of large trees en masse and drain nutrients.
+poke:Parasect poke:inhabits habitat:RootsOfLargeTrees .
+
+# #048 venonat
+# [048-crystal] evidence: The small bugs it eats appear only at night, so it sleeps in a hole in a tree until night falls.
+# qualifier: until night falls
+# REVIEW qualified statement before enabling:
+# poke:Venonat poke:inhabits habitat:HoleInATree .
+
+# #048 venonat
+# [048-red] evidence: Lives in the shadows of tall trees where it eats insects.
+# [048-blue] evidence: Lives in the shadows of tall trees where it eats insects.
+# [048-leafgreen] evidence: Lives in the shadows of tall trees where it eats bugs.
+# [048-y] evidence: Lives in the shadows of tall trees where it eats bugs.
+poke:Venonat poke:inhabits habitat:ShadowsOfTallTrees .
+
+# #050 diglett
+# [050-firered] evidence: It burrows through the ground at a shallow depth.
+poke:Diglett poke:inhabits habitat:Ground .
+
+# #050 diglett
+# [050-shield] evidence: It burrows through the ground at a shallow depth.
+poke:Diglett poke:inhabits habitat:ShallowGround .
+
+# #050 diglett
+# [050-ruby] evidence: wherever this POKéMON burrows, the soil is left perfectly tilled for planting crops.
+# [050-sapphire] evidence: wherever this POKéMON burrows, the soil is left perfectly tilled for planting crops.
+# [050-emerald] evidence: wherever they burrow, the soil is left perfectly tilled for growing delicious crops.
+# [050-omega-ruby] evidence: wherever this Pokémon burrows, the soil is left perfectly tilled
+# [050-alpha-sapphire] evidence: wherever this Pokémon burrows, the soil is left perfectly tilled
+# [050-moon] evidence: its droppings enrich the soil it lives in.
+poke:Diglett poke:inhabits habitat:Soil .
+
+# #050 diglett
+# [050-red] evidence: Lives about one yard underground where it feeds on plant roots.
+# [050-blue] evidence: Lives about one yard underground where it feeds on plant roots.
+# [050-yellow] evidence: It spends most of its time underground, though it may pop up in caves.
+# [050-crystal] evidence: It digs under­ ground and chews on tree roots, sticking its head out only when the sun isn't bright.
+# [050-leafgreen] evidence: Lives about one yard underground where it feeds on plant roots.
+# [050-diamond] evidence: A Pokémon that lives underground.
+# [050-pearl] evidence: A Pokémon that lives underground.
+# [050-platinum] evidence: A Pokémon that lives underground.
+# [050-black] evidence: A Pokémon that lives underground.
+# [050-white] evidence: A Pokémon that lives underground.
+# [050-black-2] evidence: A Pokémon that lives underground.
+# [050-white-2] evidence: A Pokémon that lives underground.
+# [050-x] evidence: Lives about one yard underground
+# [050-sun] evidence: It chews on plant roots underground
+# [050-lets-go-pikachu] evidence: It spends most of its time underground, though it may pop up in caves.
+# [050-lets-go-eevee] evidence: It spends most of its time underground, though it may pop up in caves.
+poke:Diglett poke:inhabits habitat:Underground .
+
+# #051 dugtrio
+# [051-crystal] evidence: These DIGLETT triplets dig over 60 miles below sea level.
+poke:Dugtrio poke:inhabits habitat:DeepUnderground .
+
+# #051 dugtrio
+# [051-leafgreen] evidence: A team of DIGLETT triplets. It triggers huge earthquakes by burrowing 60 miles underground.
+# [051-diamond] evidence: Its three heads move alternately, driving it through tough soil to depths of over 60 miles.
+# [051-pearl] evidence: Its three heads move alternately, driving it through tough soil to depths of over 60 miles.
+# [051-platinum] evidence: Its three heads move alternately, driving it through tough soil to depths of over 60 miles.
+# [051-heartgold] evidence: Its three heads bob separately up and down to loosen the soil nearby, making it easier for it to burrow.
+poke:Dugtrio poke:inhabits habitat:DeepUndergroundSoil .
+
+# #051 dugtrio
+# [051-red] evidence: A team of DIGLETT triplets. It triggers huge earthquakes by burrowing 60 miles underground.
+# [051-blue] evidence: A team of DIGLETT triplets. It triggers huge earthquakes by burrowing 60 miles underground.
+# [051-yellow] evidence: A team of triplets that can burrow over 60 MPH. Due to this, some people think it's an earthquake.
+# [051-gold] evidence: Its three heads bob separately up and down to loosen the soil nearby, making it easier for it to burrow.
+# [051-sword] evidence: A team of Diglett triplets. It triggers huge earthquakes by burrowing 60 miles underground.
+# [051-shield] evidence: These Diglett triplets dig over 60 miles below sea level. No one knows what it’s like underground.
+poke:Dugtrio poke:inhabits habitat:Underground .
+
+# #051 dugtrio
+# [051-omega-ruby] evidence: They work cooperatively to burrow endlessly.
+# [051-alpha-sapphire] evidence: They work cooperatively to burrow endlessly.
+# [051-sun] evidence: It’s the power of teamwork that enables this Pokémon to dig to a depth of 60 miles.
+poke:Dugtrio poke:inhabits habitat:UndergroundTunnels .
+
+# #052 meowth
+# [052-sun] evidence: At night, it wanders the city in search of loose change.
+# qualifier: at night
+# REVIEW qualified statement before enabling:
+# poke:Meowth poke:inhabits habitat:City .
+
+# #052 meowth
+# [052-red] evidence: Wanders the streets on a nightly basis to look for dropped loose change.
+# qualifier: on a nightly basis
+# [052-blue] evidence: Wanders the streets on a nightly basis to look for dropped loose change.
+# qualifier: on a nightly basis
+# [052-y] evidence: It wanders the streets on a nightly basis to look for dropped loose change.
+# qualifier: on a nightly basis
+# REVIEW qualified statement before enabling:
+# poke:Meowth poke:inhabits habitat:Streets .
+
+# #055 golduck
+# [055-diamond] evidence: A Pokémon that lives in lakes.
+# [055-moon] evidence: It swims along the banks of lakes and catches fish Pokémon.
+# [055-lets-go-pikachu] evidence: Its long, slim limbs end in broad flippers. They are used for swimming gracefully in lakes.
+# [055-lets-go-eevee] evidence: Its long, slim limbs end in broad flippers. They are used for swimming gracefully in lakes.
+poke:Golduck poke:inhabits habitat:Lakes .
+
+# #055 golduck
+# [055-leafgreen] evidence: Often seen swimming elegantly by lakeshores.
+poke:Golduck poke:inhabits habitat:Lakeshores .
+
+# #055 golduck
+# [055-silver] evidence: It appears by waterways at dusk.
+# qualifier: at dusk
+# REVIEW qualified statement before enabling:
+# poke:Golduck poke:inhabits habitat:Waterways .
+
+# #056 mankey
+# [056-lets-go-pikachu] evidence: An agile Pokémon that lives in trees.
+# [056-lets-go-eevee] evidence: An agile Pokémon that lives in trees.
+poke:Mankey poke:inhabits habitat:Trees .
+
+# #056 mankey
+# [056-diamond] evidence: It lives in treetop colonies.
+# [056-pearl] evidence: It lives in treetop colonies.
+# [056-platinum] evidence: It lives in treetop colonies.
+# [056-black] evidence: It lives in treetop colonies.
+# [056-white] evidence: It lives in treetop colonies.
+# [056-black-2] evidence: It lives in treetop colonies.
+# [056-white-2] evidence: It lives in treetop colonies.
+# [056-y] evidence: It lives in treetop colonies.
+poke:Mankey poke:inhabits habitat:TreetopColonies .
+
+# #058 growlithe
+# [058-legends-arceus] evidence: volcanic activity in its habitat
+poke:Growlithe poke:inhabits habitat:VolcanicAreas .
+
+# #060 poliwag
+# [060-gold] evidence: Because it is in­ ept at walking on its newly grown legs, it always swims around in water.
+poke:Poliwag poke:inhabits habitat:Water .

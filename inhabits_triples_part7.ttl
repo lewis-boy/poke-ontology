@@ -1,0 +1,228 @@
+# PokeChannel: LLM-extracted habitat suggestions — HUMAN REVIEW REQUIRED
+# Paste only reviewed facts into the main pokemon.ttl.
+# poke: matches the existing ontology namespace.
+@prefix poke: <https://example.org/pokemon/> .
+@prefix habitat: <https://example.org/pokemon/habitat/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+# Add these vocabulary definitions ONCE to the main ontology:
+poke:Habitat a owl:Class .
+poke:inhabits a owl:ObjectProperty ;
+    rdfs:domain poke:Pokemon ;
+    rdfs:range poke:Habitat .
+
+# Habitat resources (check labels, synonyms and duplicates before merging):
+habitat:AncientSeas a poke:Habitat ; rdfs:label "ancient seas" .
+habitat:AnyBodyOfWater a poke:Habitat ; rdfs:label "any body of water" .
+habitat:Beaches a poke:Habitat ; rdfs:label "beaches" .
+habitat:Burrows a poke:Habitat ; rdfs:label "burrows" .
+habitat:CloseToWater a poke:Habitat ; rdfs:label "close to water" .
+habitat:Cyberspace a poke:Habitat ; rdfs:label "cyberspace" .
+habitat:DeepMountains a poke:Habitat ; rdfs:label "deep mountains" .
+habitat:ElectronicSpace a poke:Habitat ; rdfs:label "electronic space" .
+habitat:Flames a poke:Habitat ; rdfs:label "flames" .
+habitat:Forests a poke:Habitat ; rdfs:label "forests" .
+habitat:HarshEnvironments a poke:Habitat ; rdfs:label "harsh environments" .
+habitat:Lakes a poke:Habitat ; rdfs:label "lakes" .
+habitat:Leafage a poke:Habitat ; rdfs:label "leafage" .
+habitat:MouthOfAVolcano a poke:Habitat ; rdfs:label "mouth of a volcano" .
+habitat:NearPowerPlants a poke:Habitat ; rdfs:label "near power plants" .
+habitat:OceanFloor a poke:Habitat ; rdfs:label "ocean floor" .
+habitat:PowerPlants a poke:Habitat ; rdfs:label "power plants" .
+habitat:PrimordialSea a poke:Habitat ; rdfs:label "primordial sea" .
+habitat:Rivers a poke:Habitat ; rdfs:label "rivers" .
+habitat:SeaFloor a poke:Habitat ; rdfs:label "sea floor" .
+habitat:SeaSurface a poke:Habitat ; rdfs:label "sea surface" .
+habitat:Seas a poke:Habitat ; rdfs:label "seas" .
+habitat:SeasOfAntiquity a poke:Habitat ; rdfs:label "seas of antiquity" .
+habitat:ShallowPuddles a poke:Habitat ; rdfs:label "shallow puddles" .
+habitat:SpoutOfAVolcano a poke:Habitat ; rdfs:label "spout of a volcano" .
+habitat:Underground a poke:Habitat ; rdfs:label "underground" .
+habitat:Underwater a poke:Habitat ; rdfs:label "underwater" .
+habitat:WarmPlaces a poke:Habitat ; rdfs:label "warm places" .
+habitat:WaterPools a poke:Habitat ; rdfs:label "water pools" .
+habitat:WatersAllOverTheWorld a poke:Habitat ; rdfs:label "waters all over the world" .
+
+# Pokémon habitat statements (verbatim evidence in comments):
+# #123 scyther
+# [123-moon] evidence: .
+# qualifier: while young
+# REVIEW qualified statement before enabling:
+# poke:Scyther poke:inhabits habitat:DeepMountains .
+
+# #123 scyther
+# [123-shield] evidence: If you come across an area in a forest where a lot of the trees have been cut down, what you’ve found is a Scyther’s territory.
+# qualifier: If you come across an area in a forest where a lot of the trees have been cut down
+# REVIEW qualified statement before enabling:
+# poke:Scyther poke:inhabits habitat:Forests .
+
+# #125 electabuzz
+# [125-red] evidence: Normally found near power plants, they can wander away and cause major blackouts in cities.
+# qualifier: normally
+# [125-blue] evidence: Normally found near power plants, they can wander away and cause major blackouts in cities.
+# qualifier: normally
+# REVIEW qualified statement before enabling:
+# poke:Electabuzz poke:inhabits habitat:NearPowerPlants .
+
+# #125 electabuzz
+# [125-leafgreen] evidence: Normally found near power plants, they can wander away and cause major blackouts in cities.
+# qualifier: normally
+# REVIEW qualified statement before enabling:
+# poke:Electabuzz poke:inhabits habitat:PowerPlants .
+
+# #126 magmar
+# [126-red] evidence: Its body always burns with an orange glow that enables it to hide perfectly among flames.
+# [126-blue] evidence: Its body always burns with an orange glow that enables it to hide perfectly among flames.
+poke:Magmar poke:inhabits habitat:Flames .
+
+# #126 magmar
+# [126-firered] evidence: Found near the mouth of a volcano.
+# [126-x] evidence: Found near the mouth of a volcano.
+poke:Magmar poke:inhabits habitat:MouthOfAVolcano .
+
+# #126 magmar
+# [126-y] evidence: Born in the spout of a volcano, its body is covered by flames that shimmer like the sun.
+poke:Magmar poke:inhabits habitat:SpoutOfAVolcano .
+
+# #127 pinsir
+# [127-gold] evidence: digs burrows to sleep in
+poke:Pinsir poke:inhabits habitat:Burrows .
+
+# #127 pinsir
+# [127-silver] evidence: hides deep in forests
+# qualifier: during cold periods
+# REVIEW qualified statement before enabling:
+# poke:Pinsir poke:inhabits habitat:Forests .
+
+# #127 pinsir
+# [127-ultra-moon] evidence: When night falls, it buries itself in leafage and sleeps.
+poke:Pinsir poke:inhabits habitat:Leafage .
+
+# #127 pinsir
+# [127-emerald] evidence: Because they dislike cold, PINSIR burrow and sleep under the ground on chilly nights.
+# qualifier: on chilly nights
+# REVIEW qualified statement before enabling:
+# poke:Pinsir poke:inhabits habitat:Underground .
+
+# #127 pinsir
+# [127-yellow] evidence: it lives in warm places
+# [127-lets-go-pikachu] evidence: It can’t move if it’s cold out, so it lives in warm places.
+# [127-lets-go-eevee] evidence: It can’t move if it’s cold out, so it lives in warm places.
+poke:Pinsir poke:inhabits habitat:WarmPlaces .
+
+# #129 magikarp
+# [129-sapphire] evidence: However, it is actually a very hardy POKéMON that can survive in any body of water no matter how polluted it is.
+poke:Magikarp poke:inhabits habitat:AnyBodyOfWater .
+
+# #129 magikarp
+# [129-lets-go-pikachu] evidence: It can be found swimming in seas, lakes, rivers, and shallow puddles.
+# [129-lets-go-eevee] evidence: It can be found swimming in seas, lakes, rivers, and shallow puddles.
+poke:Magikarp poke:inhabits habitat:Lakes .
+
+# #129 magikarp
+# [129-crystal] evidence: This weak and pathetic POKéMON gets easily pushed along rivers when there are strong currents.
+# qualifier: when there are strong currents
+# [129-lets-go-pikachu] evidence: It can be found swimming in seas, lakes, rivers, and shallow puddles.
+# [129-lets-go-eevee] evidence: It can be found swimming in seas, lakes, rivers, and shallow puddles.
+poke:Magikarp poke:inhabits habitat:Rivers .
+
+# #129 magikarp
+# [129-lets-go-pikachu] evidence: It can be found swimming in seas, lakes, rivers, and shallow puddles.
+# [129-lets-go-eevee] evidence: It can be found swimming in seas, lakes, rivers, and shallow puddles.
+poke:Magikarp poke:inhabits habitat:Seas .
+
+# #129 magikarp
+# [129-lets-go-pikachu] evidence: It can be found swimming in seas, lakes, rivers, and shallow puddles.
+# [129-lets-go-eevee] evidence: It can be found swimming in seas, lakes, rivers, and shallow puddles.
+poke:Magikarp poke:inhabits habitat:ShallowPuddles .
+
+# #129 magikarp
+# [129-emerald] evidence: In places where water pools, you can see many MAGIKARP deposited there by the flow.
+poke:Magikarp poke:inhabits habitat:WaterPools .
+
+# #129 magikarp
+# [129-ultra-moon] evidence: They live in waters all over the world!
+poke:Magikarp poke:inhabits habitat:WatersAllOverTheWorld .
+
+# #131 lapras
+# [131-sword] evidence: glides across the surface of the sea
+poke:Lapras poke:inhabits habitat:SeaSurface .
+
+# #133 eevee
+# [133-x] evidence: A rare Pokémon that adapts to harsh environments by taking on different evolutionary forms.
+poke:Eevee poke:inhabits habitat:HarshEnvironments .
+
+# #134 vaporeon
+# [134-red] evidence: Lives close to water.
+# [134-blue] evidence: Lives close to water.
+# [134-sun] evidence: It lives close to water and is often mistaken for a mermaid.
+poke:Vaporeon poke:inhabits habitat:CloseToWater .
+
+# #134 vaporeon
+# [134-ruby] evidence: VAPOREON underwent a spontaneous mutation and grew fins and gills that allow it to live underwater.
+# [134-sapphire] evidence: VAPOREON underwent a spontaneous mutation and grew fins and gills that allow it to live underwater.
+# [134-emerald] evidence: VAPOREON underwent a spontaneous mutation and grew fins and gills that allow them to live underwater.
+# [134-omega-ruby] evidence: Vaporeon underwent a spontaneous mutation and grew fins and gills that allow it to live underwater.
+# [134-alpha-sapphire] evidence: Vaporeon underwent a spontaneous mutation and grew fins and gills that allow it to live underwater.
+poke:Vaporeon poke:inhabits habitat:Underwater .
+
+# #137 porygon
+# [137-leafgreen] evidence: moving freely in cyberspace
+# [137-platinum] evidence: move freely in cyberspace
+# [137-shield] evidence: In recent years, this species has been very helpful in cyberspace. These Pokémon will go around checking to make sure no suspicious data exists.
+poke:Porygon poke:inhabits habitat:Cyberspace .
+
+# #137 porygon
+# [137-diamond] evidence: travel through electronic space
+# [137-pearl] evidence: travel through electronic space
+poke:Porygon poke:inhabits habitat:ElectronicSpace .
+
+# #138 omanyte
+# [138-diamond] evidence: It swam in ancient seas.
+# [138-pearl] evidence: It swam in ancient seas.
+# [138-platinum] evidence: It swam in ancient seas.
+poke:Omanyte poke:inhabits habitat:AncientSeas .
+
+# #138 omanyte
+# [138-firered] evidence: A prehistoric POKéMON that lived in the primordial sea, it swims by twisting its 10 tentacles about.
+# [138-x] evidence: A prehistoric Pokémon that lived in the primordial sea, it swims by twisting its 10 tentacles about.
+poke:Omanyte poke:inhabits habitat:PrimordialSea .
+
+# #138 omanyte
+# [138-crystal] evidence: In prehistoric times, it swam on the sea floor, eating plankton.
+poke:Omanyte poke:inhabits habitat:SeaFloor .
+
+# #138 omanyte
+# [138-ultra-sun] evidence: Omanyte lived in the seas of antiquity. Its fossils have been found bearing bite marks from Archeops, so apparently Archeops preyed on it.
+poke:Omanyte poke:inhabits habitat:SeasOfAntiquity .
+
+# #140 kabuto
+# [140-diamond] evidence: It is thought to have inhabited beaches 300 million years ago.
+# qualifier: thought to have
+# [140-pearl] evidence: It is thought to have inhabited beaches 300 million years ago.
+# qualifier: thought to have
+# [140-platinum] evidence: It is thought to have inhabited beaches 300 million years ago.
+# qualifier: thought to have
+# [140-black] evidence: It is thought to have inhabited beaches 300 million years ago.
+# qualifier: thought to have inhabited beaches 300 million years ago
+# [140-white] evidence: It is thought to have inhabited beaches 300 million years ago.
+# qualifier: thought to have inhabited beaches 300 million years ago
+# [140-black-2] evidence: It is thought to have inhabited beaches 300 million years ago.
+# qualifier: thought to have inhabited beaches 300 million years ago
+# [140-white-2] evidence: It is thought to have inhabited beaches 300 million years ago.
+# qualifier: thought to have inhabited beaches 300 million years ago
+# REVIEW qualified statement before enabling:
+# poke:Kabuto poke:inhabits habitat:Beaches .
+
+# #140 kabuto
+# [140-gold] evidence: On rare occasions, some have been found as fossils which they became while hiding on the ocean floor.
+# qualifier: On rare occasions
+# REVIEW qualified statement before enabling:
+# poke:Kabuto poke:inhabits habitat:OceanFloor .
+
+# #140 kabuto
+# [140-yellow] evidence: It uses the eyes on its back while hiding on the sea floor.
+# [140-crystal] evidence: Three hundred million years ago, it hid on the sea floor.
+# qualifier: Three hundred million years ago
+poke:Kabuto poke:inhabits habitat:SeaFloor .

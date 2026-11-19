@@ -1,10 +1,21 @@
 node_modules/
 dist/
 .env
-.env.local
+.env.*
+!.env.example
 .vite/
 .DS_Store
 *.tsbuildinfo
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+.npmrc
+.pypirc
+credentials*.*
+secrets*.*
 
 # Pokémon sprite files downloaded from PokéSprite.
 public/sprites/pokemon/*.png

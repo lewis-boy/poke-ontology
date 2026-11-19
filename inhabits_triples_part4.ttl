@@ -1,0 +1,250 @@
+# PokeChannel: LLM-extracted habitat suggestions — HUMAN REVIEW REQUIRED
+# Paste only reviewed facts into the main pokemon.ttl.
+# poke: matches the existing ontology namespace.
+@prefix poke: <https://example.org/pokemon/> .
+@prefix habitat: <https://example.org/pokemon/habitat/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+# Add these vocabulary definitions ONCE to the main ontology:
+poke:Habitat a owl:Class .
+poke:inhabits a owl:ObjectProperty ;
+    rdfs:domain poke:Pokemon ;
+    rdfs:range poke:Habitat .
+
+# Habitat resources (check labels, synonyms and duplicates before merging):
+habitat:ByTheSea a poke:Habitat ; rdfs:label "by the sea" .
+habitat:Cliffs a poke:Habitat ; rdfs:label "cliffs" .
+habitat:DeepInJungles a poke:Habitat ; rdfs:label "deep in jungles" .
+habitat:DeepJungles a poke:Habitat ; rdfs:label "deep jungles" .
+habitat:DryLand a poke:Habitat ; rdfs:label "dry land" .
+habitat:Fields a poke:Habitat ; rdfs:label "fields" .
+habitat:FieldsAndMountains a poke:Habitat ; rdfs:label "fields and mountains" .
+habitat:FieldsAndPlains a poke:Habitat ; rdfs:label "fields and plains" .
+habitat:Grassland a poke:Habitat ; rdfs:label "grassland" .
+habitat:Ground a poke:Habitat ; rdfs:label "ground" .
+habitat:HolesDugIntoSheerWallsOfStone a poke:Habitat ; rdfs:label "holes dug into sheer walls of stone" .
+habitat:HotAndHumidEnvironments a poke:Habitat ; rdfs:label "hot and humid environments" .
+habitat:Land a poke:Habitat ; rdfs:label "land" .
+habitat:MountainCliffs a poke:Habitat ; rdfs:label "mountain cliffs" .
+habitat:MountainPaths a poke:Habitat ; rdfs:label "mountain paths" .
+habitat:MountainTrails a poke:Habitat ; rdfs:label "mountain trails" .
+habitat:Mountains a poke:Habitat ; rdfs:label "mountains" .
+habitat:NearWater a poke:Habitat ; rdfs:label "near water" .
+habitat:Ocean a poke:Habitat ; rdfs:label "ocean" .
+habitat:RiverSide a poke:Habitat ; rdfs:label "river side" .
+habitat:Roads a poke:Habitat ; rdfs:label "roads" .
+habitat:Sea a poke:Habitat ; rdfs:label "sea" .
+habitat:SeaCurrents a poke:Habitat ; rdfs:label "sea currents" .
+habitat:ShallowSeas a poke:Habitat ; rdfs:label "shallow seas" .
+habitat:SheerCliffFaces a poke:Habitat ; rdfs:label "sheer cliff faces" .
+habitat:TheSea a poke:Habitat ; rdfs:label "the sea" .
+habitat:TreeBranches a poke:Habitat ; rdfs:label "tree branches" .
+habitat:VolcanicCratersOnMountainPeaks a poke:Habitat ; rdfs:label "volcanic craters on mountain peaks" .
+habitat:Water a poke:Habitat ; rdfs:label "water" .
+habitat:WaterSEdge a poke:Habitat ; rdfs:label "water's edge" .
+habitat:Waves a poke:Habitat ; rdfs:label "waves" .
+
+# Pokémon habitat statements (verbatim evidence in comments):
+# #061 poliwhirl
+# [061-firered] evidence: Even though it can live on the ground, it prefers living in water.
+# qualifier: prefers
+# [061-leafgreen] evidence: It can live in or out of water.
+# [061-y] evidence: Even though it can live on the ground, it prefers living in water.
+# qualifier: prefers
+# [061-sun] evidence: Although it can live on land, it prefers to stay in the water, where it has fewer natural enemies.
+# qualifier: prefers
+poke:Poliwhirl poke:inhabits habitat:Water .
+
+# #062 poliwrath
+# [062-silver] evidence: it lives on dry land
+poke:Poliwrath poke:inhabits habitat:DryLand .
+
+# #062 poliwrath
+# [062-ultra-sun] evidence: It’s quite a gifted swimmer, even among Water-type Pokémon, but it normally spends its time on land.
+# qualifier: normally
+# REVIEW qualified statement before enabling:
+# poke:Poliwrath poke:inhabits habitat:Land .
+
+# #066 machop
+# [066-pearl] evidence: It lives in the mountains away from humans.
+poke:Machop poke:inhabits habitat:Mountains .
+
+# #069 bellsprout
+# [069-diamond] evidence: It prefers hot and humid environments.
+# [069-pearl] evidence: It prefers hot and humid environments.
+# [069-platinum] evidence: It prefers hot and humid environments.
+# [069-black] evidence: It prefers hot and humid environments.
+# [069-white] evidence: It prefers hot and humid environments.
+# [069-black-2] evidence: It prefers hot and humid environments.
+# [069-white-2] evidence: It prefers hot and humid environments.
+poke:Bellsprout poke:inhabits habitat:HotAndHumidEnvironments .
+
+# #070 weepinbell
+# [070-ruby] evidence: At night, the POKéMON hooks on to a tree branch and goes to sleep.
+# qualifier: at night
+# [070-sapphire] evidence: At night, the POKéMON hooks on to a tree branch and goes to sleep.
+# qualifier: at night
+# [070-emerald] evidence: At night, a WEEPINBELL hangs on to a tree branch with its hooked rear and sleeps.
+# qualifier: at night
+# [070-omega-ruby] evidence: At night, the Pokémon hooks on to a tree branch and goes to sleep.
+# [070-alpha-sapphire] evidence: At night, the Pokémon hooks on to a tree branch and goes to sleep.
+poke:Weepinbell poke:inhabits habitat:TreeBranches .
+
+# #071 victreebel
+# [071-red] evidence: Said to live in huge colonies deep in jungles, although no one has ever returned from there.
+# [071-blue] evidence: Said to live in huge colonies deep in jungles, although no one has ever returned from there.
+poke:Victreebel poke:inhabits habitat:DeepInJungles .
+
+# #071 victreebel
+# [071-x] evidence: Said to live in huge colonies deep in jungles, although no one has ever returned from there.
+poke:Victreebel poke:inhabits habitat:DeepJungles .
+
+# #072 tentacool
+# [072-shield] evidence: A Tentacool out in the ocean is very hard to spot, because its body blends in with the sea.
+poke:Tentacool poke:inhabits habitat:Ocean .
+
+# #072 tentacool
+# [072-ruby] evidence: If it is removed from the sea, it dries up like parchment
+# [072-omega-ruby] evidence: If it is removed from the sea, it dries up like parchment.
+poke:Tentacool poke:inhabits habitat:Sea .
+
+# #072 tentacool
+# [072-pearl] evidence: It drifts in sea currents.
+poke:Tentacool poke:inhabits habitat:SeaCurrents .
+
+# #072 tentacool
+# [072-red] evidence: Drifts in shallow seas.
+# [072-blue] evidence: Drifts in shallow seas.
+# [072-leafgreen] evidence: Drifts in shallow seas.
+# [072-y] evidence: Drifts in shallow seas.
+# [072-moon] evidence: It drifts in shallow seas, such as the areas near beaches.
+# [072-sword] evidence: Tentacool is not a particularly strong swimmer. It drifts across the surface of shallow seas as it searches for prey.
+# [072-legends-arceus] evidence: They drift in shallow seas.
+poke:Tentacool poke:inhabits habitat:ShallowSeas .
+
+# #072 tentacool
+# [072-ultra-sun] evidence: It drifts through the sea searching for prey.
+poke:Tentacool poke:inhabits habitat:TheSea .
+
+# #072 tentacool
+# [072-crystal] evidence: As it floats along on the waves
+# [072-soulsilver] evidence: It drifts aimlessly in waves.
+poke:Tentacool poke:inhabits habitat:Waves .
+
+# #074 geodude
+# [074-red] evidence: Found in fields and mountains.
+# [074-blue] evidence: Found in fields and mountains.
+# [074-x] evidence: Found in fields and mountains.
+poke:Geodude poke:inhabits habitat:Fields .
+
+# #074 geodude
+# [074-leafgreen] evidence: Found in fields and mountains.
+poke:Geodude poke:inhabits habitat:FieldsAndMountains .
+
+# #074 geodude
+# [074-sapphire] evidence: buries itself halfway into the ground
+# qualifier: when sleeping deeply
+# [074-alpha-sapphire] evidence: When Geodude sleeps deeply, it buries itself halfway into the ground.
+# qualifier: when sleeping
+# REVIEW qualified statement before enabling:
+# poke:Geodude poke:inhabits habitat:Ground .
+
+# #074 geodude
+# [074-yellow] evidence: Commonly found near mountain trails
+# [074-diamond] evidence: Many live on mountain trails and remain half buried while keeping an eye on climbers.
+# [074-lets-go-pikachu] evidence: Commonly found near mountain trails and the like.
+# [074-lets-go-eevee] evidence: Commonly found near mountain trails and the like.
+poke:Geodude poke:inhabits habitat:MountainTrails .
+
+# #074 geodude
+# [074-red] evidence: Found in fields and mountains.
+# [074-blue] evidence: Found in fields and mountains.
+# [074-x] evidence: Found in fields and mountains.
+poke:Geodude poke:inhabits habitat:Mountains .
+
+# #074 geodude
+# [074-moon] evidence: There are plenty of them to be found along any road.
+poke:Geodude poke:inhabits habitat:Roads .
+
+# #075 graveler
+# [075-ultra-moon] evidence: It travels by rolling down cliffs.
+poke:Graveler poke:inhabits habitat:Cliffs .
+
+# #075 graveler
+# [075-legends-arceus] evidence: Dwells in holes dug into sheer walls of stone.
+poke:Graveler poke:inhabits habitat:HolesDugIntoSheerWallsOfStone .
+
+# #075 graveler
+# [075-ultra-sun] evidence: It climbs up cliffs as it heads toward the peak of a mountain.
+poke:Graveler poke:inhabits habitat:MountainCliffs .
+
+# #075 graveler
+# [075-black] evidence: It rolls on mountain paths to move.
+# [075-white] evidence: It rolls on mountain paths to move.
+# [075-black-2] evidence: It rolls on mountain paths to move.
+# [075-white-2] evidence: It rolls on mountain paths to move.
+poke:Graveler poke:inhabits habitat:MountainPaths .
+
+# #075 graveler
+# [075-yellow] evidence: Often seen rolling down mountain trails.
+# [075-lets-go-pikachu] evidence: Often seen rolling down mountain trails.
+# [075-lets-go-eevee] evidence: Often seen rolling down mountain trails.
+poke:Graveler poke:inhabits habitat:MountainTrails .
+
+# #075 graveler
+# [075-diamond] evidence: GRAVELER make their homes on sheer cliff faces by gouging out numerous horizontal holes.
+poke:Graveler poke:inhabits habitat:SheerCliffFaces .
+
+# #076 golem
+# [076-ruby] evidence: GOLEM live up on mountains.
+# [076-omega-ruby] evidence: Golem live up on mountains.
+poke:Golem poke:inhabits habitat:Mountains .
+
+# #076 golem
+# [076-emerald] evidence: It is said to live in volcanic craters on mountain peaks.
+poke:Golem poke:inhabits habitat:VolcanicCratersOnMountainPeaks .
+
+# #077 ponyta
+# [077-legends-arceus] evidence: live in herds out in the grassland
+poke:Ponyta poke:inhabits habitat:Grassland .
+
+# #078 rapidash
+# [078-sword] evidence: This Pokémon can be seen galloping through fields at speeds of up to 150 mph, its fiery mane fluttering in the wind.
+poke:Rapidash poke:inhabits habitat:Fields .
+
+# #078 rapidash
+# [078-ruby] evidence: RAPIDASH usually can be seen casually cantering in the fields and plains.
+# qualifier: usually
+# [078-sapphire] evidence: RAPIDASH usually can be seen casually cantering in the fields and plains.
+# qualifier: usually
+# [078-emerald] evidence: It usually canters casually in the fields and plains.
+# qualifier: usually
+# [078-omega-ruby] evidence: Rapidash usually can be seen casually cantering in the fields and plains.
+# qualifier: usually
+# [078-alpha-sapphire] evidence: Rapidash usually can be seen casually cantering in the fields and plains.
+# qualifier: usually
+# REVIEW qualified statement before enabling:
+# poke:Rapidash poke:inhabits habitat:FieldsAndPlains .
+
+# #079 slowpoke
+# [079-gold] evidence: It lazes vacantly near water.
+# [079-heartgold] evidence: It lazes vacantly near water.
+# [079-y] evidence: It lazes vacantly near water.
+poke:Slowpoke poke:inhabits habitat:NearWater .
+
+# #079 slowpoke
+# [079-omega-ruby] evidence: dipping it in water at the side of a river
+# [079-alpha-sapphire] evidence: dipping it in water at the side of a river
+poke:Slowpoke poke:inhabits habitat:RiverSide .
+
+# #079 slowpoke
+# [079-omega-ruby] evidence: often spends entire days just loafing at water’s edge.
+# [079-alpha-sapphire] evidence: often spends entire days just loafing at water’s edge.
+poke:Slowpoke poke:inhabits habitat:WaterSEdge .
+
+# #080 slowbro
+# [080-yellow] evidence: Lives lazily by the sea.
+# [080-lets-go-pikachu] evidence: Lives lazily by the sea.
+# [080-lets-go-eevee] evidence: Lives lazily by the sea.
+poke:Slowbro poke:inhabits habitat:ByTheSea .
