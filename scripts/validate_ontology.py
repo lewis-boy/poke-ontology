@@ -14,7 +14,7 @@ DATA = ROOT / 'data/source/tree_colors_gen1.json'
 g = Graph().parse(BASE, format='turtle')
 colors = json.loads(DATA.read_text(encoding='utf-8'))
 
-assert len(g) == 3716, f'Unexpected triple count: {len(g)}'
+assert len(g) == 3871, f'Unexpected triple count: {len(g)}'
 assert not list(g.triples((None, POKE.scienceNote, None)))
 assert not list(g.triples((POKE.scienceNote, None, None)))
 assert len(set(g.subjects(POKE.nationalPokedexNumber, None))) == 151

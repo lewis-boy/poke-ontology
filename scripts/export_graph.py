@@ -1,7 +1,5 @@
 #!/usr/bin/env python3
-"""Export gameplay facts from the source RDF graph to a small, typed JSON catalog.
-
-No OWL inference is performed. Evolutions are read from explicit Evolution records.
+"""Turns ontology into a json file for our react app
 Install: pip install rdflib
 Run: python scripts/export_graph.py
 """
@@ -9,26 +7,26 @@ from __future__ import annotations
 
 import json
 from pathlib import Path
-
 from rdflib import Graph, Namespace, RDF, RDFS
 from rdflib.namespace import SKOS
 
+# Where to read the ontology from and where to place the resultant json file
 ROOT = Path(__file__).resolve().parents[1]
 TTL = ROOT / "ontology" / "pokemon.ttl"
 OUTPUT = ROOT / "src" / "data" / "pokemon.json"
 POKE = Namespace("https://example.org/pokemon/")
 
-
+#Take name at the end of an URI: https://example.org/pokemon/Bulbasaur
 def local_name(node):
     return str(node).split("/")[-1].split("#")[-1]
 
-
+#Finds the nicest available name for this entity, else return URI name
 def label(graph, node):
     if node is None:
         return ""
     return str(graph.value(node, RDFS.label) or graph.value(node, SKOS.prefLabel) or local_name(node))
 
-
+#returns array of full family tree for a taxonomy path [Animals, Vertebrates, Amphibians, Frogs]
 def taxonomy_path(graph, node):
     if not node:
         return []
@@ -43,6 +41,7 @@ def taxonomy_path(graph, node):
 
 
 def main():
+    #Grab all pokemon info from ontology and start building Pokemon entries for each one based on the info we extract from the ontology
     graph = Graph().parse(TTL, format="turtle")
     rows = graph.query("""
     PREFIX poke: <https://example.org/pokemon/>
@@ -61,6 +60,7 @@ def main():
         taxon = graph.value(pokemon, POKE.classifiedUnder)
         types = sorted(label(graph, x) for x in graph.objects(pokemon, POKE.hasType))
         motifs = sorted({label(graph, x) for x in graph.objects(pokemon, POKE.inspiredBy)})
+        #FOR EVOLUTION INFO ONLY############################################
         evolutions = []
         for event in graph.objects(pokemon, POKE.hasEvolution):
             target = graph.value(event, POKE.toPokemon)
@@ -75,6 +75,7 @@ def main():
                 "level": int(lvl) if lvl is not None else None,
             })
         evolutions.sort(key=lambda e: (e["to"], e["method"]))
+        ##################################################################
         path = taxonomy_path(graph, taxon)
         color = graph.value(pokemon, POKE.colorCategory)
         color_hex = graph.value(pokemon, POKE.colorHex)
@@ -99,7 +100,7 @@ def main():
             "mythical": (pokemon, RDF.type, POKE.MythicalPokemon) in graph,
             "evolutions": evolutions,
         })
-
+    #MAKING SURE WE EXTRACTED ALL INFO WE WANTED
     assert len(catalog) == 151, f"Expected 151 Pokemon, found {len(catalog)}"
     assert len({p["spriteUrl"] for p in catalog}) == 151
     assert all(p["spriteUrl"].startswith("https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/") and p["spriteUrl"].endswith(".png") for p in catalog)
@@ -110,6 +111,7 @@ def main():
     assert sum(p["mythical"] for p in catalog) == 1
     assert sum(p["colorCategory"] is not None for p in catalog) == 150
     assert next(p for p in catalog if p["number"] == 151)["colorCategory"] is None
+    #FINALLY CONVERT CATALOG TO JSON AND SAVE IT
     OUTPUT.write_text(json.dumps(catalog, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"Parsed {len(graph):,} source RDF triples")
     print(f"Exported {len(catalog)} Pokemon, {sum(len(p['evolutions']) for p in catalog)} evolution records")
