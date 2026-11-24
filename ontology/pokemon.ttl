@@ -1,10 +1,5 @@
 # DexDeck V2 — Generation I Pokémon semantic knowledge graph
-# Built from the cleaned source ontology. Color labels and hex swatches were
-# imported verbatim from Straits Times Tree of Life JSON (150 standard forms).
-# Mew (#151) was absent from that tree and has no asserted color.
-# All scientific notes and the scienceNote property have been removed.
 # Source: https://www.straitstimes.com/multimedia/graphics/2026/02/pokemon-tree-of-life/index.html
-# OWL property-chain evolution inference remains defined, not materialized.
 
 # ========================================================================
 # IMPORTANT
