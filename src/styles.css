@@ -672,8 +672,10 @@ h3 {
     border-radius: 20px;
     background: #fff;
     padding: 33px;
-    display: grid;
-    grid-template-columns: 255px 1fr;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
     gap: 28px;
 }
 .customization-heading h3 {
@@ -691,6 +693,7 @@ h3 {
     flex-direction: column;
     gap: 15px;
     justify-content: center;
+    align-items: center;
 }
 .challenge-note {
     display: flex;
