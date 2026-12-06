@@ -1,9 +1,32 @@
 # DexDeck V2 — Gen I Pokémon Trivia
 
-A React + Vite + TypeScript trivia game powered by a Generation I RDF knowledge graph. This version incorporates feedback on question difficulty, stronger distractors, and the _Straits Times Pokémon Tree of Life_ source colors.
+A React + Vite + TypeScript interactive trivia game powered by a Generation I RDF knowledge graph. This version contains information about all 151 original Generation I Pokémon and incorporates feedback on question difficulty, stronger distractors, and the _Straits Times Pokémon Tree of Life_ source colors.
+
+Unlike traditional trivia games that rely on predefined questions and answers, DexDeck dynamically generates questions from structured Pokémon knowledge. The game also uses similarities between Pokémon, such as typing, taxonomy, color, design inspirations, and evolutionary relationships, to generate challenging incorrect answers.
+
+The goal of this project is to demonstrate how RDF, OWL, and SPARQL can be used alongside knowledge-based algorithms to develop an interactive and entertaining application.
+
+## DexDeck Project Features
+
+- Knowledge graph representing all 151 Generation I Pokémon.
+- Approximately 3,871 RDF triples and 72 evolution records.
+- Five different trivia modes.
+- Customizable quiz lengths of 5, 10, or 15 questions.
+- Dynamic question generation with challenging distractors as incorrect answers.
+- Immediate answer feedback and explanations.
+- Score, streak, and personal best tracking.
+- Pokémon sprite illustrations.
+- Automated ontology validation and trivia engine testing.
 
 ## Run locally
 
+Clone the repository:
+
+```bash
+git clone https://github.com/lewis-boy/poke-ontology.git
+cd poke-ontology
+```
+Install dependencies and start the application:
 Requires Node.js **20.19+ or 22.12+** and npm.
 
 ```bash
@@ -19,6 +42,43 @@ For a production build and test run:
 npm run build
 npm run test:engine
 ```
+
+Python and RDFLib are only required when modifying, validating, or re-exporting the ontology.
+
+## How to Play
+
+1. Select a trivia category from the homepage.
+2. Choose 5, 10, or 15 questions for the current round.
+3. Click **Let's play** to begin the quiz.
+4. Select one of the four available answers.
+5. Review the answer explanation and move on to the next question.
+6. View your final score and performance at the end of the quiz round.
+
+Your personal best score is stored locally in your browser.
+
+### Trivia Categories
+
+| Category | Description |
+| --- | --- |
+| Mixed Adventure | A combination of questions from all four specialist categories. |
+| Pokémon Typing | Identify a Pokémon's elemental/physical type. |
+| Pokédex Species | Identify official Pokédex species categories. |
+| Evolutions | Identify evolution levels, stones, and trading requirements. |
+| Hidden Origins | Identify real world inspirations behind Pokémon designs. |
+
+## How It Works
+
+The application transforms structured Pokémon knowledge into dynamically generated trivia questions through the following steps:
+
+1. **Data Collection:** Pokémon facts, taxonomy classifications, design inspirations, and color information are collected from external sources.
+
+2. **Knowledge Representation:** The collected information is organized into an RDF/OWL ontology, with SKOS used to represent hierarchical taxonomy relationships.
+
+3. **Knowledge Extraction:** Python, RDFLib, and SPARQL are used to retrieve information from the ontology and export it into a structured JSON dataset.
+
+4. **Question Generation:** The TypeScript trivia engine uses question templates, heuristic algorithms, similarity scoring, and constraint based filtering to generate questions and fake answer distractors.
+
+5. **Frontend Application:** React, TypeScript, and Vite provide an interactive interface for selecting categories, answering questions, receiving feedback, and tracking scores.
 
 ## Current look at the ontology
 
