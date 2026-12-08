@@ -122,7 +122,7 @@ poke:Horsea poke:inhabits habitat:OceansWithGentleCurrents .
 # [116-ruby] evidence: If the ocean current turns fast, this POKéMON anchors itself by wrapping its tail around rocks or coral to prevent being washed away.
 # qualifier: if the ocean current turns fast
 # REVIEW qualified statement before enabling:
-# poke:Horsea poke:inhabits habitat:RocksOrCoral .
+poke:Horsea poke:inhabits habitat:RocksOrCoral .
 
 # #116 horsea
 # [116-diamond] evidence: It makes its nest in the shade of corals.
@@ -189,7 +189,7 @@ poke:Seaking poke:inhabits habitat:Streams .
 # [120-sword] evidence: If you visit a beach at the end of summer, you’ll be able to see groups of Staryu lighting up in a steady rhythm.
 # qualifier: if you visit a beach at the end of summer
 # REVIEW qualified statement before enabling:
-# poke:Staryu poke:inhabits habitat:Beaches .
+poke:Staryu poke:inhabits habitat:Beaches .
 
 # #120 staryu
 # [120-sun] evidence: Large numbers of these Pokémon make their home at the seaside.

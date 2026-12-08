@@ -56,7 +56,7 @@ poke:Charmeleon poke:inhabits habitat:RockyMountains .
 # [008-leafgreen] evidence: It often hides in water
 # qualifier: often
 # REVIEW qualified statement before enabling:
-# poke:Wartortle poke:inhabits habitat:Water .
+poke:Wartortle poke:inhabits habitat:Water .
 
 # #010 caterpie
 # [010-crystal] evidence: It crawls into foliage where it camouflages itself among leaves that are the same color as its body.
@@ -70,7 +70,7 @@ poke:Caterpie poke:inhabits habitat:Foliage .
 # [013-leafgreen] evidence: I
 # qualifier: Often
 # REVIEW qualified statement before enabling:
-# poke:Weedle poke:inhabits habitat:Forests .
+poke:Weedle poke:inhabits habitat:Forests .
 
 # #013 weedle
 # [013-firered] evidence: Often found in forests and grasslands.
@@ -88,7 +88,7 @@ poke:Weedle poke:inhabits habitat:GrassAndBushes .
 # [013-silver] evidence: usually be found under the leaves
 # qualifier: usually
 # REVIEW qualified statement before enabling:
-# poke:Weedle poke:inhabits habitat:UnderLeaves .
+poke:Weedle poke:inhabits habitat:UnderLeaves .
 
 # #014 kakuna
 # [014-black] evidence: While awaiting evolution, it hides from predators under leaves and in nooks of branches.
@@ -131,7 +131,7 @@ poke:Kakuna poke:inhabits habitat:UnderLeaves .
 # [014-platinum] evidence: While awaiting evolution, it hides from predators under leaves and in nooks of branches.
 # qualifier: while awaiting evolution
 # REVIEW qualified statement before enabling:
-# poke:Kakuna poke:inhabits habitat:UnderLeavesAndNooksOfBranches .
+poke:Kakuna poke:inhabits habitat:UnderLeavesAndNooksOfBranches .
 
 # #016 pidgey
 # [016-red] evidence: A common sight in forests and woods.

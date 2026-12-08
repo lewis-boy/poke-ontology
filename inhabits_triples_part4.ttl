@@ -64,7 +64,7 @@ poke:Poliwrath poke:inhabits habitat:DryLand .
 # [062-ultra-sun] evidence: It’s quite a gifted swimmer, even among Water-type Pokémon, but it normally spends its time on land.
 # qualifier: normally
 # REVIEW qualified statement before enabling:
-# poke:Poliwrath poke:inhabits habitat:Land .
+poke:Poliwrath poke:inhabits habitat:Land .
 
 # #066 machop
 # [066-pearl] evidence: It lives in the mountains away from humans.
@@ -148,7 +148,7 @@ poke:Geodude poke:inhabits habitat:FieldsAndMountains .
 # [074-alpha-sapphire] evidence: When Geodude sleeps deeply, it buries itself halfway into the ground.
 # qualifier: when sleeping
 # REVIEW qualified statement before enabling:
-# poke:Geodude poke:inhabits habitat:Ground .
+poke:Geodude poke:inhabits habitat:Ground .
 
 # #074 geodude
 # [074-yellow] evidence: Commonly found near mountain trails
@@ -225,7 +225,7 @@ poke:Rapidash poke:inhabits habitat:Fields .
 # [078-alpha-sapphire] evidence: Rapidash usually can be seen casually cantering in the fields and plains.
 # qualifier: usually
 # REVIEW qualified statement before enabling:
-# poke:Rapidash poke:inhabits habitat:FieldsAndPlains .
+poke:Rapidash poke:inhabits habitat:FieldsAndPlains .
 
 # #079 slowpoke
 # [079-gold] evidence: It lazes vacantly near water.

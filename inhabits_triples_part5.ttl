@@ -101,7 +101,7 @@ poke:Seel poke:inhabits habitat:Icebergs .
 # [086-soulsilver] evidence: In daytime, it is often found asleep on the seabed in shallow waters.
 # qualifier: In daytime, often
 # REVIEW qualified statement before enabling:
-# poke:Seel poke:inhabits habitat:ShallowWaters .
+poke:Seel poke:inhabits habitat:ShallowWaters .
 
 # #087 dewgong
 # [087-ultra-moon] evidence: It sunbathes on the beach after meals.
@@ -163,7 +163,7 @@ poke:Muk poke:inhabits habitat:SludgeFilledAreas .
 # [090-alpha-sapphire] evidence: At night, this Pokémon uses its broad tongue to burrow a hole in the seafloor sand and then sleep in it.
 # qualifier: at night
 # REVIEW qualified statement before enabling:
-# poke:Shellder poke:inhabits habitat:SeafloorSand .
+poke:Shellder poke:inhabits habitat:SeafloorSand .
 
 # #091 cloyster
 # [091-silver] evidence: CLOYSTER that live in seas with harsh tidal currents grow large, sharp spikes on their shells.
@@ -209,7 +209,7 @@ poke:Haunter poke:inhabits habitat:InsideWalls .
 # [094-ultra-moon] evidence: Gengar will lurk in whatever dark corner of a room it can find and wait for its chance to catch its prey.
 # qualifier: will
 # REVIEW qualified statement before enabling:
-# poke:Gengar poke:inhabits habitat:DarkCornersOfARoom .
+poke:Gengar poke:inhabits habitat:DarkCornersOfARoom .
 
 # #094 gengar
 # [094-black] evidence: floats in darkness

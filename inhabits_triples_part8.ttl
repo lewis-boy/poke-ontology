@@ -39,7 +39,7 @@ poke:Kabutops poke:inhabits habitat:WarmSeas .
 # [141-alpha-sapphire] evidence: Kabutops swam underwater to hunt for its prey in ancient times. The Pokémon was apparently evolving from being a water dweller to living on land as evident from the beginnings of change in its gills and legs.
 # qualifier: in ancient times
 # REVIEW qualified statement before enabling:
-# poke:Kabutops poke:inhabits habitat:Water .
+poke:Kabutops poke:inhabits habitat:Water .
 
 # #142 aerodactyl
 # [142-diamond] evidence: A Pokémon that roamed the skies in the dinosaur era.
@@ -142,4 +142,4 @@ poke:Dragonite poke:inhabits habitat:Sea .
 # [149-y] evidence: It is said to make its home somewhere in the sea.
 # qualifier: said
 # REVIEW qualified statement before enabling:
-# poke:Dragonite poke:inhabits habitat:TheSea .
+poke:Dragonite poke:inhabits habitat:TheSea .

@@ -49,13 +49,13 @@ habitat:WatersAllOverTheWorld a poke:Habitat ; rdfs:label "waters all over the w
 # [123-moon] evidence: .
 # qualifier: while young
 # REVIEW qualified statement before enabling:
-# poke:Scyther poke:inhabits habitat:DeepMountains .
+poke:Scyther poke:inhabits habitat:DeepMountains .
 
 # #123 scyther
 # [123-shield] evidence: If you come across an area in a forest where a lot of the trees have been cut down, what you’ve found is a Scyther’s territory.
 # qualifier: If you come across an area in a forest where a lot of the trees have been cut down
 # REVIEW qualified statement before enabling:
-# poke:Scyther poke:inhabits habitat:Forests .
+poke:Scyther poke:inhabits habitat:Forests .
 
 # #125 electabuzz
 # [125-red] evidence: Normally found near power plants, they can wander away and cause major blackouts in cities.
@@ -63,13 +63,13 @@ habitat:WatersAllOverTheWorld a poke:Habitat ; rdfs:label "waters all over the w
 # [125-blue] evidence: Normally found near power plants, they can wander away and cause major blackouts in cities.
 # qualifier: normally
 # REVIEW qualified statement before enabling:
-# poke:Electabuzz poke:inhabits habitat:NearPowerPlants .
+poke:Electabuzz poke:inhabits habitat:NearPowerPlants .
 
 # #125 electabuzz
 # [125-leafgreen] evidence: Normally found near power plants, they can wander away and cause major blackouts in cities.
 # qualifier: normally
 # REVIEW qualified statement before enabling:
-# poke:Electabuzz poke:inhabits habitat:PowerPlants .
+poke:Electabuzz poke:inhabits habitat:PowerPlants .
 
 # #126 magmar
 # [126-red] evidence: Its body always burns with an orange glow that enables it to hide perfectly among flames.
@@ -93,7 +93,7 @@ poke:Pinsir poke:inhabits habitat:Burrows .
 # [127-silver] evidence: hides deep in forests
 # qualifier: during cold periods
 # REVIEW qualified statement before enabling:
-# poke:Pinsir poke:inhabits habitat:Forests .
+poke:Pinsir poke:inhabits habitat:Forests .
 
 # #127 pinsir
 # [127-ultra-moon] evidence: When night falls, it buries itself in leafage and sleeps.
@@ -103,7 +103,7 @@ poke:Pinsir poke:inhabits habitat:Leafage .
 # [127-emerald] evidence: Because they dislike cold, PINSIR burrow and sleep under the ground on chilly nights.
 # qualifier: on chilly nights
 # REVIEW qualified statement before enabling:
-# poke:Pinsir poke:inhabits habitat:Underground .
+poke:Pinsir poke:inhabits habitat:Underground .
 
 # #127 pinsir
 # [127-yellow] evidence: it lives in warm places
@@ -213,13 +213,13 @@ poke:Omanyte poke:inhabits habitat:SeasOfAntiquity .
 # [140-white-2] evidence: It is thought to have inhabited beaches 300 million years ago.
 # qualifier: thought to have inhabited beaches 300 million years ago
 # REVIEW qualified statement before enabling:
-# poke:Kabuto poke:inhabits habitat:Beaches .
+poke:Kabuto poke:inhabits habitat:Beaches .
 
 # #140 kabuto
 # [140-gold] evidence: On rare occasions, some have been found as fossils which they became while hiding on the ocean floor.
 # qualifier: On rare occasions
 # REVIEW qualified statement before enabling:
-# poke:Kabuto poke:inhabits habitat:OceanFloor .
+poke:Kabuto poke:inhabits habitat:OceanFloor .
 
 # #140 kabuto
 # [140-yellow] evidence: It uses the eyes on its back while hiding on the sea floor.

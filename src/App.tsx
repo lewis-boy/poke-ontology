@@ -2,7 +2,7 @@ import { useCallback, useEffect, useState, type CSSProperties } from 'react';
 import type { PokemonFact, QuizConfig, TriviaCategory, TriviaQuestion } from './types.ts';
 import spriteCatalog from './data/pokemon.json';
 import { isCorrect } from './lib/quizEngine.ts';
-import { requestQuestions, sourceMode } from './lib/questionSource.ts';
+import { requestQuestions } from './lib/questionSource.ts';
 import { PokemonSprite, pokemonByName, pokemonByNumber } from './PokemonSprite.tsx';
 import './styles.css';
 

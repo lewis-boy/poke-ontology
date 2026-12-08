@@ -77,7 +77,7 @@ poke:Ekans poke:inhabits habitat:Grass .
 # [023-lets-go-eevee] evidence: At night, it wraps its long body around tree branches to rest.
 # qualifier: at night
 # REVIEW qualified statement before enabling:
-# poke:Ekans poke:inhabits habitat:TreeBranches .
+poke:Ekans poke:inhabits habitat:TreeBranches .
 
 # #025 pikachu
 # [025-diamond] evidence: It lives in forests with others.
@@ -135,13 +135,13 @@ poke:Sandshrew poke:inhabits habitat:Desert .
 # [027-sapphire] evidence: At night, it burrows into the desert sand to sleep.
 # qualifier: at night
 # REVIEW qualified statement before enabling:
-# poke:Sandshrew poke:inhabits habitat:DesertSand .
+poke:Sandshrew poke:inhabits habitat:DesertSand .
 
 # #027 sandshrew
 # [027-moon] evidence: It usually makes its home in deserts and arid zones, where rain does not fall.
 # qualifier: usually
 # REVIEW qualified statement before enabling:
-# poke:Sandshrew poke:inhabits habitat:DesertsAndAridZones .
+poke:Sandshrew poke:inhabits habitat:DesertsAndAridZones .
 
 # #027 sandshrew
 # [027-crystal] evidence: It prefers dry, sandy places because it uses the sand to protect itself when threatened.
@@ -214,7 +214,7 @@ poke:Clefable poke:inhabits habitat:QuietMountains .
 # [036-shield] evidence: they’re usually found in quiet places
 # qualifier: usually
 # REVIEW qualified statement before enabling:
-# poke:Clefable poke:inhabits habitat:QuietPlaces .
+poke:Clefable poke:inhabits habitat:QuietPlaces .
 
 # #036 clefable
 # [036-crystal] evidence: Said to live in quiet, remote mountains, this type of fairy has a strong aversion to being seen.

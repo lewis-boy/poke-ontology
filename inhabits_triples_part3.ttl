@@ -76,7 +76,7 @@ poke:Zubat poke:inhabits habitat:GloomyCaves .
 # [041-crystal] evidence: During the day, it gathers with others and hangs from the ceilings of old buildings and caves.
 # qualifier: During the day
 # REVIEW qualified statement before enabling:
-# poke:Zubat poke:inhabits habitat:OldBuildingsAndCaves .
+poke:Zubat poke:inhabits habitat:OldBuildingsAndCaves .
 
 # #041 zubat
 # [041-red] evidence: Forms colonies in perpetually dark places.
@@ -107,7 +107,7 @@ poke:Golbat poke:inhabits habitat:NightSkies .
 # [043-shield] evidence: During the day, it stays in the cold underground
 # qualifier: During the day
 # REVIEW qualified statement before enabling:
-# poke:Oddish poke:inhabits habitat:ColdUnderground .
+poke:Oddish poke:inhabits habitat:ColdUnderground .
 
 # #043 oddish
 # [043-red] evidence: During the day, it keeps its face buried in the ground.
@@ -141,7 +141,7 @@ poke:Oddish poke:inhabits habitat:Ground .
 # [043-omega-ruby] evidence: During the daytime, Oddish buries itself in soil to absorb nutrients from the ground using its entire body.
 # qualifier: During the daytime
 # REVIEW qualified statement before enabling:
-# poke:Oddish poke:inhabits habitat:Soil .
+poke:Oddish poke:inhabits habitat:Soil .
 
 # #043 oddish
 # [043-gold] evidence: In the day, it stays quietly underground.
@@ -149,13 +149,13 @@ poke:Oddish poke:inhabits habitat:Ground .
 # [043-heartgold] evidence: In the day, it stays quietly underground.
 # qualifier: in the day
 # REVIEW qualified statement before enabling:
-# poke:Oddish poke:inhabits habitat:Underground .
+poke:Oddish poke:inhabits habitat:Underground .
 
 # #046 paras
 # [046-legends-arceus] evidence: Sometimes seen at the foot of trees in humid forests.
 # qualifier: Sometimes
 # REVIEW qualified statement before enabling:
-# poke:Paras poke:inhabits habitat:HumidForests .
+poke:Paras poke:inhabits habitat:HumidForests .
 
 # #046 paras
 # [046-leafgreen] evidence: Burrows to suck tree roots.
@@ -184,7 +184,7 @@ poke:Parasect poke:inhabits habitat:DampPlaces .
 # [047-heartgold] evidence: It stays mostly in dark, damp places, the preference not of the bug, but of the big mushroom on its back.
 # qualifier: mostly
 # REVIEW qualified statement before enabling:
-# poke:Parasect poke:inhabits habitat:DarkDampPlaces .
+poke:Parasect poke:inhabits habitat:DarkDampPlaces .
 
 # #047 parasect
 # [047-legends-arceus] evidence: Mushroom-lacking specimens of this Pokémon lie unmoving in the forest
@@ -205,7 +205,7 @@ poke:Parasect poke:inhabits habitat:RootsOfLargeTrees .
 # [048-crystal] evidence: The small bugs it eats appear only at night, so it sleeps in a hole in a tree until night falls.
 # qualifier: until night falls
 # REVIEW qualified statement before enabling:
-# poke:Venonat poke:inhabits habitat:HoleInATree .
+poke:Venonat poke:inhabits habitat:HoleInATree .
 
 # #048 venonat
 # [048-red] evidence: Lives in the shadows of tall trees where it eats insects.
@@ -281,7 +281,7 @@ poke:Dugtrio poke:inhabits habitat:UndergroundTunnels .
 # [052-sun] evidence: At night, it wanders the city in search of loose change.
 # qualifier: at night
 # REVIEW qualified statement before enabling:
-# poke:Meowth poke:inhabits habitat:City .
+poke:Meowth poke:inhabits habitat:City .
 
 # #052 meowth
 # [052-red] evidence: Wanders the streets on a nightly basis to look for dropped loose change.
@@ -291,7 +291,7 @@ poke:Dugtrio poke:inhabits habitat:UndergroundTunnels .
 # [052-y] evidence: It wanders the streets on a nightly basis to look for dropped loose change.
 # qualifier: on a nightly basis
 # REVIEW qualified statement before enabling:
-# poke:Meowth poke:inhabits habitat:Streets .
+poke:Meowth poke:inhabits habitat:Streets .
 
 # #055 golduck
 # [055-diamond] evidence: A Pokémon that lives in lakes.
@@ -308,7 +308,7 @@ poke:Golduck poke:inhabits habitat:Lakeshores .
 # [055-silver] evidence: It appears by waterways at dusk.
 # qualifier: at dusk
 # REVIEW qualified statement before enabling:
-# poke:Golduck poke:inhabits habitat:Waterways .
+poke:Golduck poke:inhabits habitat:Waterways .
 
 # #056 mankey
 # [056-lets-go-pikachu] evidence: An agile Pokémon that lives in trees.
