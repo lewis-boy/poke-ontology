@@ -10,7 +10,7 @@ The goal of this project is to demonstrate how RDF, OWL, SPARQL and LLM-generate
 
 - Knowledge graph representing all 151 Generation I Pokémon.
 - Approximately > 3,800 RDF triples and 72 evolution records.
-- Five different trivia modes.
+- Five different playable trivia modes. One in progress habitat game mode.
 - Customizable quiz lengths of 5, 10, or 15 questions.
 - Dynamic question generation with challenging distractors as incorrect answers.
 - Immediate answer feedback and explanations.
@@ -27,7 +27,7 @@ git clone https://github.com/lewis-boy/poke-ontology.git
 cd poke-ontology
 ```
 Install dependencies and start the application:
-Requires Node.js **20.19+ or 22.12+** and npm.
+Requires Node.js **22.6.0+** and npm.
 
 ```bash
 npm install
@@ -71,7 +71,7 @@ Your personal best score is stored locally in your browser.
 
 The application transforms structured Pokémon knowledge into dynamically generated trivia questions through the following steps:
 
-1. **Data Collection:** Pokémon facts are collected from external sources and triples are generated via LLM schema-guided.
+1. **Data Collection:** Pokémon facts are collected from external sources, while the LLM assists with extracting additional relationships from Pokédex descriptions and using schema-guided generation of triples.
 
 2. **Knowledge Representation:** The collected information is organized into an RDF/OWL ontology, with SKOS used to represent hierarchical taxonomy relationships.
 
@@ -80,6 +80,34 @@ The application transforms structured Pokémon knowledge into dynamically genera
 4. **Question Generation:** The TypeScript trivia engine uses question templates, heuristic algorithms, similarity scoring, and constraint based filtering to generate questions and fake answer distractors.
 
 5. **Frontend Application:** React, TypeScript, and Vite provide an interactive interface for selecting categories, answering questions, receiving feedback, and tracking scores.
+
+## Pokémon Habitat Knowledge (Work in Progress)
+
+
+## Pokémon Habitat Knowledge (Work in Progress)
+
+We're expanding the ontology with Pokémon habitat
+relationships extracted from Pokédex descriptions.
+
+An LLM helps identify possible `poke:inhabits`
+triples from source entries.
+
+Before adding them to the main ontology, we review
+the evidence and normalize habitat names to keep
+the vocabulary consistent.
+
+For example, "deep jungles" and "humid forests"
+can be grouped under the canonical habitat
+`Rainforests`
+
+The updated validator checks that habitat references
+point to existing Pokémon and properly defined
+habitat resources.
+
+Habitat-based trivia is planned for a future update.
+The current quiz engine does not yet generate
+habitat questions.
+
 
 ## Current look at the ontology
 
@@ -132,7 +160,7 @@ The game does not show the levels before answering; these are given to illustrat
 ## Data structure
 
 ```text
-ontology/pokemon.ttl               RDF graph (3,716 triples)
+ontology/pokemon.ttl               RDF graph (> 3800 triples)
         │
         ├── source taxonomy, 151 Pokémon, 72 evolution records
         ├── type, species, evolutionary method, height / weight
