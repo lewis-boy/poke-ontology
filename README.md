@@ -1,4 +1,5 @@
 # PokeChannel — Gen I Pokémon Trivia
+Made for CPSC 583 - Lewis, Matthew and David
 
 A React + Vite + TypeScript interactive trivia game powered by a Pokemon Generation I RDF knowledge graph. This version contains information about all 151 original Generation I Pokémon.
 
