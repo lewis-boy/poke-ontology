@@ -1,15 +1,15 @@
-# DexDeck V2 — Gen I Pokémon Trivia
+# PokeChannel — Gen I Pokémon Trivia
 
-A React + Vite + TypeScript interactive trivia game powered by a Generation I RDF knowledge graph. This version contains information about all 151 original Generation I Pokémon and incorporates feedback on question difficulty, stronger distractors, and the _Straits Times Pokémon Tree of Life_ source colors.
+A React + Vite + TypeScript interactive trivia game powered by a Pokemon Generation I RDF knowledge graph. This version contains information about all 151 original Generation I Pokémon.
 
-Unlike traditional trivia games that rely on predefined questions and answers, DexDeck dynamically generates questions from structured Pokémon knowledge. The game also uses similarities between Pokémon, such as typing, taxonomy, color, design inspirations, and evolutionary relationships, to generate challenging incorrect answers.
+Unlike traditional trivia games that rely on predefined questions and answers, PokeChannel dynamically generates questions from structured Pokémon knowledge.
 
-The goal of this project is to demonstrate how RDF, OWL, and SPARQL can be used alongside knowledge-based algorithms to develop an interactive and entertaining application.
+The goal of this project is to demonstrate how RDF, OWL, SPARQL and LLM-generated triples can be used alongside knowledge-based algorithms to develop an interactive and entertaining application.
 
-## DexDeck Project Features
+## PokeChannel Project Features
 
 - Knowledge graph representing all 151 Generation I Pokémon.
-- Approximately 3,871 RDF triples and 72 evolution records.
+- Approximately > 3,800 RDF triples and 72 evolution records.
 - Five different trivia modes.
 - Customizable quiz lengths of 5, 10, or 15 questions.
 - Dynamic question generation with challenging distractors as incorrect answers.
@@ -65,12 +65,13 @@ Your personal best score is stored locally in your browser.
 | Pokédex Species | Identify official Pokédex species categories. |
 | Evolutions | Identify evolution levels, stones, and trading requirements. |
 | Hidden Origins | Identify real world inspirations behind Pokémon designs. |
+|Pokemon Habitats | Work In Progress |
 
 ## How It Works
 
 The application transforms structured Pokémon knowledge into dynamically generated trivia questions through the following steps:
 
-1. **Data Collection:** Pokémon facts, taxonomy classifications, design inspirations, and color information are collected from external sources.
+1. **Data Collection:** Pokémon facts are collected from external sources and triples are generated via LLM schema-guided.
 
 2. **Knowledge Representation:** The collected information is organized into an RDF/OWL ontology, with SKOS used to represent hierarchical taxonomy relationships.
 
@@ -82,7 +83,7 @@ The application transforms structured Pokémon knowledge into dynamically genera
 
 ## Current look at the ontology
 
-![DexDeck Gameplay](images/ontology-vis.png)
+![PokeChannel Gameplay](images/ontology-vis.png)
 
 ## What's changed since V1
 
