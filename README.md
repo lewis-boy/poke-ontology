@@ -83,9 +83,6 @@ The application transforms structured Pokémon knowledge into dynamically genera
 
 ## Pokémon Habitat Knowledge (Work in Progress)
 
-
-## Pokémon Habitat Knowledge (Work in Progress)
-
 We're expanding the ontology with Pokémon habitat
 relationships extracted from Pokédex descriptions.
 
