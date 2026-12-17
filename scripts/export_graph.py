@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
-"""Turns ontology into a json file for our react app
-Install: pip install rdflib
-Run: python scripts/export_graph.py
-"""
+# This script basically acts as a bridge between our Pokemon ontology
+# and the React app. It reads pokemon.ttl, uses SPARQL to grab Pokemon
+# information like types, species, evolutions, and inspirations, and
+# organizes everything into a JSON file that the quiz engine can use.
+# It also runs a few checks to make sure important information isn't
+# missing or messed up before exporting.
 from __future__ import annotations
 
 import json

@@ -23,7 +23,7 @@ DATA = ROOT / 'data' / 'source' / 'pokesprite_gen1_manifest.json'
 TARGET = ROOT / 'public' / 'sprites' / 'pokemon'
 PNG_SIGNATURE = b'\x89PNG\r\n\x1a\n'
 
-
+#Checks if sprite already exists, and is the correct file to avoid any broken files
 def is_valid_png(path: Path) -> bool:
     if not path.is_file() or path.stat().st_size < 50:
         return False
@@ -36,6 +36,7 @@ def main() -> int:
     parser.add_argument('--verify', action='store_true', help='Check for every sprite; do not download anything')
     args = parser.parse_args()
 
+    # Load our sprite list and make sure it contains all 151 Gen I Pokemon.
     rows = json.loads(DATA.read_text(encoding='utf-8'))['pokemon']
     if len(rows) != 151 or len({r['number'] for r in rows}) != 151:
         raise ValueError('Sprite manifest is not a complete Gen I set')
@@ -43,6 +44,8 @@ def main() -> int:
 
     missing = []
     downloaded = 0
+    # Go through each Pokemon and figure out where its sprite belongs.
+    # If we already have a valid copy, there's no need to download it again.
     for entry in rows:
         url = entry['spriteUrl']
         filename = url.rsplit('/', 1)[-1]
@@ -70,6 +73,9 @@ def main() -> int:
                 else:
                     missing.append(f'{entry["number"]:03d} {entry["name"]}: {exc}')
 
+    # Once we've checked every Pokemon, report any sprites that are still
+    # missing or invalid. If something failed, the script exits with an
+    # error so we know the collection isn't complete yet.
     if missing:
         print(f'\n{len(missing)} sprite(s) missing or invalid:', file=sys.stderr)
         for line in missing:

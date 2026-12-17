@@ -1,3 +1,7 @@
+// This is the main component for our Pokemon trivia app.
+// It handles what the user sees,
+// It also keeps track of quiz progress, loads questions from our
+// question source, and connects everything to the React interface.
 import { useCallback, useEffect, useState, type CSSProperties } from 'react';
 import type { PokemonFact, QuizConfig, TriviaCategory, TriviaQuestion } from './types.ts';
 import spriteCatalog from './data/pokemon.json';
@@ -10,6 +14,9 @@ type Screen = 'home' | 'playing' | 'results';
 const gen1Catalog = spriteCatalog as PokemonFact[];
 type IconName = 'arrow' | 'left' | 'check' | 'close' | 'refresh' | 'trophy' | 'layers' | 'sparkle' | 'flag' | 'bolt' | 'github';
 
+// Instead of importing a bunch of separate icons, we keep our
+// commonly used SVG icons in one reusable component.
+// We just pass in the icon name and size whenever we need one.
 function Icon({ name, size = 18 }: { name: IconName; size?: number }) {
     const common = { width: size, height: size, viewBox: '0 0 24 24', fill: 'none', stroke: 'currentColor', strokeWidth: 2, strokeLinecap: 'round' as const, strokeLinejoin: 'round' as const, 'aria-hidden': true as const };
     switch (name) {
@@ -47,6 +54,10 @@ function categorySymbol(category: TriviaCategory) {
     return CATEGORY_OPTIONS.find(x => x.id === category)?.icon ?? '✦';
 }
 
+// A couple of helper functions for keeping track of player performance.
+// loadBest() grabs the player's best score saved in their browser,
+// while getCurrentStreak() counts how many questions they've gotten
+// right in a row during the current quiz.
 function loadBest(): number {
     try { return Number(window.localStorage.getItem('dexdeck.bestPercentage') || 0); }
     catch { return 0; }
@@ -76,6 +87,11 @@ function App() {
     const correctCount = answers.filter(x => x.correct).length;
     const percentage = questions.length ? Math.round((correctCount / questions.length) * 100) : 0;
 
+    // When someone starts a quiz, we request a fresh set of questions
+    // based on their chosen category and round length
+    // We also reset their previous answers and progress so every
+    // new session starts clean. If something goes wrong while loading,
+    // we catch the error and show a message instead of crashing
     const startQuiz = useCallback(async () => {
         if (isLoading) return;
         setIsLoading(true);
@@ -96,12 +112,18 @@ function App() {
         }
     }, [config, isLoading]);
 
+    // This handles what happens when the player picks an answer.
+    // We check whether it's correct, save their choice, and prevent
+    // them from answering the same question more than once.
     const pickAnswer = useCallback((choice: string) => {
         if (screen !== 'playing' || selected !== null || !question) return;
         setSelected(choice);
         setAnswers(prev => [...prev, { selected: choice, correct: isCorrect(question, choice) }]);
     }, [screen, selected, question]);
 
+    // Once the player finishes a question, this moves them to the next one.
+    // If they've reached the end, we calculate their final results,
+    // update their personal best if they beat it, and show the results screen.
     const nextQuestion = useCallback(() => {
         if (screen !== 'playing' || selected === null) return;
         if (index + 1 >= questions.length) {
@@ -116,6 +138,10 @@ function App() {
         }
     }, [screen, selected, index, questions.length, percentage, best]);
 
+    // This adds keyboard shortcuts so players don't have to use the mouse.
+    // They can press A, B, C, or D to choose an answer, then Enter to
+    // continue. We also remove the keyboard listener when it's no longer
+    // needed so it doesn't interfere with other parts of the app.
     useEffect(() => {
         if (screen !== 'playing') return;
         const handleKey = (event: KeyboardEvent) => {
@@ -139,7 +165,9 @@ function App() {
 
     const toHome = () => { setScreen('home'); setError(null); window.scrollTo({ top: 0, behavior: 'smooth' }); };
 
+    //What actually gets shown to the user
     return <div className="app-shell">
+        {/* The navigation bar at the top of the app.*/}
         <header className="site-header">
             <div className="page-container header-row">
                 <button className="brand" type="button" onClick={toHome} aria-label="DexDeck home">
@@ -155,7 +183,10 @@ function App() {
         </header>
 
         <main>
+            {/* Everything inside here makes up our homepage.
+             This is what players see before starting a quiz */}
             {screen === 'home' && <>
+                {/* The big welcome section at the top of the homepage aka the hero sections*/}
                 <section className="hero page-container">
                     <div className="hero-copy">
                         <h1>Think you<br /><em>know ’em</em><br /><span>all?</span></h1>
@@ -200,6 +231,9 @@ function App() {
                         </button>)}
                     </div>
 
+                    {/* The quiz customization panel sits right below the categories.
+                        It lets players choose between 5, 10, or 15 questions
+                          before hitting the Let's Play button. */}
                     <div className="customization-panel">
                         <div className="customization-heading"><h3>Choose how many questions you want!</h3></div>
                         <div className="customization-controls">
@@ -213,6 +247,7 @@ function App() {
                     {error && <div className="error-note" role="alert">Could not start the quiz: {error}</div>}
                 </section>
 
+                {/* An optional sprite gallery*/}
                 <section className="sprite-atlas page-container" aria-label="Generation I Pokémon sprite collection">
                     <div className="sprite-atlas-intro"><h2>View all 151 Pokemon sprites if you want...</h2>
                     </div>
@@ -232,6 +267,7 @@ function App() {
                 <section className="how-it-works"><div className="page-container how-inner"><div><h2>Not just another<br /><em>Pokédex quiz.</em></h2></div><div><p>Our simplified pipeline is a turtle file with all the triples created from pokedex entries. Then in our python file we use RDFLib + SPARQL to load the onotology and transform it into a json object. Lastly our React app uses that json to quickly and efficiently produce trivia questions that are quite challenging, if we do say so ourselves.</p><div className="pipeline"><span>ONTOLOGY</span><Icon name="arrow" size={16} /><span>RDFLib + SPARQL EXPORT</span><Icon name="arrow" size={16} /><span>REACT GAME</span></div></div></div></section>
             </>}
 
+            {/* main quiz screen that appears once a game starts */}
             {screen === 'playing' && question && <section className="quiz-section page-container">
                 <div className="quiz-upper"><button type="button" className="back-link" onClick={toHome}><Icon name="left" size={17} /> End session</button><div className="quiz-session-name"><span className="live-dot" /> {categoryName(config.category)}</div></div>
                 <div className="quiz-status"><div><span className="quiz-index">QUESTION <strong>{String(index + 1).padStart(2, '0')}</strong> <span>/ {String(questions.length).padStart(2, '0')}</span></span><h2>Stay sharp, trainer.</h2></div><div className="quiz-scores"><div><span>SCORE</span><strong>{correctCount * 100}</strong></div><div><span>STREAK</span><strong>⚡ {getCurrentStreak(answers)}</strong></div></div></div>
@@ -271,6 +307,7 @@ function App() {
                 </div>
             </section>}
 
+            {/* This is the final results screen after finishing a quiz */}
             {screen === 'results' && <section className="results-section page-container">
                 <div className="results-wrap">
                     <div className="results-spark">✦</div>
